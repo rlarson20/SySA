@@ -2,10 +2,14 @@
 
 This checklist tracks the implementation progress based on the plan outlined in `SySA_Gemini_Plan.md`.
 
+# SySA Project Progress Checklist
+
+This checklist tracks the implementation progress based on the plan outlined in `SySA_Gemini_Plan.md`.
+
 **Top 3 Priorities (Next Steps):**
-1.  Design and implement Metadata Database schema (PostgreSQL) (3.3) - (Importance: 10)
-2.  Implement file downloading (PDF, DOCX, HTML) (FR2) - (Importance: 9)
-3.  Set up Raw File Storage (e.g., local FS initially, S3/GCS later) - (Importance: 9)
+1.  Implement file downloading (PDF, DOCX, HTML) (FR2) - (Importance: 9)
+2.  Set up Raw File Storage (e.g., local FS initially, S3/GCS later) - (Importance: 9)
+3.  Implement file type detection (8) - (Importance: 8)
 
 ---
 
@@ -38,7 +42,7 @@ This checklist tracks the implementation progress based on the plan outlined in 
 
 **4. Data Store (Component G)**
 - [ ] Set up Raw File Storage (e.g., local FS initially, S3/GCS later) (9)
-- [ ] Design and implement Metadata Database schema (PostgreSQL) (3.3) (10)
+- [x] Design and implement Metadata Database schema (PostgreSQL) (3.3) (10) - *Initial SQL schema created*
 - [ ] Set up Vector/Similarity Storage (Initial decision: PostgreSQL table or files) (7)
 
 **5. Processor/Vectorizer Service (Component E)**
