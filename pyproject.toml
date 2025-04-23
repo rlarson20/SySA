@@ -5,3 +5,27 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
+[project]
+name = "sysa"
+version = "0.1.0"
+description = "Syllabus Similarity Aggregator"
+requires-python = ">=3.9" # Choose a reasonable minimum Python version
+dependencies = [
+    "pypdf2", # Added for PDF parsing as per plan
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
