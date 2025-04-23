@@ -4,8 +4,7 @@ Tests for the PDF parsing functionality.
 import pytest
 from pathlib import Path
 
-# Placeholder for the actual function once it's created in pdf_parser.py
-# from sysa.parsing.pdf_parser import extract_text_from_pdf
+from sysa.parsing.pdf_parser import extract_text_from_pdf
 
 # Define the path to the test data directory
 TEST_DATA_DIR = Path(__file__).parent.parent / "test_data" / "pdf"
@@ -29,16 +28,12 @@ def test_extract_text_from_non_existent_file():
     """
     Test that passing a non-existent file path returns None.
     """
-    # This test assumes the function exists, which follows TDD
-    # It will fail initially until the function is implemented
-    from sysa.parsing.pdf_parser import extract_text_from_pdf # Import inside test for now
     assert extract_text_from_pdf(Path("non_existent_file.pdf")) is None
 
 def test_extract_text_from_non_pdf_file():
     """
     Test that passing a non-PDF file returns None.
     """
-    from sysa.parsing.pdf_parser import extract_text_from_pdf
     non_pdf_path = TEST_DATA_DIR / "non_pdf_file.txt"
     assert extract_text_from_pdf(non_pdf_path) is None
 
