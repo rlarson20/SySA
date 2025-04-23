@@ -18,7 +18,7 @@ This checklist tracks the implementation progress based on the plan outlined in 
 **1. Project Setup & Foundation**
 - [x] Initialize Git repository (`.gitignore`, `README.md`) (10)
 - [x] Set up project structure (`pyproject.toml`, `src/`) (10)
-- [ ] Configure basic logging (7)
+- [x] Configure basic logging (7) - *Initial setup done*
 - [x] Set up virtual environment and dependencies (10)
 
 **2. Scraper Service (Component C)**
@@ -77,7 +77,7 @@ This checklist tracks the implementation progress based on the plan outlined in 
 
 **10. Configuration & Monitoring**
 - [ ] Implement configuration management (e.g., environment variables, config files) (NFR6) (7)
-- [ ] Set up basic monitoring/logging infrastructure (NFR7) (6)
+- [x] Set up basic monitoring/logging infrastructure (NFR7) (6) - *Basic logging configured*
 
 ## Phase 2: Scaling & Enhancements (Future Work)
 
