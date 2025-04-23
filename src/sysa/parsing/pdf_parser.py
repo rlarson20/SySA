@@ -5,7 +5,7 @@ import logging
 from pathlib import Path
 from typing import Optional
 
-from pypdf2 import PdfReader
+from pypdf import PdfReader # Use the maintained pypdf library
 
 logger = logging.getLogger(__name__)
 
