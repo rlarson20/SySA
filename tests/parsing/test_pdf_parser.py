@@ -37,22 +37,23 @@ def test_extract_text_from_non_pdf_file():
     non_pdf_path = TEST_DATA_DIR / "non_pdf_file.txt"
     assert extract_text_from_pdf(non_pdf_path) is None
 
-# @pytest.mark.skip(reason="Need a real PDF with simple text")
-# def test_extract_text_from_simple_pdf():
-#     """
-#     Test basic text extraction from a simple PDF.
-#     Requires a real PDF file in test_data/pdf/simple_text.pdf
-#     """
-#     from sysa.parsing.pdf_parser import extract_text_from_pdf
-#     pdf_path = TEST_DATA_DIR / "simple_text.pdf"
-#     # Create a dummy PDF or replace with a real one for this test
-#     # For now, this test would likely fail or need adjustment based on pypdf2 behavior with empty/dummy files
-#     text = extract_text_from_pdf(pdf_path)
-#     assert text is not None
-#     # Add specific assertions based on the content of your simple_text.pdf
-#     # assert "Expected text snippet" in text
+def test_extract_text_from_simple_pdf():
+    """
+    Test basic text extraction from a simple PDF.
+    Requires a real PDF file created in tests/test_data/pdf/simple_text.pdf
+    """
+    pdf_path = TEST_DATA_DIR / "simple_text.pdf"
+    # Ensure the test file exists before running the assertion
+    if not pdf_path.exists():
+        pytest.skip(f"Test PDF file not found: {pdf_path}")
 
-# Add more tests here for:
+    text = extract_text_from_pdf(pdf_path)
+    assert text is not None
+    # Check for expected snippets - adjust if your PDF creation adds extra spaces/newlines
+    assert "Hello PDF World" in text
+    assert "This is a test document" in text
+
+# TODO: Add more tests here for:
 # - Encrypted PDFs (if handling is needed)
 # - PDFs with images/complex layouts (to see what text is extracted)
 # - Malformed PDFs
