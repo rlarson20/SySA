@@ -24,10 +24,10 @@ This checklist tracks the implementation progress based on the plan outlined in 
 
 **2. Scraper Service (Component C)**
 *Goal: Build the component responsible for finding potential syllabus URLs on target websites and downloading the corresponding files, while respecting website policies.*
-- [ ] Implement basic URL discovery logic (FR1) (8)
+- [ ] Implement basic URL discovery logic (FR1) (8) - *Started: Basic spider structure created*
 - [ ] Implement file downloading (PDF, DOCX, HTML) (FR2) (9)
-- [ ] Implement `robots.txt` adherence (LEC1) (7)
-- [ ] Implement basic rate limiting (LEC2) (7)
+- [ ] Implement `robots.txt` adherence (LEC1) (7) - *Partially handled by Scrapy default*
+- [ ] Implement basic rate limiting (LEC2) (7) - *Partially handled by Scrapy settings*
 - [ ] Integrate with Task Queue (Publish `parse_file` tasks) (6)
 - [ ] Unit tests for scraper logic (TDD) (7)
 
