@@ -4,7 +4,15 @@ version = "0.1.0"
 description = "Syllabus Similarity Aggregator"
 requires-python = ">=3.9" # Choose a reasonable minimum Python version
 dependencies = [
-    "pypdf", # Use the maintained pypdf library
+    "aiohttp>=3.11.18",
+    "asyncio>=3.4.3",
+    "bs4>=0.0.2",
+    "html5lib>=1.1",
+    "lxml>=5.4.0",
+    "pypdf",
+    "scikit-learn>=1.6.1", # Use the maintained pypdf library
+    "scrapy>=2.12.0",
+    "tdqm>=0.0.1",
 ]
 
 [project.optional-dependencies]
@@ -22,3 +30,8 @@ where = ["src"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.5",
+]
