@@ -1,0 +1,3388 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-THCR25');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+
+
+
+<style>
+
+@media screen and (min-width: 768px) and (max-width: 880px){
+   #smu-menu-main .main-nav .nav__list{
+        display: none !important;
+    }
+
+   #smu-menu-main .main-nav .main-nav__buttons{
+        width: 100%;
+        text-align: right;
+    }
+}
+
+  /* News component overrides */
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--collage
+    > div
+    > h2 {
+    font-size: 24px !important;
+    padding-left: 0;
+  }
+
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--basic
+    > div
+    > h2,
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--basic
+    .tease-art,
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--collage
+    .tease-date,
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--basic
+    .tease-date {
+    display: none;
+  }
+
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--collage,
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--basic {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--basic
+    article {
+    border-top-width: 0;
+  }
+
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--basic
+    > div
+    > ul
+    > li:nth-child(1)
+    > article
+    > div.tease-content
+    > div.tease-titles
+    > h2 {
+    font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+  }
+
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--collage,
+  #main-content
+    > section.component-group.component-group--home-news-events
+    > section.component.component-newslist.component-newslist--feature
+    > section
+    > div.component.component-newslist.component-newslist--basic {
+    padding-bottom: 20px;
+  }
+
+  /*#main-content > section.component-group.component-group--home-news-events > section.component.component-newslist.component-newslist--feature > section > div.component.component-newslist.component-newslist--basic .tease-description{
+      padding-bottom: 0;
+  }*/
+
+  @media screen and (min-width: 768px) {
+    #main-content
+      > section.component-group.component-group--home-news-events
+      > section.component.component-newslist.component-newslist--feature
+      > section
+      > div.component.component-newslist.component-newslist--collage
+      .tease-content,
+    #main-content
+      > section.component-group.component-group--home-news-events
+      > section.component.component-newslist.component-newslist--feature
+      > section
+      > div.component.component-newslist.component-newslist--basic
+      > div
+      > ul
+      .tease-content,
+    #main-content
+      > section.component-group.component-group--home-news-events
+      > section.component.component-newslist.component-newslist--feature
+      > section
+      > div.component.component-newslist.component-newslist--basic
+      > div
+      > ul
+      .tease-titles,
+    #main-content
+      > section.component-group.component-group--home-news-events
+      > section.component.component-newslist.component-newslist--feature
+      > section
+      > div.component.component-newslist.component-newslist--basic
+      > div
+      > ul
+      .tease-description {
+      padding-left: 0;
+    }
+
+    #main-content
+      > section.component-group.component-group--home-news-events
+      > section.component.component-newslist.component-newslist--feature
+      > section
+      > div.component.component-newslist.component-newslist--collage
+      > div
+      > ul
+      > li {
+      margin-bottom: 0;
+    }
+  }
+
+  /*end news component overrides */
+
+  #smu-menu-main > nav > ul {
+    flex: 1 1;
+  }
+
+  #smu-menu-main > nav > ul > li:last-child {
+    margin-left: auto;
+    display: inline-flex;
+  }
+
+  #smu-menu-main > nav > ul > li:last-child a {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    -webkit-transition: background-color 450ms
+        cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #cc0035;
+    border-radius: 30px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  #smu-menu-main > nav > ul > li:last-child a:hover {
+    background-color: #000;
+  }
+
+  .highlight-single.smu-main .highlight-cta {
+    padding-top: 0 !important;
+    text-align: center;
+  }
+
+  .component-cta__button-link.btn.btn-light:hover {
+    color: #fff !important;
+    background-color: #354ca1;
+  }
+  .component.cta-feature {
+    padding-bottom: 50px !important;
+  }
+  @media screen and (max-width: 767px) {
+    .footer__SMU-logo .smu-branding__link {
+      max-width: 100px;
+    }
+    #featured-item .tease-art {
+      width: 100% !important;
+      margin-bottom: 20px;
+    }
+  }
+
+  /* begin link hover styles for news/events titles */
+  .news-list__header a,
+  .event-list__header a {
+    color: #000000;
+  }
+  .news-list__header a:hover,
+  .news-list__header a:focus,
+  .event-list__header a:hover,
+  .event-list__header a:focus {
+    box-shadow: inset 0 -0.5em rgba(21, 156, 224, 0.4);
+    color: #000000;
+  }
+
+  /* end link hover styles for news/events titles */
+
+  /* begin search styles */
+  .gsc-control-cse.gsc-control-cse-en {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 25px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: 50px;
+    position: relative;
+    width: 100%;
+  }
+  input.gsc-input,
+  .gsc-input-box,
+  .gsc-input-box-hover,
+  .gsc-input-box-focus {
+    border-color: transparent !important;
+    border: 0 !important;
+    background-image: none !important;
+  }
+
+  .gsc-search-button-v2,
+  .gsc-search-button-v2:hover,
+  .gsc-search-button-v2:focus {
+    border-color: #333 !important;
+    background-color: #333 !important;
+    background-image: none !important;
+    filter: none !important;
+  }
+  .gsc-search-button-v2 {
+    font-size: 0 !important;
+    padding: 6px 6px !important;
+    width: auto !important;
+    vertical-align: middle !important;
+    border: 1px solid #333333 !important;
+    border-radius: 14px !important;
+    border-color: #333333 !important;
+    background-color: #333333 !important;
+    background-image: linear-gradient(top, #333333, #333333) !important;
+  }
+
+  /* end search styles */
+
+  /* begin button styles */
+  .scroller-marquee-button:hover,
+  .scroller-marquee-button:focus,
+  .tease-button:hover,
+  .tease-button:focus {
+    color: #ffffff;
+  }
+  .overlay-menu .menu__cta-button {
+    min-width: 135px;
+    display: inline-block;
+    text-align: center;
+  }
+  .overlay-menu .menu__cta-button {
+    min-width: 135px;
+    display: inline-block;
+    text-align: center;
+  }
+  /* .smu-homepage .wrapper {
+            z-index: 1;
+          } */
+
+  /* end button styles */
+
+  .component-tease-featured .tease-title-link:hover,
+  .component-tease-featured .tease-title-link:focus {
+    color: #000000;
+    cursor: url("/-/media/site/home/arrow-cursor.png") 22 22, auto !important;
+  }
+  @media screen and (max-width: 600px) {
+    .overlay-menu .menu__cta-button {
+      display: block;
+      max-width: 135px;
+      margin: 20px auto !important;
+    }
+  }
+  .component-tease-featured .tease-button:hover,
+  .component-tease-featured .tease-button:focus {
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+
+  /* begin video component styles */
+  .component-video {
+    align-items: center;
+    display: flex;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .component-video .component-inner {
+    width: 100%;
+  }
+
+  @media (min-width: 768px) {
+    .component-video .video-wrapper {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  .component-video .video-wrapper-inner {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+  }
+
+  .component-video .overlay-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    overflow: hidden;
+    width: 100%;
+    z-index: 9;
+  }
+
+  .component-video .video-button {
+    border: 0;
+    background-color: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    -ms-appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+    margin: 0 auto;
+    padding: 0;
+    width: 100%;
+  }
+
+  .component-video .video-button:focus {
+    outline: 0;
+  }
+
+  .component-video .thumbnail-image {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+  }
+
+  .component-video .video-play-button {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 42px;
+    height: 42px;
+    pointer-events: none;
+    transform: translateX(-50%) translateY(-50%);
+    opacity: 0;
+  }
+
+  @media (min-width: 768px) {
+    .component-video .video-play-button {
+      width: 85px;
+      height: 85px;
+    }
+  }
+
+  .component-video .video-play-button svg {
+    width: 42px;
+    height: 42px;
+    display: block;
+  }
+
+  @media (min-width: 768px) {
+    .component-video .video-play-button svg {
+      width: 85px;
+      height: 85px;
+    }
+  }
+
+  .component-video .video-button.active .video-play-button {
+    transition: opacity 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    opacity: 1;
+  }
+
+  .component-video .embedded-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    opacity: 0;
+    width: 100%;
+  }
+
+  .component-video .overlay-wrapper-hidden + .embedded-video {
+    opacity: 1;
+  }
+
+  .component-video .overlay-wrapper-hidden {
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .component-video .component-overline {
+    margin-bottom: 10px;
+  }
+
+  .component-video .video-content {
+    margin-top: 15px;
+  }
+
+  @media (min-width: 768px) {
+    .component-video .video-content {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-video .video-content {
+      margin-top: 0;
+    }
+  }
+
+  .component-video .video-title {
+    margin-bottom: 15px;
+  }
+
+  .component-video .video-description {
+    letter-spacing: -0.025em;
+    font-size: 17px;
+    color: #767676;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-video .video-description {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-video .video-description {
+      font-size: 21px;
+    }
+  }
+
+  .component-video .video-description p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (min-width: 768px) {
+    .component-video--center .video-wrapper {
+      margin: 0 auto;
+      width: 83.33333%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-video--center .video-wrapper {
+      width: 66.66667%;
+    }
+  }
+
+  .component-video--center .video-content {
+    margin-top: 15px;
+  }
+
+  @media (min-width: 768px) {
+    .component-video--center .video-content {
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 30px;
+      width: 66.66667%;
+      text-align: center;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-video--center .video-content {
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-video--right .component-inner,
+    .component-video--left .component-inner {
+      align-items: flex-end;
+      display: flex;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-video--right .video-wrapper,
+    .component-video--left .video-wrapper {
+      width: 66.66667%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-video--right .video-content,
+    .component-video--left .video-content {
+      width: 33.33333%;
+    }
+  }
+
+  .component-video--right .video-wrapper {
+    order: 1;
+  }
+
+  @media (min-width: 768px) {
+    .component-video--right .video-wrapper {
+      order: 2;
+    }
+  }
+
+  .component-video--right .video-content {
+    order: 2;
+  }
+
+  @media (min-width: 768px) {
+    .component-video--right .video-content {
+      order: 1;
+    }
+  }
+
+  .component-video .overlay-wrapper circle {
+    transition: fill 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  .component-video .overlay-wrapper:hover circle {
+    fill: #cc0035;
+  }
+
+  .component-video .overlay-wrapper path {
+    transition: fill 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  .component-video .overlay-wrapper:hover path {
+    fill: #ffffff;
+  }
+
+  /* end video component styles */
+
+  /* begin button component styles */
+
+  .component-button .component-inner {
+    position: relative;
+  }
+
+  @media (min-width: 768px) {
+    .component-button .component-inner {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-button .component-inner {
+      display: flex;
+      flex-wrap: wrap;
+    }
+  }
+
+  .component-button__item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #000000;
+    border-radius: 30px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    .component-button__item {
+      font-size: 16px;
+      padding: 7px 25px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .component-button__item {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .component-button__item {
+      font-size: 18px;
+    }
+  }
+
+  .component-button__item:hover,
+  .component-button__item:focus {
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+
+  .component-button__item + .component-button__item {
+    margin-left: 15px;
+  }
+
+  .component-button--center .component-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .component-button--right .component-inner {
+    justify-content: flex-end;
+    text-align: right;
+  }
+
+  .component-button__item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #000000;
+    border-radius: 30px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    .component-button__item {
+      font-size: 16px;
+      padding: 7px 25px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .component-button__item {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .component-button__item {
+      font-size: 18px;
+    }
+  }
+
+  .component-button__item:hover,
+  .component-button__item:focus {
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+
+  .component-button--black .component-button__item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #000000;
+    border-radius: 30px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    .component-button--black .component-button__item {
+      font-size: 16px;
+      padding: 7px 25px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .component-button--black .component-button__item {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .component-button--black .component-button__item {
+      font-size: 18px;
+    }
+  }
+
+  .component-button--black .component-button__item:hover,
+  .component-button--black .component-button__item:focus {
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+
+  .component-button--white .component-button__item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #ffffff;
+    border-radius: 30px;
+    color: #000000;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    .component-button--white .component-button__item {
+      font-size: 16px;
+      padding: 7px 25px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .component-button--white .component-button__item {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .component-button--white .component-button__item {
+      font-size: 18px;
+    }
+  }
+
+  .component-button--white .component-button__item:hover,
+  .component-button--white .component-button__item:focus {
+    background-color: #dddddd;
+  }
+
+  .component-button--red .component-button__item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #cc0035;
+    border-radius: 30px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    .component-button--red .component-button__item {
+      font-size: 16px;
+      padding: 7px 25px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .component-button--red .component-button__item {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .component-button--red .component-button__item {
+      font-size: 18px;
+    }
+  }
+
+  .component-button--red .component-button__item:hover,
+  .component-button--red .component-button__item:focus {
+    background-color: #000000;
+  }
+
+  .component-button--blue .component-button__item {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #354ca1;
+    border-radius: 30px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    .component-button--blue .component-button__item {
+      font-size: 16px;
+      padding: 7px 25px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .component-button--blue .component-button__item {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .component-button--blue .component-button__item {
+      font-size: 18px;
+    }
+  }
+
+  .component-button--blue .component-button__item:hover,
+  .component-button--blue .component-button__item:focus {
+    background-color: #000000;
+  }
+
+  /* end button component styles */
+
+  /* begin scroller marquee styles */
+  .marquee__title {
+    font-size: 12px;
+    color: #767676;
+    font-family: "america", sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .marquee__title {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 100px) and (max-width: 1999px) {
+    .marquee__title {
+      font-size: calc(12px + (14 - 12) * (100vw - 100px) / (2000 - 100));
+    }
+  }
+
+  @media (min-width: 2000px) {
+    .marquee__title {
+      font-size: 14px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .marquee__title {
+      margin-bottom: 45px;
+    }
+  }
+
+  .marquee__tracks {
+    margin-left: -5vw;
+    margin-right: -5vw;
+    overflow: hidden;
+  }
+
+  @media (min-width: 768px) {
+    .marquee__tracks {
+      margin-left: -1.5vw;
+      margin-right: -1.5vw;
+    }
+  }
+
+  .marquee__track {
+    display: flex;
+    padding: 6px 0;
+  }
+
+  .marquee__track:nth-child(odd) {
+    margin-left: 10vh;
+  }
+
+  .marquee__track:nth-child(even) {
+    justify-content: flex-end;
+    position: relative;
+    left: -10vh;
+  }
+
+  .marquee-track__item {
+    letter-spacing: -0.025em;
+    font-size: 1.5rem;
+    flex: 1 0 auto;
+  }
+
+  @media (min-width: 768px) {
+    .marquee-track__item {
+      font-size: 4vw;
+    }
+  }
+
+  .marquee-track__item + .marquee-track__item {
+    margin-left: 0.5em;
+  }
+
+  .marquee-track__item + .marquee-track__item:before {
+    content: "/";
+    margin-right: 0.5em;
+    color: #dddddd;
+  }
+
+  .marquee-track__item-link {
+    transition: box-shadow 500ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 500ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    box-shadow: inset 0 0 rgba(21, 156, 224, 0.3);
+    color: #000000;
+  }
+
+  .marquee-track__item-link:hover,
+  .marquee-track__item-link:focus {
+    box-shadow: inset 0 -0.5em rgba(21, 156, 224, 0.4);
+    color: #000000;
+  }
+
+  .scroller-marquee-cta {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .scroller-marquee-cta {
+      margin-top: 45px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .scroller-marquee-cta {
+      margin-top: 60px;
+    }
+  }
+
+  .scroller-marquee-button {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    transition: background-color 450ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 450ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    background-color: #000000;
+    border-radius: 30px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: calc(100vw - 10vw);
+    padding: 7px 17px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    .scroller-marquee-button {
+      font-size: 16px;
+      padding: 7px 25px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .scroller-marquee-button {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .scroller-marquee-button {
+      font-size: 18px;
+    }
+  }
+
+  .scroller-marquee-button:hover,
+  .scroller-marquee-button:focus {
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+
+  /* end scroller marquee styles */
+
+  /* begin home intro styles */
+
+  .home-intro-wrapper {
+    padding-bottom: 45px;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro-wrapper {
+      padding-bottom: 90px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro-wrapper {
+      padding-bottom: 120px;
+    }
+  }
+
+  @media (min-width: 1700px) {
+    .home-intro-wrapper {
+      padding-bottom: 180px;
+    }
+  }
+
+  .home-intro-wrapper .component {
+    padding-bottom: 0;
+  }
+
+  .home-intro__content {
+    margin-bottom: 0;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__content {
+      margin-bottom: 65px;
+    }
+  }
+
+  .home-intro__headline {
+    font-size: 30px;
+    font-family: "tiempos-f", serif;
+    line-height: 1.1;
+    margin-bottom: 30px;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__headline {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media screen and (min-width: 100px) {
+    .home-intro__headline {
+      font-size: calc(30px + 36 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .home-intro__headline {
+      font-size: 66px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__headline {
+      margin-left: 8.33333%;
+      margin-right: 25%;
+      margin-bottom: 60px;
+      width: 66.66667%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro__headline {
+      margin-left: 8.33333%;
+      margin-right: 41.66667%;
+      width: 50%;
+    }
+  }
+
+  .home-intro__body {
+    letter-spacing: -0.025em;
+    font-size: 17px;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__body {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media screen and (min-width: 100px) {
+    .home-intro__body {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .home-intro__body {
+      font-size: 21px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__body {
+      columns: 2;
+      column-gap: 3vw;
+      margin-left: 16.66667%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro__body {
+      margin-left: 25%;
+      margin-right: 8.33333%;
+      width: 66.66667%;
+    }
+  }
+
+  .home-intro__middle {
+    display: flex;
+    flex-direction: column;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__middle {
+      flex-direction: row;
+      width: 100%;
+    }
+  }
+
+  .home-intro__art {
+    padding-bottom: 30px;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__art {
+      margin-left: -1.5vw;
+      padding-bottom: 0;
+      width: 66.66667%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro__art {
+      width: 75%;
+    }
+  }
+
+  .home-intro__quicklinks {
+    order: 1;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__quicklinks {
+      order: 2;
+      padding-left: 3vw;
+      padding-right: 1.5vw;
+      width: 33.33333%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro__quicklinks {
+      width: 25%;
+    }
+  }
+
+  .home-intro__list-header {
+    font-size: 17px;
+    margin-bottom: 15px;
+  }
+
+  @media screen and (min-width: 100px) {
+    .home-intro__list-header {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .home-intro__list-header {
+      font-size: 21px;
+    }
+  }
+
+  .home-intro__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    counter-reset: home-list-count;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__list {
+      padding-bottom: 60px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro__list {
+      padding-bottom: 120px;
+    }
+  }
+
+  .home-intro__list-item {
+    letter-spacing: -0.025em;
+    font-size: 17px;
+    counter-increment: home-list-count;
+    margin-top: 10px;
+  }
+
+  @media screen and (min-width: 100px) {
+    .home-intro__list-item {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .home-intro__list-item {
+      font-size: 21px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .home-intro__list-item {
+      margin-top: 15px;
+    }
+  }
+
+  .home-intro__list-item:first-child {
+    margin-top: 0;
+  }
+
+  .home-intro__list-item:before {
+    color: #666;
+    content: "0" counter(home-list-count);
+    padding-right: 8px;
+  }
+
+  .home-intro__link {
+    transition: box-shadow 500ms cubic-bezier(0.215, 0.61, 0.355, 1),
+      color 500ms cubic-bezier(0.215, 0.61, 0.355, 1);
+    box-shadow: inset 0 -1px #159ce0;
+    color: #000000;
+  }
+
+  .home-intro__link:hover,
+  .home-intro__link:focus {
+    box-shadow: inset 0 -0.5em rgba(21, 156, 224, 0.4);
+    color: #000000;
+  }
+
+  .home-intro-wrapper--image .component-cta {
+    padding-top: 30px;
+  }
+
+  @media (min-width: 768px) {
+    .home-intro-wrapper--image .component-cta {
+      margin-top: -30px;
+      padding-top: 0;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro-wrapper--image .component-cta {
+      margin-top: -90px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .home-intro-wrapper--image .component-cta .component-inner {
+      margin-left: 16.66667%;
+      margin-right: 0;
+      width: 83.33333%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro-wrapper--image .component-cta .component-inner {
+      margin-left: 25%;
+      width: 75%;
+    }
+  }
+
+  @media (min-width: 1700px) {
+    .home-intro-wrapper--image .component-cta .component-inner {
+      margin-left: 33.33333%;
+      width: 66.66667%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .home-intro-wrapper--image .component-cta .component-cta__buttons {
+      margin-left: 25%;
+      width: 75%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .home-intro-wrapper--image .component-cta .component-cta__buttons {
+      margin-left: 50%;
+      width: 50%;
+    }
+  }
+
+  /* end home intro styles */
+
+  /* begin events list */
+  @charset "UTF-8";
+  @media (min-width: 768px) {
+    .component-event-list .component-inner {
+      margin: 0 auto;
+      width: 83.33333%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list .component-inner {
+      width: 66.66667%;
+    }
+  }
+
+  .component-event-list .event-list__header {
+    font-size: 23px;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list .event-list__header {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list .event-list__header {
+      font-size: calc(23px + 11 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list .event-list__header {
+      font-size: 34px;
+    }
+  }
+
+  .component-event-list .tease-title {
+    font-size: 23px;
+    padding-top: 0;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list .tease-title {
+      font-size: calc(23px + 11 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list .tease-title {
+      font-size: 34px;
+    }
+  }
+
+  .component-event-list .tease-description {
+    font-size: 17px;
+    margin-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list .tease-description {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list .tease-description {
+      font-size: 21px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list .tease-description {
+      margin-top: 15px;
+      padding-bottom: 35px;
+    }
+  }
+
+  .component-event-list .tease-date {
+    font-size: 17px;
+    color: #000000;
+    font-weight: 700;
+    text-transform: none;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list .tease-date {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list .tease-date {
+      font-size: 21px;
+    }
+  }
+
+  .component-event-list .tease-date:after {
+    content: " — ";
+  }
+
+  .component-event-list .tease-location-link {
+    color: #000000;
+    font-weight: 700;
+  }
+
+  .component-event-list .tease-location-link:after {
+    content: " ";
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list .tease:last-child .tease-art {
+      margin-bottom: 0;
+    }
+  }
+
+  .component-event-list .tease:last-child .tease-description {
+    padding-bottom: 0;
+  }
+
+  .component-event-list .tease-cta {
+    padding-top: 30px;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list .tease-cta {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list .tease-cta {
+      padding-top: 45px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--left .component-inner {
+      margin: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--right .component-inner {
+      margin: 0 0 0 16.66667%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list--basic.component-event-list--right .component-inner {
+      margin-left: 33.33333%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images
+      .component-inner {
+      margin: 0 0 0 8.33333%;
+      width: 83.33333%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list--basic.component-event-list--no-images
+      .component-inner {
+      margin-left: 16.66667%;
+      width: 66.66667%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images.component-event-list--left
+      .component-inner {
+      margin-left: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images.component-event-list--right
+      .component-inner {
+      margin-left: 16.66667%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list--basic.component-event-list--no-images.component-event-list--right
+      .component-inner {
+      margin-left: 33.33333%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images .tease--event {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  .component-event-list--basic.component-event-list--no-images .tease-content {
+    width: 100%;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images
+      .tease-content {
+      display: flex;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images
+      .tease-content {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images .tease-title {
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images .tease-title {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images
+      .tease-description {
+      margin-top: 0;
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list--basic.component-event-list--no-images
+      .tease-description {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  .component-event-list--basic .tease--event {
+    margin-top: 15px;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic .tease--event {
+      display: flex;
+      margin-top: 30px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list--basic .tease--event {
+      margin-top: 45px;
+    }
+  }
+
+  .component-event-list--basic .tease--event:first-child {
+    margin-top: 0;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic .tease-art,
+    .component-event-list--basic .tease-content {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list--basic .tease-art,
+    .component-event-list--basic .tease-content {
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid .component-inner {
+      width: 100%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid .event-list__list {
+      display: flex;
+      flex-wrap: wrap;
+    }
+  }
+
+  .component-event-list.component-event-list--grid .tease--event {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    counter-increment: grid-list-count;
+    margin-top: 15px;
+    padding-top: 15px;
+    position: relative;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid .tease--event {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid .tease--event {
+      border-top-width: 0;
+      margin-top: 0;
+      padding-top: 0;
+      width: 33.33333%;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list.component-event-list--grid .tease--event {
+      width: 25%;
+    }
+  }
+
+  .component-event-list.component-event-list--grid .tease--event:first-child {
+    border-top-width: 0;
+    padding-top: 0;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid .tease--event:before {
+      content: "";
+      width: 1px;
+      height: 100%;
+      background-color: #000000;
+      opacity: 0.1;
+      display: block;
+      position: absolute;
+      transform: translateX(-1.5vw);
+    }
+  }
+
+  .component-event-list.component-event-list--grid
+    .tease--event:first-child:before {
+    width: 0;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid
+      .tease--event:nth-child(3n + 1):before {
+      width: 0;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list.component-event-list--grid
+      .tease--event:nth-child(3n + 1):before {
+      width: 1px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list.component-event-list--grid
+      .tease--event:nth-child(4n + 1):before {
+      width: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid
+      .tease--event:nth-child(n + 4) {
+      margin-top: 60px;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list.component-event-list--grid
+      .tease--event:nth-child(4) {
+      margin-top: 0;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list.component-event-list--grid
+      .tease--event:nth-child(n + 5) {
+      margin-top: 60px;
+    }
+  }
+
+  .component-event-list.component-event-list--grid .tease-title {
+    font-size: 23px;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list.component-event-list--grid .tease-title {
+      font-size: calc(23px + 11 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list.component-event-list--grid .tease-title {
+      font-size: 34px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid .tease-title {
+      font-size: 20px;
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 100px) {
+    .component-event-list.component-event-list--grid .tease-title {
+      font-size: calc(20px + 8 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 768px) and (min-width: 2000px) {
+    .component-event-list.component-event-list--grid .tease-title {
+      font-size: 28px;
+    }
+  }
+
+  .component-event-list.component-event-list--grid .tease-description {
+    padding-bottom: 0;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid .tease-art {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  .component-event-list.component-event-list--grid
+    .component-event-list__item-description {
+    font-size: 16px;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list.component-event-list--grid
+      .component-event-list__item-description {
+      font-size: calc(16px + 2 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list.component-event-list--grid
+      .component-event-list__item-description {
+      font-size: 18px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--grid
+      .tease:last-child
+      .tease-art {
+      margin-bottom: 15px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature .component-inner {
+      width: 100%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease--event {
+      margin: 0 0 0 8.33333%;
+      width: 83.33333%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease--event {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list.component-event-list--feature .tease--event {
+      margin-left: 16.66667%;
+      width: 66.66667%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child {
+      align-items: flex-end;
+      display: flex;
+      margin: 0 0 35px 0;
+      width: 100%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child:before {
+      display: none;
+    }
+  }
+
+  .component-event-list.component-event-list--feature
+    .tease--event:first-child
+    .tease-art {
+    display: block;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-art {
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-content {
+      display: block;
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-content {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  .component-event-list.component-event-list--feature
+    .tease--event:first-child
+    .tease-title {
+    font-size: 30px;
+    width: 100%;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-title {
+      font-size: calc(30px + 36 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-title {
+      font-size: 66px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-title {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-title {
+      padding-bottom: 10px;
+    }
+  }
+
+  .component-event-list.component-event-list--feature
+    .tease--event:first-child
+    .tease-location-link {
+    font-size: 17px;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-location-link {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-location-link {
+      font-size: 21px;
+    }
+  }
+
+  .component-event-list.component-event-list--feature
+    .tease--event:first-child
+    .tease-description {
+    font-size: 17px;
+    width: 100%;
+    padding-bottom: 20px;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-description {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-description {
+      font-size: 21px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-description {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature
+      .tease--event:first-child
+      .tease-description {
+      margin-top: 10px;
+      padding-bottom: 10px;
+    }
+  }
+
+  .component-event-list.component-event-list--feature .tease-art {
+    display: none;
+  }
+
+  .component-event-list.component-event-list--feature .tease-content {
+    width: 100%;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-content {
+      display: flex;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-content {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-title {
+      margin-bottom: 0;
+      padding-bottom: 35px;
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-title {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  .component-event-list.component-event-list--feature .tease-description {
+    padding-bottom: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-description {
+      margin-top: 0;
+      padding-bottom: 35px;
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-description {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-cta {
+      margin: 0 0 0 8.33333%;
+      width: 83.33333%;
+    }
+  }
+
+  @media (min-width: 768px) and (min-width: 768px) {
+    .component-event-list.component-event-list--feature .tease-cta {
+      padding-left: 1.5vw;
+      padding-right: 1.5vw;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .component-event-list.component-event-list--feature .tease-cta {
+      margin-left: 16.66667%;
+      width: 66.66667%;
+    }
+  }
+
+  .component-event-list .event-list__header {
+    font-size: 17px;
+    font-family: "america-cond", sans-serif;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  @media screen and (min-width: 100px) {
+    .component-event-list .event-list__header {
+      font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+    }
+  }
+
+  @media screen and (min-width: 2000px) {
+    .component-event-list .event-list__header {
+      font-size: 21px;
+    }
+  }
+
+  .component-event-list .tease-title {
+    line-height: 1.15;
+  }
+
+  .component-event-list .tease-title-link:hover,
+  .component-event-list .tease-title-link:focus {
+    color: #cc0035;
+  }
+
+  /*end event list */
+</style>
+
+
+
+<style>
+
+.hero-img {
+  width: 100%;
+  height: auto;
+}
+.hero-title{
+  display: none;
+}
+p.hero-content{
+  font-size: calc(17px + 4 * ((100vw - 100px) / 1900));
+}
+@media (max-width: 767.98px) {
+  .hero-img {
+    content: url('https://www.smu.edu/-/media/site/stories/homepage-takeover-hartzell/260016-New-Leadership-Homepage-Takeover-Mobile-BLUE.jpg');
+  }
+.hero-title{
+  display: block;
+}
+.hero-title h1{
+  font-size: calc(30px + 4 * ((100vw - 100px) / 1900));
+}
+}
+</style>
+    <title>SMU | World Changers Shaped Here</title>
+    <meta name="description" content="Discover world-class education at SMU in Dallas. Explore diverse programs, cutting-edge research, and vibrant campus life. World changers shaped here." />
+    <meta name="title" content="SMU | World Changers Shaped Here" />
+
+<!-- Facebook -->
+<meta property="og:url" content="https://www.smu.edu/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="SMU" />
+<meta property="og:description" content="Discover world-class education at SMU in Dallas. Explore diverse programs, cutting-edge research, and vibrant campus life. World changers shaped here." />
+<meta property="og:image" content="https://www.smu.edu/-/media/Site/DevelopmentExternalAffairs/MarketingCommunications/digital-marketing/dallas-hall-sunset.png" />
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="SMU" />
+<meta name="twitter:description" content="Discover world-class education at SMU in Dallas. Explore diverse programs, cutting-edge research, and vibrant campus life. World changers shaped here." />
+<meta name="twitter:site" content="https://www.smu.edu/" />
+<meta name="twitter:image" content="https://www.smu.edu/-/media/Site/DevelopmentExternalAffairs/MarketingCommunications/digital-marketing/dallas-hall-sunset.png" />
+<meta name="twitter:creator" content="@SMU" />
+
+<!-- Canonical Url -->
+<link href="https://www.smu.edu/" rel="canonical" />
+    <link href="/style/Peruna/components/font-awesome.min.v-kykq9xy79zvallanpsbrmw.css" rel="stylesheet" />
+<link href="/style/Cornerstone/default.min.v-xey19atwx96fhqhuy74og.css" rel="stylesheet" />
+<link href="/style/Cornerstone/smu/framework.min.v-pqiufjmh29etmepzcsbw.css" rel="stylesheet" />
+<link href="/style/Cornerstone/components/PageContentBlock.min.v-rmxec8vphrfpmfgphbng.css" rel="stylesheet" />
+<link href="/style/Cornerstone/components/DEANewsFeed.min.v-x1vh5heext4rzasam7x8w.css" rel="stylesheet" />
+<link href="/style/Cornerstone/components/CtaQa.min.v-hm8sychgbjrwjc5vbwzrow.css" rel="stylesheet" />
+<link href="/style/cornerstone/components/ThumbnailVideo.v-5ye95hmd768w2frrigmnwg.css" rel="stylesheet" />
+<link href="/style/Peruna/components/Alert.min.v-mllalulsmhjqvoepvp6w.css" rel="stylesheet" />
+<link href="/style/Cornerstone/components/FooterContentBlock.min.v-vdcy17puo6hqqqf14witbg.css" rel="stylesheet" />
+
+    
+
+    <script src="/Js/jquery.min.js"></script>
+<script src="/Js/smu.web.accessibility.js"></script>
+<!-- Start VWO Async SmartCode -->
+<link rel="preconnect" href="https://dev.visualwebsiteoptimizer.com" />
+<script type='text/javascript' id='vwoCode'>
+window._vwo_code || (function() {
+var account_id=851069,
+version=2.1,
+settings_tolerance=2000,
+hide_element='body',
+hide_element_style = 'opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important',
+/* DO NOT EDIT BELOW THIS LINE */
+f=false,w=window,d=document,v=d.querySelector('#vwoCode'),cK='_vwo_'+account_id+'_settings',cc={};try{var c=JSON.parse(localStorage.getItem('_vwo_'+account_id+'_config'));cc=c&&typeof c==='object'?c:{}}catch(e){}var stT=cc.stT==='session'?w.sessionStorage:w.localStorage;code={use_existing_jquery:function(){return typeof use_existing_jquery!=='undefined'?use_existing_jquery:undefined},library_tolerance:function(){return typeof library_tolerance!=='undefined'?library_tolerance:undefined},settings_tolerance:function(){return cc.sT||settings_tolerance},hide_element_style:function(){return'{'+(cc.hES||hide_element_style)+'}'},hide_element:function(){if(performance.getEntriesByName('first-contentful-paint')[0]){return''}return typeof cc.hE==='string'?cc.hE:hide_element},getVersion:function(){return version},finish:function(e){if(!f){f=true;var t=d.getElementById('_vis_opt_path_hides');if(t)t.parentNode.removeChild(t);if(e)(new Image).src='https://dev.visualwebsiteoptimizer.com/ee.gif?a='+account_id+e}},finished:function(){return f},addScript:function(e){var t=d.createElement('script');t.type='text/javascript';if(e.src){t.src=e.src}else{t.text=e.text}d.getElementsByTagName('head')[0].appendChild(t)},load:function(e,t){var i=this.getSettings(),n=d.createElement('script'),r=this;t=t||{};if(i){n.textContent=i;d.getElementsByTagName('head')[0].appendChild(n);if(!w.VWO||VWO.caE){stT.removeItem(cK);r.load(e)}}else{var o=new XMLHttpRequest;o.open('GET',e,true);o.withCredentials=!t.dSC;o.responseType=t.responseType||'text';o.onload=function(){if(t.onloadCb){return t.onloadCb(o,e)}if(o.status===200){_vwo_code.addScript({text:o.responseText})}else{_vwo_code.finish('&e=loading_failure:'+e)}};o.onerror=function(){if(t.onerrorCb){return t.onerrorCb(e)}_vwo_code.finish('&e=loading_failure:'+e)};o.send()}},getSettings:function(){try{var e=stT.getItem(cK);if(!e){return}e=JSON.parse(e);if(Date.now()>e.e){stT.removeItem(cK);return}return e.s}catch(e){return}},init:function(){if(d.URL.indexOf('__vwo_disable__')>-1)return;var e=this.settings_tolerance();w._vwo_settings_timer=setTimeout(function(){_vwo_code.finish();stT.removeItem(cK)},e);var t;if(this.hide_element()!=='body'){t=d.createElement('style');var i=this.hide_element(),n=i?i+this.hide_element_style():'',r=d.getElementsByTagName('head')[0];t.setAttribute('id','_vis_opt_path_hides');v&&t.setAttribute('nonce',v.nonce);t.setAttribute('type','text/css');if(t.styleSheet)t.styleSheet.cssText=n;else t.appendChild(d.createTextNode(n));r.appendChild(t)}else{t=d.getElementsByTagName('head')[0];var n=d.createElement('div');n.style.cssText='z-index: 2147483647 !important;position: fixed !important;left: 0 !important;top: 0 !important;width: 100% !important;height: 100% !important;background: white !important;';n.setAttribute('id','_vis_opt_path_hides');n.classList.add('_vis_hide_layer');t.parentNode.insertBefore(n,t.nextSibling)}var o='https://dev.visualwebsiteoptimizer.com/j.php?a='+account_id+'&u='+encodeURIComponent(d.URL)+'&vn='+version;if(w.location.search.indexOf('_vwo_xhr')!==-1){this.addScript({src:o})}else{this.load(o+'&x=true')}}};w._vwo_code=code;code.init();})();
+</script>
+<!-- End VWO Async SmartCode -->
+<meta name="msvalidate.01" content="E2776E88FF7A455C3AD06158249BE32C" />
+<meta name="google-site-verification" content="lfy4U92Jsws78EH1NNXevQ5t9Dv5Y910bKVEqu3hAsM"   />
+<!-- Primary Meta Tags -->
+<meta name="description" content="A nationally ranked private university located near the heart of Dallas, SMU is a distinguished center for global research with a liberal arts tradition.">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://metatags.io/">
+<meta property="og:title" content="SMU | World Changers Shaped Here">
+<meta property="og:description" content="A nationally ranked private university located near the heart of Dallas, SMU is a distinguished center for global research with a liberal arts tradition.">
+<meta property="og:image" content="https://www.smu.edu/-/media/Site/DevelopmentExternalAffairs/MarketingCommunications/digital-marketing/dallas-hall-sunset.png">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://metatags.io/">
+<meta property="twitter:title" content="SMU | World Changers Shaped Here">
+<meta property="twitter:description" content="A nationally ranked private university located near the heart of Dallas, SMU is a distinguished center for global research with a liberal arts tradition.">
+<meta property="twitter:image" content="https://www.smu.edu/-/media/Site/DevelopmentExternalAffairs/MarketingCommunications/digital-marketing/dallas-hall-sunset.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.smu.edu/",
+      "name": "Southern Methodist University",
+      "description": "Discover world-class education at SMU in Dallas. Explore diverse programs, cutting-edge research, and vibrant campus life. World changers shaped here.",
+      "publisher": {
+        "@id": "https://www.smu.edu#organization"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.smu.edu/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "@id": "https://www.smu.edu#organization",
+      "name": "Southern Methodist University",
+      "alternateName": "SMU",
+      "url": "https://www.smu.edu/",
+      "logo": "https://www.smu.edu/assets/images/smu-logo.png",
+      "description": "Discover world-class education at SMU in Dallas. Explore diverse programs, cutting-edge research, and vibrant campus life. World changers shaped here.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6425 Boaz Lane",
+        "addressLocality": "Dallas",
+        "addressRegion": "TX",
+        "postalCode": "75205",
+        "addressCountry": "US"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-214-768-2000",
+          "contactType": "general inquiries",
+          "email": "news@smu.edu",
+          "availableLanguage": ["English"]
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-214-768-2058",
+          "contactType": "admissions office",
+          "email": "admission@smu.edu",
+          "availableLanguage": ["English"]
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/smudallas/",
+        "https://x.com/SMU",
+        "https://www.instagram.com/smudallas/",
+        "https://www.linkedin.com/school/smudallas/",
+        "www.youtube.com/@SMUdallas"
+      ]
+    }
+  ]
+}
+
+</script>
+
+    
+
+</head>
+<body>
+    
+
+
+<div id="smu-main" class="smu-homepage">
+    <div id="top" tabindex="-1">
+        <a class="sr-only sr-only-focusable" href="#main-content">Skip to main content</a>
+
+        <header id="smu-header-main">
+            
+
+
+
+<div class="container-fluid d-flex" id="smu-menu-main">
+    
+<a class="smu-branding__link" href="https://www.smu.edu">
+    <span class="smu-branding-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288.74 84.56" role="img" title="SMU Home">
+            <defs>
+                <style>
+                    .cls-blue-type {
+                        fill: #354ca1;
+                    }
+                </style>
+            </defs>
+            <g id="Layer_2" data-name="Layer 2">
+                <g id="Layer_1-2" data-name="Layer 1">
+                    <path class="cls-blue-type" d="M288.74,77.45a5.05,5.05,0,1,1-5.05-5A5,5,0,0,1,288.74,77.45Zm-.82,0a4.24,4.24,0,1,0-4.24,4.37A4.23,4.23,0,0,0,287.92,77.45Zm-5.29,3h-.81v-6h2.31c1.34,0,1.94.59,1.94,1.66a1.63,1.63,0,0,1-1.39,1.68l1.68,2.66h-.93L283.8,77.8h-1.16v2.66Zm.94-3.35c.78,0,1.66,0,1.66-1,0-.84-.68-1-1.31-1h-1.3v2h.95Z" />
+                    <path class="cls-blue-type" d="M89,70.76Z" />
+                    <path class="cls-blue-type" d="M272.53,1.63H255.16v7s4.17,1.24,4.28,5.1V46.45c0,11.41-4.31,18.78-16.2,18.78-11.53,0-17.47-7.13-17.47-18.78V15.34l0,0c0-6.28,4.41-6.78,4.41-6.78V1.64H201.51v7s4.18,1.25,4.28,5.11h0V47.75c0,20.92,13.31,36,37.44,36,24.48,0,36.17-16.64,36.17-36V14.12c.55-4.94,4.34-5.54,4.34-5.54V1.64H272.53" />
+                    <path class="cls-blue-type" d="M190.05,1.64h-21.6L139.73,29.4,111,1.64H89.41v7s3.92.55,4.37,5.76V69.08c0,5.88-4.45,6.12-4.45,6.12v7.27H118.1V75.21h0c-.09,0-3.81,0-4.34-5V33.53l26,25,26-25V70.24c-.53,4.93-4.25,5-4.34,5h0v7.26h28.77V75.19s-4.45-.24-4.45-6.12V14.37c.44-5.21,4.37-5.76,4.37-5.76v-7" />
+                    <path class="cls-blue-type" d="M38.71,0c-3.54,0-9.14.23-12.18.6C14,2.12,0,9.63,0,25.33,0,36.5,5,43.63,17.3,46.67c14,3.46,26.31,3.46,32.94,4.61S58.31,56,58,59.5,53.43,65.19,50,66a76.4,76.4,0,0,1-12.13.92,55.31,55.31,0,0,1-11.4-1.11,18.45,18.45,0,0,1-12.29-9.44l-12.71.11.1,25.75h7A3.77,3.77,0,0,1,12,79.4a5.28,5.28,0,0,1,1.52.25c6.45,2.76,16.74,4.63,23.33,4.85q1.88.06,3.66.06c8.73,0,18.26-1.21,24.75-5.16S76.9,69.19,77.76,58.93c.93-11.11-6-22.31-22-25.28-13.8-2.56-21.43-2.56-26.7-3.4s-9.45-2.94-9.6-6.07c-.13-3,3.25-5,7.19-6.06a60.66,60.66,0,0,1,13.55-1.45,55.7,55.7,0,0,1,12.63,1.45,20.33,20.33,0,0,1,9.71,5.57c.42,0,11.35-.24,11.35-.24V1.59h-6S67.22,3.3,64.56,3.3a7.76,7.76,0,0,1-1.12-.09A102.28,102.28,0,0,0,38.71,0" />
+                </g>
+            </g>
+        </svg>
+    </span>
+    <span class="smu-branding-text sr-only">SMU</span>
+</a>
+
+    <nav class="main-nav d-print-none" aria-label="Primary menu">
+
+
+<ul class="nav__list">
+        <li class="nav__item">
+            <a class="nav__item-link" href="/academics" target="">Academics</a>
+        </li>
+        <li class="nav__item">
+            <a class="nav__item-link" href="/research" target="">Research</a>
+        </li>
+        <li class="nav__item">
+            <a class="nav__item-link" href="/news" target="">News </a>
+        </li>
+        <li class="nav__item">
+            <a class="nav__item-link" href="https://link.smu.edu/giving/givenow?scode=DMWCACALLALP1PNW2206" target="">Give now</a>
+        </li>
+</ul>        <div class="main-nav__buttons">
+            <button id="flyout-menu-label" class="main-nav__button main-nav__button-menu js-toggle-menu">
+                <span class="menu-icon">
+                    <svg height="12px" viewBox="0 0 12 12" width="12px" aria-hidden="true">
+                        <path d="M12,10 L12,12 L0,12 L0,10 L12,10 Z M12,5 L12,7 L0,7 L0,5 L12,5 Z M12,0 L12,2 L0,2 L0,0 L12,0 Z" fill="#000000"></path>
+                    </svg>
+                </span>
+                <span class="main-nav__button-text">Menu</span>
+            </button>
+			<button id="search-menu-label" class="main-nav__button main-nav__button--search js-toggle-search">
+                <span class="search-icon">
+                    <svg height="12px" viewBox="0 0 12 12" width="12px" aria-hidden="true">
+                        <path d="M5.07692308,0 C7.88083027,0 10.1538462,2.27301589 10.1538462,5.07692308 C10.1538462,6.13253193 9.83167901,7.11289461 9.28030499,7.92505085 L11.8416252,10.5361972 L10.5361973,11.8416251 L7.96466279,9.25313836 C7.14486031,9.82108211 6.1497523,10.1538462 5.07692308,10.1538462 C2.27301589,10.1538462 0,7.88083027 0,5.07692308 C0,2.27301589 2.27301589,0 5.07692308,0 Z M5.07692308,1.84615385 C3.2926185,1.84615385 1.84615385,3.2926185 1.84615385,5.07692308 C1.84615385,6.86122765 3.2926185,8.30769231 5.07692308,8.30769231 C6.86122765,8.30769231 8.30769231,6.86122765 8.30769231,5.07692308 C8.30769231,3.2926185 6.86122765,1.84615385 5.07692308,1.84615385 Z" fill="#000000"></path>
+                    </svg>
+                </span>
+                <span class="main-nav__button-text">Search</span>
+            </button>
+        </div>
+    </nav>
+</div>
+
+
+
+
+
+        </header>
+
+        <div class="wrapper" id="main-content" role="main" tabindex="-1">
+            <div class="container">
+    <div class="row" >
+        <div class="col-md-12">
+            <div >
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="section " >
+    
+
+<section class="section " id="smu-main">
+    
+
+<section class="section " >
+    
+
+<section class="section " >
+    
+
+
+<div class="container-fluid px-0 mb-5">
+<a href="https://www.smu.edu/stories/mustang-momentum"><img class="hero-img" src="https://www.smu.edu/-/media/site/stories/homepage-takeover-hartzell/260016-new-leadership-homepage-takeover-blue.jpg" alt="Hero Banner"></a>
+<div class="row justify-content-center m-3">
+<div class="col-md-8">
+<div class="hero-title">
+<h1>Welcome President Jay Hartzell and our newest leaders.</h1>
+</div>
+<p class="hero-content">This is an exhilarating time on the Hilltop. As SMU builds on the momentum of record applications and fundraising, becoming a Research One university and succeeding in the ACC, dynamic new leaders are joining the team. They bring energy, expertise and a shared commitment to accelerating the University’s upward trajectory.</p>
+<div class="text-center">
+<a href="https://www.smu.edu/stories/mustang-momentum" class="btn btn-danger">Meet These Mustangs</a>
+</div>
+</div>
+</div>
+</div>
+</section><div class="container-fluid">
+    <div class="row" >
+        <div class="col-md-12">
+            <div >
+                
+
+<div class="container-fluid component cta-feature cta-feature-without-image  component-pb-0">
+    <div class="row bg-warning text-dark pb-0">
+
+        <div class="cta-feature-content col-md-6 px-md-0 d-flex flex-column">
+<h2 class="component-cta__heading">Apply now with no application fee</h2>
+            <p class="component-cta__description">To mark joining the Atlantic Coast Conference (ACC), we’re waiving the application fee for all first-year and transfer undergraduate students. </p>
+        </div>
+        <div class="cta-feature-image col-md-6 d-md-flex flex-column">
+            
+                    <div class="component-cta__buttons align-self-md-end">
+                            <div class="component-cta__button">
+                                <a class="component-cta__button-link btn btn-light" href="/admission/visit" target="">Plan your visit</a>
+                            </div>
+                                            </div>
+
+        </div>
+    </div>
+
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+</section>
+</section>
+
+
+<div
+  data-component="HomeIntro_Main"
+  class="home-intro-wrapper home-intro-wrapper--image my-5 pb-0"
+>
+
+  <section class="component component-home-intro">
+    <div class="component-inner">
+      <div class="home-intro__content">
+        <h2 class="home-intro__headline">
+            SMU and Dallas – where you can go all in on you
+        </h2>
+        <p class="home-intro__body">
+            Unleash your potential in a vibrant community that uniquely positions you for limitless opportunities. The optimistic outlook of Dallas is at the heart of SMU, and our enterprising spirit has helped shape Dallas into a global gateway for people of all backgrounds who want to change the world.</p>
+<p class="home-intro__body"><a id="smu-dallas-home" class="btn btn-danger specialty-link" href="https://www.smu.edu/Admission/CampusLife/Dallas">Learn more</a></p>
+      </div>
+      <div class="home-intro__middle">
+        <div class="home-intro__art">
+          <div class="home-intro__figure">
+            <img
+              src="https://www.smu.edu/-/media/site/home/fy25/home-assets/campus-beauty.jpg"
+              class="home-intro__img" alt="Dallas Hall" />
+          </div>
+        </div>
+        <div class="home-intro__quicklinks">
+          <h2 class="home-intro__list-header">Quick Links</h2>
+          <ul class="home-intro__list">
+            <li class="home-intro__list-item"><a href="/admission" class="home-intro__link">Undergraduate Admission</a>
+                <ul style="list-style: none;">
+                    <li style="display: none;" class="home-intro__list-item"></li>
+                    <li class="home-intro__list-item"><a href="/admission/financialaid" class="home-intro__link">Financial Assistance</a>
+                    </li>
+                    <li class="home-intro__list-item"><a href="/admission/apply/firstyear/datesanddeadlines" class="home-intro__link">Application Deadlines</a>
+                    </li>
+                    <li class="home-intro__list-item"><a href="/admission/academics/faqsacademics" class="home-intro__link">FAQs</a>
+                    </li>
+                </ul>
+            </li>
+           <li class="home-intro__list-item"><a href="https://www.smu.edu/graduate-programs" class="home-intro__link">Graduate Programs</a>
+            </li>
+            <li class="home-intro__list-item"><a href="https://www.smu.edu/Research" class="home-intro__link">Research</a>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+
+<section id="areas-of-study">
+<div data-component="ScrollerMarquee" class="component component-scroller-marquee">
+    <div class="component-inner">
+        <h2 class="marquee__title">Areas of study</h2>
+        <div class="marquee__tracks js-scroller-marquee">
+            <div class="marquee__track" style="transform: translate3d(-505.255px, 0px, 0px);">
+                <span class="marquee-track__item"><a href="https://www.smu.edu/cox/business-degrees/undergraduate/bachelor-business-administration/curriculum/accounting" class="marquee-track__item-link">Accounting</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/meadows/areasofstudy" class="marquee-track__item-link">Arts</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/undergraduate-minors-and-programs/interdisciplinary-studies/biochemistry" class="marquee-track__item-link">Biochemistry</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/departments/chemistry/" class="marquee-track__item-link">Chemistry</a></span><span class="marquee-track__item"><a href="/admission/academics/majors" class="marquee-track__item-link">Creative Computing</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/meadows/areasofstudy/dance/undergraduatestudies/danceperformancebfa" class="marquee-track__item-link">Dance</a></span>
+            </div>
+            <div class="marquee__track" style="transform: translate3d(366.609px, 0px, 0px);">
+                <span class="marquee-track__item"><a href="https://www.smu.edu/lyle/undergraduate" class="marquee-track__item-link">Engineering</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/departments/history" class="marquee-track__item-link">History</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/undergraduate-minors-and-programs/interdisciplinary-studies/ehrp/" class="marquee-track__item-link">Human Rights</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/undergraduate-minors-and-programs/interdisciplinary-studies/international-area-studies" class="marquee-track__item-link">International Studies</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/meadows/areasofstudy/journalism" class="marquee-track__item-link">Journalism</a></span>
+            </div>
+            <div class="marquee__track" style="transform: translate3d(-295.56px, 0px, 0px);">
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/departments/math" class="marquee-track__item-link">Mathematics</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/meadows/areasofstudy/music" class="marquee-track__item-link">Music</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/departments/physics/undergraduate" class="marquee-track__item-link">Physics</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/departments/political-science" class="marquee-track__item-link">Political Science</a></span>
+                <span class="marquee-track__item"><a href="https://www.smu.edu/dedman/academics/departments/psychology" class="marquee-track__item-link">Psychology</a></span><span class="marquee-track__item"><a href="/admission/academics/majors" class="marquee-track__item-link">Theatre</a></span></div>
+        </div>
+        <p class="scroller-marquee-cta"><a href="https://www.smu.edu/academics/degrees-and-programs" class="scroller-marquee-button">Explore degrees and programs</a></p>
+    </div>
+</div>
+</section>
+
+<section class="bg-danger component-wrapper component-wrapper--red " id="large-callout-section">
+    <div class="container">
+    <div class="row" >
+        <div class="col-md-12">
+            <div class="mb-4">
+                
+
+<div class="component component-video component-video--left text-light " role="group" aria-label="Tour SMU with us!">
+    <div class="component-inner">
+        <div class="video-wrapper">
+            <div class="video-wrapper-inner">
+                <div class="overlay-wrapper">
+                    <button class="video-button js-video-play" tabindex="0" aria-label="Play Video: Tour SMU with us!">
+                            <img class="thumbnail-image" src="https://i.ytimg.com/vi/CRDEZ8wNGh8/hq720.jpg" alt="Poster image from YouTube video">
+                        <span class="video-play-button">
+                            <svg aria-hidden="true" height="100%" viewbox="0 0 85 85" width="100%">
+                                <g fill="none" fill-rule="evenodd">
+                                    <circle cx="42.5" cy="42.5" fill="#FFF" r="42.5"></circle>
+                                    <path d="M42.5 0C19.028 0 0 19.028 0 42.5S19.028 85 42.5 85 85 65.972 85 42.5 65.972 0 42.5 0zm0 1.393c22.703 0 41.107 18.404 41.107 41.107S65.203 83.607 42.5 83.607 1.393 65.203 1.393 42.5 19.797 1.393 42.5 1.393z" fill="#000" fill-rule="nonzero"></path>
+                                    <path d="M58 43.352L36 62V24z" fill="#000"></path>
+                                </g>
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+                <div class="embedded-video video-player-wrapper" data-youtube-id="CRDEZ8wNGh8">
+                    
+                </div>
+            </div>
+        </div>
+        <div class="video-content">
+            <p class="component-overline">Video</p>
+<h2 class="video-title">Tour SMU with us!</h2>
+            <div class="video-description">
+                <p>Explore the Hilltop – from the resources that drive academic success and the spirit and traditions that energize student life to ways to get involved on campus, how you can stay active, and so much more! </p>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+
+<div data-component="Stat" class="component component-stat component-stat--row">
+    <div class="component-inner">
+        <div class="component-stat__header">
+            <h2 class="component-stat__heading">You Belong Here</h2>
+            <p class="component-stat__description">See why applying to SMU is the first step in making your college experience one that defines your future success.</p>
+        </div>
+        <ul class="component-stat__list">
+            <li class="component-stat__item component-stat__item--black">
+               <!-- <div class="component-stat__item-image" style="background-image: url(&quot;/-/media/site/developmentexternalaffairs/marketingcommunications/digital-marketing/stat-1.jpeg&quot;);"></div>-->
+                <h2 class="component-stat__item-value">Top 25%</h2>
+                <div class="component-stat__item-description">
+                    <p>SMU ranked among the "Best National Universities" by <em>U.S. News &amp; World Report</em> (2025).</p>
+                </div>
+            </li>
+            <li class="component-stat__item component-stat__item--blue bg-primary">
+                <h2 class="component-stat__item-value">3 out of 4</h2>
+                <div class="component-stat__item-description">
+                    <p>Three out of every four undergraduate students receive scholarships and/or financial aid. With plenty of financial aid options available, 73% of students graduate without any student debt at all.</p>
+                </div>
+            </li>
+            <li class="component-stat__item component-stat__item--yellow bg-yellow bg-warning">
+                <h2 class="component-stat__item-value">No. 4</h2>
+                <div class="component-stat__item-description">
+                    <p>Dallas-Fort Worth is the fourth largest metro area in the United States. SMU integrates internships and experiential learning opportunities outside of the classroom so you build experience before applying for a job.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<section class="component-group component-group--home-news-events " >
+    
+
+<section class="component component-newslist component-newslist--feature " >
+    
+
+<section class="component-inner " >
+    
+
+
+<section class="page-content-block-wrapper  component-pb-0">
+    <section class="page-content-block component-text  ">
+                <h2 style="line-height: 0;"><a style="font-family: 'america-cond', sans-serif;line-height: 1;text-transform: uppercase;text-decoration: none !important;font-size:24px;box-shadow: none;" href="/news">News</a></h2>
+
+    </section>
+</section>
+
+
+<div class="component component-newslist component-newslist--collage">
+    <div class="component-inner">
+        <h2 class="news-list__header"></h2>
+        <ul class="component-newslist__list">
+
+                <li class="tease tease--news">
+                    <article role="group" aria-label="news article">
+                            <div class="tease-art">
+                                <a class="tease-image-link" href="/news/latest/smu-mourns-friend-and-renowned-arts-patron-marlyne-sexton" aria-label="SMU mourns friend and renowned arts patron G. Marlyne Sexton">
+                                    <div class="tease-figure">
+                                        <img src="/-/media/site/news/featured/fy26/sexton.jpg?h=1000&amp;iar=0&amp;w=1000&amp;hash=1C3202B4F9F7E50672F557BD1B58CBA6" alt="G. Marlyne Sexton" width="1000" height="1000" DisableWebEdit="True" />
+                                    </div>
+                                </a>
+                            </div>
+                        <div class="tease-content">
+                            <div class="tease-titles">
+                                <h2 class="tease-title">
+                                    <a class="tease-title-link" href="/news/latest/smu-mourns-friend-and-renowned-arts-patron-marlyne-sexton">
+                                        SMU mourns friend and renowned arts patron G. Marlyne Sexton
+                                    </a>
+                                </h2>
+                            </div>
+                            <div class="tease-description">
+
+                                    <p>A proud SMU parent, Sexton’s generous contributions to the Meadows School of the Arts have supported and created vital facilities, programming and leadership positions that will inspire its students for years to come. </p>
+
+                            </div>
+
+                                <p class="tease-date">
+                                    June 20, 2025
+                                </p>
+                        </div>
+                    </article>
+                </li>
+        </ul>
+    </div>
+</div>
+
+<div class="component component-newslist component-newslist--basic">
+    <div class="component-inner">
+        <h2 class="news-list__header">News</h2>
+        <ul class="component-newslist__list">
+
+                <li class="tease tease--news">
+                    <article role="group" aria-label="news article">
+                            <div class="tease-art">
+                                <a class="tease-image-link" href="/news/latest/shilo-brooks-named-president-ceo-of-bush-presidential-center" aria-label="Shilo Brooks named President and CEO of Bush Presidential Center">
+                                    <div class="tease-figure">
+                                        <img src="/-/media/site/news/featured/fy25/gm2_1135-20250519-gwbpc-ceo-announcement-1010-2.jpeg?h=2741&amp;iar=0&amp;w=4000&amp;hash=4A7DC52A541A0F5984FA6FADF9EA5711" alt="" width="4000" height="2741" DisableWebEdit="True" />
+                                    </div>
+                                </a>
+                            </div>
+                        <div class="tease-content">
+                            <div class="tease-titles">
+                                <h2 class="tease-title">
+                                    <a class="tease-title-link" href="/news/latest/shilo-brooks-named-president-ceo-of-bush-presidential-center">
+                                        Shilo Brooks named President and CEO of Bush Presidential Center
+                                    </a>
+                                </h2>
+                            </div>
+                            <div class="tease-description">
+
+                                    <p>SMU welcomes Shilo Brooks to the Hilltop as president and CEO of the George W. Bush Presidential Center. Concurrent with his appointment at the Bush Center, Brooks will join SMU as professor of practice in political science, senior fellow at the Center for Presidential History, and senior fellow at the John G. Tower Center for Public Policy and International Affairs. See links for more information from the <a href="https://www.bushcenter.org/newsroom/shilo-brooks-named-president-ceo-of-the-george-w-bush-presidential-center">Bush Presidential Center</a> and the <a href="https://www.dallasnews.com/business/2025/05/19/bush-center-taps-energetic-west-texas-native-as-its-next-ceo"><em>Dallas Morning News.</em></a></p>
+
+                            </div>
+
+                                <p class="tease-date">
+                                    May 19, 2025
+                                </p>
+                        </div>
+                    </article>
+                </li>
+                <li class="tease tease--news">
+                    <article role="group" aria-label="news article">
+                            <div class="tease-art">
+                                <a class="tease-image-link" href="/ignited/news/gifts/donors-exceed-goal-during-smu-ignited" aria-label="Donors give more than $1.64&amp;nbsp;billion during SMU&amp;nbsp;Ignited">
+                                    <div class="tease-figure">
+                                        <img src="/-/media/images/ignited/2505020_gr89205-large.jpeg?h=853&amp;iar=0&amp;w=1280&amp;hash=D1FFE98F9D409A912F7E21694F560544" alt="" width="1280" height="853" DisableWebEdit="True" />
+                                    </div>
+                                </a>
+                            </div>
+                        <div class="tease-content">
+                            <div class="tease-titles">
+                                <h2 class="tease-title">
+                                    <a class="tease-title-link" href="/ignited/news/gifts/donors-exceed-goal-during-smu-ignited">
+                                        Donors give more than $1.64&nbsp;billion during <em>SMU&nbsp;Ignited</em>
+                                    </a>
+                                </h2>
+                            </div>
+                            <div class="tease-description">
+
+                                    <p>Thanks to more than 67,500 donors, volunteers and supporters,&nbsp;<em>SMU&nbsp;Ignited: Boldly Shaping Tomorrow</em>&nbsp;has exceeded its $1.5&nbsp;billion goal three years ahead of schedule.&nbsp;The University announced that the campaign total will be more than $1.64 billion, placing it among the largest private university campaigns in Texas history.</p>
+
+                            </div>
+
+                        </div>
+                    </article>
+                </li>
+                <li class="tease tease--news">
+                    <article role="group" aria-label="news article">
+                            <div class="tease-art">
+                                <a class="tease-image-link" href="/news/research/ancient-dna-picuris-pueblo" aria-label="Federal tribe uses ancient DNA to establish genetic link to ancestral sacred sites">
+                                    <div class="tease-figure">
+                                        <img src="/-/media/images/news/science-and-research-press-release-images/pueblo-boniyo-is-the-largest-great-house-built-by-chacoans.jpg?h=800&amp;iar=0&amp;w=1200&amp;hash=EEC80FA83D4CF071FEEBCC551A93B999" alt="Pueblo Boniyo is the largest Great House built by Chacoans as a gathering place for visitors from throughout the region" width="1200" height="800" DisableWebEdit="True" />
+                                            <div class="tease-figure-caption">
+                                                <span class="sr-only">Figure 3: </span>
+                                                Pueblo Bonito is the largest Great House built by Chacoans as a gathering place for visitors throughout the region. Ancient DNA has established a genetic link to Pueblo Bonito for the Picuris Pueblo tribe. 
+                                            </div>
+                                    </div>
+                                </a>
+                            </div>
+                        <div class="tease-content">
+                            <div class="tease-titles">
+                                <h2 class="tease-title">
+                                    <a class="tease-title-link" href="/news/research/ancient-dna-picuris-pueblo">
+                                        Federal tribe uses ancient DNA to establish genetic link to ancestral sacred sites
+                                    </a>
+                                </h2>
+                            </div>
+                            <div class="tease-description">
+
+                                    <p>The Picuris Pueblo initiated the research to show their ties to Chaco Canyon, the center of an Ancestral Pueblo regional interaction system and now a World Heritage site located in northwestern New Mexico.</p>
+
+                            </div>
+
+                                <p class="tease-date">
+                                    April 30, 2025
+                                </p>
+                        </div>
+                    </article>
+                </li>
+        </ul>
+    </div>
+</div>
+
+
+<section class="page-content-block-wrapper  component-pb-0">
+    <section class="page-content-block component-text  ">
+                <div class="viewall p-0 text-left" >
+<a class="tease-button text-white text-decoration-none" style="box-shadow: none; text-decoration: none;" href="/news">Read more news</a>
+</div>
+
+    </section>
+</section>
+
+</section>
+</section>
+
+<section class="component component-event-list component-event-list--center component-event-list--images component-event-list--feature " >
+    
+
+<section class="component-inner " >
+    
+
+
+<h2 class="event-list__header">
+  <a style="font-size: 24px" href="https://calendar.smu.edu/">Events</a>
+</h2>
+<div class="event-list__list">
+
+
+  <!-- start: calendar.smu.edu feed -->
+  <style>
+    .component-event-list .tease-date:after {
+      content: " ";
+    }
+  </style>
+  <script
+    type="text/javascript"
+    src="https://code.jquery.com/jquery-1.11.0.min.js"
+  ></script>
+  <script
+    type="text/javascript"
+    src="https://calendar.smu.edu/Scripts/core.js?v=2021.1.0"
+  ></script>
+  <script type="text/javascript">
+
+    ActiveData.Events(
+        "https://calendar.smu.edu/handlers/query.ashx?id=376e192d925f496fbab2094b42f4e842&tenant=&site=",
+        function (response) {$("#809e2c6997a746f380ac8826c53f2546").append(response.data);}
+    );
+  </script>
+  <div id="809e2c6997a746f380ac8826c53f2546"></div>
+  <!--   end: calendar.smu.edu feed -->
+</div>
+
+
+<div class="tease-cta viewall" style="clear: both">
+  <a class="tease-button" href="https://calendar.smu.edu/">View more events</a>
+</div>
+
+</section>
+</section>
+</section>
+        </div>
+
+        
+
+
+<footer class="footer footer--no-subscribe">
+
+
+<div class="footer-top"><div class="footer-top-inner"><div class="footer-ctas"><a href="/Admission/Apply" class="footer__cta-button"><span class="footer__cta-button-text">Apply Now</span></a><a href="/Admission/Visit" class="footer__cta-button"><span class="footer__cta-button-text">Visit Us</span></a></div><a href="#top" class="back-to-top" role="button"><svg aria-hidden="true" width="14px" height="14px" viewBox="0 0 14 14"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><path d="M7.07106781,1.42152956e-12 L14.1421356,7.07106781 L12.7279221,8.48528137 L8,3.757 L8,14 L6,14 L6,3.899 L1.41421356,8.48528137 L5.97299987e-12,7.07106781 L7.07106781,1.42152956e-12 Z" fill="#000000"></path></g></svg><span class="back-to-top__text">Back to top</span></a></div></div>
+<div class="footer-links">
+            <div class="footer-links-group">
+                <h2 class="footer-links__heading">Academics</h2>
+                <ul class="footer-links__list">
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/cox" target="" title="Cox School of Business">Cox School of Business</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/dedman" target="" title="Dedman College of Humanities and Sciences">Dedman College of Humanities and Sciences</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/law" target="" title="Dedman School of Law">Dedman School of Law</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/lyle" target="" title="Lyle School of Engineering">Lyle School of Engineering</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/meadows" target="" title="Meadows School of the Arts">Meadows School of the Arts</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/moody" target="" title="Moody School of Graduate and Advanced Studies">Moody School of Graduate and Advanced Studies</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/perkins" target="" title="Perkins School of Theology">Perkins School of Theology</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/simmons" target="" title="Simmons School of Education &amp; Human Development">Simmons School of Education & Human Development</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/cape" target="" title="SMU CAPE">SMU CAPE</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/libraries" target="" title="SMU Libraries">SMU Libraries</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/guildhall" target="" title="SMU Guildhall">SMU Guildhall</a>
+                            </li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h2 class="footer-links__heading">Audience Links</h2>
+                <ul class="footer-links__list">
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/infofor/students" target="" title="Undergraduate Students">Undergraduate Students</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/moody" target="" title="Graduate Students">Graduate Students</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/alumni" target="" title="Alumni">Alumni</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/infofor/faculty-staff" target="" title="Faculty &amp; Staff">Faculty & Staff</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/news" target="" title="Media">Media</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/studentaffairs" target="" title="Parents">Parents</a>
+                            </li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h2 class="footer-links__heading">Quick Links</h2>
+                <ul class="footer-links__list">
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://giving.smu.edu" target="" title="Giving to SMU">Giving to SMU</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/corporate-foundation-relations" target="" title="Corporate and Foundation Relations">Corporate and Foundation Relations</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/ciq" target="" title="Office of Cultural Intelligence">Office of Cultural Intelligence</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/bushcenter" target="" title="Bush Center">Bush Center</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://smu.bncollege.com/shop/smu/home" target="" title="SMU Store">SMU Store</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/enrollmentservices/registrar/academiccalendarscoursecatalogs/academiccalendars" target="" title="Academic Calendar">Academic Calendar</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/academic-ceremonies" target="" title="Academic Ceremonies">Academic Ceremonies</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://calendar.smu.edu/" target="" title="Events Calendar">Events Calendar</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/businessfinance/hr/workingatsmu" target="" title="Employment">Employment</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/admission/visit/virtualtour" target="" title="Virtual Tour">Virtual Tour</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/stories" target="" title="SMU Stories">SMU Stories</a>
+                            </li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h2 class="footer-links__heading">Get in Touch</h2>
+                <ul class="footer-links__list">
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/aboutsmu/contactsmu" target="" title="Contact Us">Contact Us</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/aboutsmu/maps" target="" title="Maps Directions">Maps Directions</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/compliance" target="" title="Compliance">Compliance</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/legaldisclosures" target="" title="Legal Disclosures">Legal Disclosures</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/legaldisclosures/privacystatement" target="" title="Privacy Policy Statement">Privacy Policy Statement</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/sexualharassment" target="" title="Report Sexual Harassment">Report Sexual Harassment</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/studentaffairs/get-help/bert" target="" title="Reporting a Bias Incident">Reporting a Bias Incident</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/aware" target="" title="SMU Aware">SMU Aware</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="/businessfinance/risk-management/emergency-management-fire-safety" target="" title="Emergency Preparedness">Emergency Preparedness</a>
+                            </li>
+                </ul>
+            </div>
+            <div class="footer-links-group">
+                <h2 class="footer-links__heading">Follow Us</h2>
+                <ul class="footer-links__list">
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://www.facebook.com/smudallas" target="" title="Facebook">Facebook</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://www.instagram.com/smudallas/" target="" title="Instagram">Instagram</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://www.linkedin.com/school/smudallas/mycompany/" target="" title="LinkedIn">LinkedIn</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://www.youtube.com/channel/UCbLRmiYkXF2YHOXzIqasjzg" target="" title="YouTube">YouTube</a>
+                            </li>
+                            <li class="footer-links__item">
+                                <a class="footer-links__item-link" href="https://twitter.com/smu/" target="" title="X">X</a>
+                            </li>
+                </ul>
+            </div>
+</div>
+    <div class="footer-bottom">
+        <div class="footer__SMU-logo">
+            
+
+    <a class="smu-branding__link" href="/">
+        <img src="/-/media/site/brand/logos/main/logobluetype2x.png?h=170&amp;iar=0&amp;w=578&amp;hash=CF37EB998B1A32C1F8F475E5DE8E458C" alt="SMU | World Changers Shaped Here" width="578" height="170" DisableWebEdit="False" />
+	</a>
+
+        </div>
+        <p class="footer__SMU-copyright">
+             &copy; Southern Methodist University
+        </p>
+    </div>
+</footer>
+
+
+<!-- home scripts -->
+<script>parcelRequire=function(e,r,t,n){var i,o="function"==typeof parcelRequire&&parcelRequire,u="function"==typeof require&&require;function f(t,n){if(!r[t]){if(!e[t]){var i="function"==typeof parcelRequire&&parcelRequire;if(!n&&i)return i(t,!0);if(o)return o(t,!0);if(u&&"string"==typeof t)return u(t);var c=new Error("Cannot find module '"+t+"'");throw c.code="MODULE_NOT_FOUND",c}p.resolve=function(r){return e[t][1][r]||r},p.cache={};var l=r[t]=new f.Module(t);e[t][0].call(l.exports,p,l,l.exports,this)}return r[t].exports;function p(e){return f(p.resolve(e))}}f.isParcelRequire=!0,f.Module=function(e){this.id=e,this.bundle=f,this.exports={}},f.modules=e,f.cache=r,f.parent=o,f.register=function(r,t){e[r]=[function(e,r){r.exports=t},{}]};for(var c=0;c<t.length;c++)try{f(t[c])}catch(e){i||(i=e)}if(t.length){var l=f(t[t.length-1]);"object"==typeof exports&&"undefined"!=typeof module?module.exports=l:"function"==typeof define&&define.amd?define(function(){return l}):n&&(this[n]=l)}if(parcelRequire=f,i)throw i;return f}({"Z7tt":[function(require,module,exports) {
+    "use strict";function e(e,o,t,n){var r,i=!1,u=0;function c(){r&&clearTimeout(r)}function a(){for(var a=arguments.length,f=new Array(a),v=0;v<a;v++)f[v]=arguments[v];var d=this,l=Date.now()-u;function s(){u=Date.now(),t.apply(d,f)}i||(n&&!r&&s(),c(),void 0===n&&l>e?s():!0!==o&&(r=setTimeout(n?function(){r=void 0}:s,void 0===n?e-l:e)))}return"boolean"!=typeof o&&(n=t,t=o,o=void 0),a.cancel=function(){c(),i=!0},a}function o(o,t,n){return void 0===n?e(o,t,!1):e(o,n,!1!==t)}Object.defineProperty(exports,"__esModule",{value:!0}),exports.debounce=o,exports.throttle=e;
+    },{}],"Focm":[function(require,module,exports) {
+    "use strict";var e=require("throttle-debounce");function t(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}function n(e,t){for(var n=0;n<t.length;n++){var r=t[n];r.enumerable=r.enumerable||!1,r.configurable=!0,"value"in r&&(r.writable=!0),Object.defineProperty(e,r.key,r)}}function r(e,t,r){return t&&n(e.prototype,t),r&&n(e,r),e}var i=function(){function e(n){t(this,e),n.classList.add("active"),n.addEventListener("click",this.play)}return r(e,[{key:"play",value:function(e){var t=e.target.closest(".component-video");if(!t)throw new Error("Elements with a .js-video-play button must be wrapped in a .component-video class.");var n=t.querySelector(".overlay-wrapper"),r=t.querySelector(".video-player-wrapper"),i=r.dataset.youtubeId;n.classList.toggle("overlay-wrapper-hidden"),new YT.Player(r,{width:"960",height:"540",videoId:i,events:{onReady:function(e){e.target.playVideo()}}})}}]),e}(),o=function(){var e=document.querySelectorAll(".js-video-play");e.length<1||(!function(){var e=document.createElement("script");e.src="https://www.youtube.com/iframe_api";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)}(),window.onYouTubeIframeAPIReady=function(){e.forEach(function(e){return new i(e)})})};window.addEventListener("DOMContentLoaded",o);var s=function(){function n(r){t(this,n),"undefined"!=typeof IntersectionObserver&&(this.marquee=r,this.tracks=r.querySelectorAll(".marquee__track"),this.ww=window.innerWidth,this.wh=window.innerHeight,this.observerOptions={rootMargin:"0px",threshold:[0,1]},this.listening=!1,this.scrollWindowY=0,this.observer=null,this.boundScrollHandler=(0,e.throttle)(10,this.scrollHandler.bind(this)),this.setupTracks(),this.init())}return r(n,[{key:"setupTracks",value:function(){var e=this,t=[];this.tracks.forEach(function(n,r){var i=n.children,o=n.offsetHeight,s=Array.from(i).reduce(function(e,t){var n=window.getComputedStyle(t).marginLeft;return e+t.offsetWidth+parseFloat(n)},e.wh),l=n.offsetTop+8*r,a={el:n,scrollable:s-e.ww-Math.floor(e.wh/1.25),height:o,posY:l};t.push(a)}),this.tracks=t}},{key:"init",value:function(){this.observer=new IntersectionObserver(this.intersectionHandler.bind(this),this.observerOptions),this.observer.observe(this.marquee)}},{key:"scrollHandler",value:function(){var e=this;if(!1!==this.listening){var t=window.scrollY;this.tracks.forEach(function(n,r){var i=(e.wh+t-n.posY)/(e.wh+n.height),o=(n.scrollable*i).toFixed(3);r%2==0&&(o*=-1),n.el.style.transform="translate3d(".concat(o,"px, 0, 0)")})}}},{key:"setupScrollListener",value:function(){this.listening=!0,this.scrollWindowY=window.scrollY,window.addEventListener("scroll",this.boundScrollHandler)}},{key:"removeScrollListener",value:function(){this.listening=!1,this.scrollWindowY=0,window.removeEventListener("scroll",this.boundScrollHandler)}},{key:"intersectionHandler",value:function(e){var t=this;e.forEach(function(e){e.isIntersecting&&!t.listening?t.setupScrollListener():!e.isIntersecting&&t.listening&&t.removeScrollListener()})}}]),n}(),l=function(){document.querySelectorAll(".js-scroller-marquee").forEach(function(e){return new s(e)})};window.addEventListener("load",l);
+    },{"throttle-debounce":"Z7tt"}]},{},["Focm"], null)
+    </script>
+    <script>
+    // old js for the search form
+    
+    function SubmitSearch(sVal, site, e) {
+      var keynum;
+      keynum = 0;
+    
+      if(window.event) {
+        keynum = e.keyCode;
+      }
+      else if(e.which) {
+        keynum = e.which;
+      }
+      if (keynum == 13) {
+        document.location.href='https://www.smu.edu/search?q=' + sVal;
+        return false;
+      }
+    }
+
+
+
+    $( document ).ready(function() {
+        $('#searchbutton').on('click', function(event) {
+            event.preventDefault();
+            console.log('clicked');
+            var sVal = $('#q2').val();
+            document.location.href='https://www.smu.edu/search?q=' + sVal;
+        });
+    });
+
+document.addEventListener('DOMContentLoaded', (event) => {
+    // Get update the aria label for the video the button element - required for accessibility
+    let button = document.querySelector('#large-callout-section button.video-button');
+
+    // Change the aria-label of the button
+    if (button) {
+        button.setAttribute('aria-label', 'Play Video for Tour SMU You Belong Here!');
+    }
+});
+
+    </script>
+
+
+
+
+        
+
+
+<section id="flyout-menu-main" class="overlay-menu" data-component="Menu_Main">
+    <div class="overlay-menu__cover js-toggle-menu"></div>
+    <div id="flyout-overlay" class="overlay-inner" role="dialog" aria-modal="true" aria-labelledby="flyout-menu-main-label">
+        <h2 class="sr-only" id="flyout-menu-main-label">Primary navigation menu</h2>
+        <nav class="overlay-nav" tabindex="-1">
+            <div class="menu--main">
+                <div class="menu__buttons">
+                    <button class="menu__button menu__close js-toggle-menu">
+                        <span class="close-icon">
+                            <svg height="12px" viewBox="0 0 12 12" width="12px" aria-hidden="true">
+                                <path d="M10.5714286,-1.97196037e-10 L12,1.43762207 L7.436,6.008 L12,10.5714286 L10.5661621,12 L6.005,7.442 L1.45672607,12 L6.29639743e-11,10.5714286 L4.566,6.005 L1.19486317e-10,1.44293213 L1.42857143,-9.82968151e-11 L6,4.572 L10.5714286,-1.97196037e-10 Z" fill="#000000" stroke="none"></path>
+                            </svg>
+                        </span>
+                        <span class="menu__button-text"><span class="sr-only">Close </span>Menu</span>
+                    </button>
+                    <button id="flyout-menu-open" class="menu__button menu__button--search js-toggle-search">
+                        <span class="search-icon">
+                            <svg height="12px" viewBox="0 0 12 12" width="12px" aria-hidden="true">
+                                <path d="M5.07692308,0 C7.88083027,0 10.1538462,2.27301589 10.1538462,5.07692308 C10.1538462,6.13253193 9.83167901,7.11289461 9.28030499,7.92505085 L11.8416252,10.5361972 L10.5361973,11.8416251 L7.96466279,9.25313836 C7.14486031,9.82108211 6.1497523,10.1538462 5.07692308,10.1538462 C2.27301589,10.1538462 0,7.88083027 0,5.07692308 C0,2.27301589 2.27301589,0 5.07692308,0 Z M5.07692308,1.84615385 C3.2926185,1.84615385 1.84615385,3.2926185 1.84615385,5.07692308 C1.84615385,6.86122765 3.2926185,8.30769231 5.07692308,8.30769231 C6.86122765,8.30769231 8.30769231,6.86122765 8.30769231,5.07692308 C8.30769231,3.2926185 6.86122765,1.84615385 5.07692308,1.84615385 Z" fill="#000000"></path>
+                            </svg>
+                        </span>
+                        <span class="menu__button-text">Search</span>
+                    </button>
+                </div>
+
+
+
+
+
+        <div class="menu-group">
+            <h3 class="menu__heading">
+                <a class="menu__heading-link" href="/admission" target="">Admission</a>
+            </h3>
+                <ul class="menu__list">
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission" target="">Undergraduate Admission</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/moody" target="">Graduate Admission</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission/apply" target="">Apply Now</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission/visit" target="">Visit SMU</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission/financialaid" target="">Financial Aid</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="https://admission.smu.edu/register/info" target="">Request Information</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission/connectwithus/parents" target="">Parent Information</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission/visit/virtualtour" target="">Virtual Tour</a>
+                        </li>
+                </ul>
+        </div>
+        <div class="menu-group">
+            <h3 class="menu__heading">
+                <a class="menu__heading-link" href="/admission/academics" target="">Academics</a>
+            </h3>
+                <ul class="menu__list">
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission/academics/schools" target="">Overview</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/academics/degrees-and-programs" target="">Degrees and Programs</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/online" target="">Online Learning</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/research" target="">SMU Research</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/cox" target="">Cox School of Business</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/dedman" target="">Dedman College of Humanities and Sciences</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/law" target="">Dedman School of Law</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/lyle" target="">Lyle School of Engineering</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/meadows" target="">Meadows School of the Arts</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/moody" target="">Moody School of Graduate and Advanced Studies</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/perkins" target=""> Perkins School of Theology </a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/simmons" target="">Simmons School of Education and Human Development</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/guildhall" target="">SMU Guildhall</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/libraries" target="">Libraries</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/academic-ceremonies" target="">Academic Ceremonies</a>
+                        </li>
+                </ul>
+        </div>
+        <div class="menu-group">
+            <h3 class="menu__heading">
+                <a class="menu__heading-link" href="/studentaffairs" target="">Student Life</a>
+            </h3>
+                <ul class="menu__list">
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/studentaffairs/housing" target="">Residence Life</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="https://smu.campusdish.com/" target="">Dining</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/studentaffairs/health-center" target="">Health Center</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/studentaffairs/fraternity-sorority-life" target="">Fraternity and Sorority Life</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/studentaffairs/student-activities" target="">Activities and Organizations</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/studentaffairs/campus-recreation" target="">Fitness and Recreation</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/studentaffairs/campus-recreation/programs/sport-clubs" target="">Sport Clubs</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/studentaffairs/religious-life" target="">Spiritual Life</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/admission/campuslife/dallas-redirect" target="">SMU and Dallas</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="" target="">Virtual Tour</a>
+                        </li>
+                </ul>
+        </div>
+        <div class="menu-group">
+            <h3 class="menu__heading">
+                <a class="menu__heading-link" href="/aboutsmu" target="">About</a>
+            </h3>
+                <ul class="menu__list">
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/aboutsmu" target="">About SMU</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/aboutsmu/administration" target="">Administration</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/aboutsmu/core-values" target="">Core Values</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/ciq" target="">Cultural Intelligence</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/aboutsmu/maps" target="">Maps and Directions</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/aboutsmu/mission" target="">Mission Statement</a>
+                        </li>
+                        <li class="menu__item">
+                            <a class="menu__item-link" href="/aboutsmu/strategicplan" target="">Strategic Plan</a>
+                        </li>
+                </ul>
+        </div>
+
+
+
+
+<div class="menu-group">
+<ul class="menu__list menu__list--big">
+    <li class="menu__item">
+    <a class="menu__item-link" href="https://www.smu.edu/news">News</a></li>
+    <li class="menu__item"><a class="menu__item-link" href="https://calendar.smu.edu/">Events</a></li>
+    <li class="menu__item">
+    <a class="menu__item-link" href="https://smumustangs.com/">Athletics</a>
+    </li>
+    <li class="menu__item"><a class="menu__item-link" href="https://www.smu.edu/research">Research</a></li>
+<li class="menu__item"><a class="menu__item-link" href="https://www.smu.edu/corporate-foundation-relations">Corporate and Foundation Relations</a></li>
+    <li class="menu__item">
+    <a class="menu__item-link" href="https://www.smu.edu/bushcenter">Bush Center</a>&nbsp;    </li>
+    <li class="menu__item">
+    <a class="menu__item-link" href="https://www.smu.edu/admission/apply">Prospective Students</a>&nbsp;    </li>
+    <li class="menu__item">
+    <a class="menu__item-link" href="https://www.smu.edu/infofor/students">Current Students</a>&nbsp;    </li>
+    <li class="menu__item"><a class="menu__item-link" href="https://www.smu.edu/alumni">Alumni</a></li>
+    <li class="menu__item">
+    <a class="menu__item-link" href="https://www.smu.edu/infofor/faculty-staff">Faculty &amp; Staff</a>&nbsp;    </li>
+    <li class="menu__item"><a class="menu__item-link" href="https://www.smu.edu/admission/connectwithus/parents">Parents</a></li>
+ <li class="menu__item"><a class="menu__item-link" href="https://www.smu.edu/academic-ceremonies">Academic Ceremonies</a></li>
+</ul>
+</div>
+
+<div class="menu__ctas"><ul><li class="menu__cta-button d-inline"><a href="https://www.smu.edu/Admission/Apply"><span class="menu__cta-button-text">Apply Now</span></a></li><li class="menu__cta-button d-inline"><a href="https://www.smu.edu/Admission/Visit"><span class="menu__cta-button-text">Visit Us</span></a></li><li class="menu__cta-button d-inline"><a href="https://link.smu.edu/giving/GiveNow?scode=DMWCACALLALP1PNW2206"><span class="menu__cta-button-text">Give</span></a></li></ul></div>
+            </div>
+        </nav>
+    </div>
+</section>
+        
+
+<script>
+    // old js for the search form
+    function SubmitSearch(sVal, site, e) {
+        var keynum;
+        keynum = 0;
+    
+        if(window.event) {
+            keynum = e.keyCode;
+        }
+        else if(e.which) {
+            keynum = e.which;
+        }
+        if (keynum == 13) {
+            // document.location.href='https://www.smu.edu/search?q=' + sVal;
+            let targetUrl;
+                if ($('#smu-main').hasClass('smu-libraries')) {
+                    targetUrl = 'https://www.smu.edu/libraries/find/site-search?q=' + encodeURIComponent(sVal);
+                } else {
+                    targetUrl = 'https://www.smu.edu/search?q=' + encodeURIComponent(sVal);
+                }
+
+            document.location.href = targetUrl;
+            return false;
+        }
+    }
+
+    $( document ).ready(function() {
+
+        $('#smu-main:not(.smu-libraries) #searchbutton').on('click', function(event) {
+            event.preventDefault();
+            console.log('clicked');
+            let sVal = $('#q2').val();
+            document.location.href='https://www.smu.edu/search?q=' + sVal;
+        });
+
+        $('#smu-main.smu-libraries #searchbutton').on('click', function(event) {
+            event.preventDefault();
+            console.log('clicked');
+            let sVal = $('#q2').val();
+            document.location.href='https://www.smu.edu/libraries/find/site-search?q=' + sVal;
+        });
+    });
+
+</script>
+
+<section role="region" id="search-menu-main" class="overlay-menu--search" data-component="MenuSearch_Main">
+    <div class="overlay-menu__cover js-toggle-search"></div>
+    <div class="overlay-inner">
+        <div class="overlay-search-inner">
+            <div id="overlay-search-wrapper" tabindex="-1" class="overlay-search" role="dialog" aria-modal="true" aria-labelledby="search-main-menu-label">
+                <h2 class="sr-only" id="search-main-menu-label">Search the SMU website</h2>
+                <div class="menu__buttons">
+                    <button id="search-menu-open" class="menu__button js-toggle-menu">
+                        <span class="menu-icon">
+                            <svg height="12px" viewbox="0 0 12 12" width="12px" aria-hidden="true">
+                                <path d="M12,10 L12,12 L0,12 L0,10 L12,10 Z M12,5 L12,7 L0,7 L0,5 L12,5 Z M12,0 L12,2 L0,2 L0,0 L12,0 Z" fill="#000000"></path>
+                            </svg>
+                        </span>
+                        <span class="menu__button-text">Menu</span>
+                    </button>
+                    <button class="menu__button menu__close menu__button--search js-toggle-search">
+                        <span class="close-icon">
+                            <svg height="12px" viewbox="0 0 12 12" width="12px" aria-hidden="true">
+                                <path d="M10.5714286,-1.97196037e-10 L12,1.43762207 L7.436,6.008 L12,10.5714286 L10.5661621,12 L6.005,7.442 L1.45672607,12 L6.29639743e-11,10.5714286 L4.566,6.005 L1.19486317e-10,1.44293213 L1.42857143,-9.82968151e-11 L6,4.572 L10.5714286,-1.97196037e-10 Z" fill="#000000" stroke="none"></path>
+                            </svg>
+                        </span>
+                        
+                        <span class="menu__button-text"><span class="sr-only">Close </span>Search</span>
+                    </button>
+                </div>
+
+                <div class="google-search-wrapper">
+                    <div class="overlay__search-bar" role="search">
+                        <h3 class="menu__heading" id="q2-label">Search</h3>
+                        <div class="overlay__search-form">
+                            <div class="overlay__search-form-inner">
+                                <input aria-label="Search the SMU website" onkeydown="return SubmitSearch(this.value, 'default_collection', event)" id="q2" onfocus="if(this.value==='Search')this.value=''" placeholder="Search" name="q2" class="overlay__search-input search-query" type="search">
+                                <a role="button" id="searchbutton" href="#" class="overlay__search-submit" aria-label="Submit Search">
+                                    <span class="overlay__search-submit-icon">
+                                        <svg width="12px" height="12px" viewBox="0 0 12 12"><path fill="#000000" d="M5.07692308,0 C7.88083027,0 10.1538462,2.27301589 10.1538462,5.07692308 C10.1538462,6.13253193 9.83167901,7.11289461 9.28030499,7.92505085 L11.8416252,10.5361972 L10.5361973,11.8416251 L7.96466279,9.25313836 C7.14486031,9.82108211 6.1497523,10.1538462 5.07692308,10.1538462 C2.27301589,10.1538462 0,7.88083027 0,5.07692308 C0,2.27301589 2.27301589,0 5.07692308,0 Z M5.07692308,1.84615385 C3.2926185,1.84615385 1.84615385,3.2926185 1.84615385,5.07692308 C1.84615385,6.86122765 3.2926185,8.30769231 5.07692308,8.30769231 C6.86122765,8.30769231 8.30769231,6.86122765 8.30769231,5.07692308 C8.30769231,3.2926185 6.86122765,1.84615385 5.07692308,1.84615385 Z"></path></svg>
+                                    </span>
+                                    <span class="visually-hidden">Submit</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+    <div class="overlay-search-suggestions">
+        <div class="search-group">
+            <h3 class="menu__overline">Popular Searches</h3>
+            <ul class="menu__list">
+                    <li class="menu__item">
+                        <a class="menu__item-link" href="/infofor/students" target="">Current Students</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__item-link" href="/admission" target="">Undergraduate Admission</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__item-link" href="/moody" target="">Graduate Admission</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__item-link" href="/infofor/faculty-staff" target="">Faculty &amp; Staff</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__item-link" href="/admission/academics/majors" target="">Majors &amp; Minors</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__item-link" href="/graduate-programs" target="">Graduate Programs</a>
+                    </li>
+                    <li class="menu__item">
+                        <a class="menu__item-link" href="/alumni" target="">Alumni</a>
+                    </li>
+            </ul>
+        </div>
+    </div>
+
+
+
+<div class="menu__ctas">
+<h3 class="menu__heading fst-italic">Did you know?</h3>
+<p class="text-white font-weight-bold">SMU's singular approach to integrating rigorous learning with <strong>hands-on experience</strong> will prepare you to achieve your educational goals and expand your world in ways you never imagined. Ours is a community of people <strong>forging their own paths.</strong> We'd like to
+help you shape yours.</p>
+<a href="/Admission/Visit" class="menu__cta-button"><span class="menu__cta-button-text">Plan your visit</span></a></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </div>
+</div>
+
+<script src="/js/SMU.Foundation.Frameworks.min.v-xaixnditxn48q0wiydqg.js"></script>
+<script src="/js/cornerstone/framework/globals-min.v-5yn5pumvc8urbkoqk8na.js"></script>
+<script src="/js/components/pushy.min.v-fakxfp26v8nakbyekijcra.js"></script>
+<script src="/js/cornerstone/components/ThumbnailVideo.v-z2pa64spqezbohmqvdeyjg.js"></script>
+<script src="/js/components/alert.v-3oith3npmqywpizyrtiw.js"></script>
+</body>
+</html>

@@ -1,0 +1,1936 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<!-- <link rel="shortcut icon" type="image/x-icon" href="https://www.colostate.edu/wp-content/themes/hello-csu/favicon.png" /> -->
+	<script>
+	//enterDom function
+	!function(e){"use strict";var t,n=[],r=e.document,o=e.MutationObserver||e.WebKitMutationObserver;function c(){for(var e,t,o=0,c=n.length;o<c;o++){e=n[o];for(var l,u=0,i=(t=r.querySelectorAll(e.selector)).length;u<i;u++)(l=t[u]).enterDom||(l.enterDom=!0,e.fn.call(l,l))}}e.enterDom=function(e,l){n.push({selector:e,fn:l}),t||(t=new o(c)).observe(r.documentElement,{childList:!0,subtree:!0}),c()}}(window);
+	</script>
+
+	<!-- Google Tag Manager (roll-up) -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-NXMZ4TD');</script>
+	<!-- End Google Tag Manager -->
+		
+	<!-- Google SecondaryTag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-TGJ5J6W');</script>
+	<!-- End Google Tag Manager -->
+	<!-- Meta Pixel Code -->
+	<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+	n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+	if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+	n.queue=[];t=b.createElement(e);t.async=!0;
+	t.src=v;s=b.getElementsByTagName(e)[0];
+	s.parentNode.insertBefore(t,s)}(window, document,'script',
+	'https://connect.facebook.net/en_US/fbevents.js');
+	fbq('init', '627078264352393');
+	fbq('track', 'PageView');
+	</script>
+	<noscript aria-hidden="true"><img height="1" width="1" style="display:none"
+	src="https://www.facebook.com/tr?id=627078264352393&ev=PageView&noscript=1"
+	/></noscript>
+	<!-- End Meta Pixel Code -->
+
+		<style id="critical">
+		</style>
+	<!-- <noscript><style>body:before {display:none;}</style></noscript>
+	<style id="non-critical"></style> -->
+	<style>
+.elementor-accordion-item .wc-cta {
+    margin-block:2rem !important;
+}
+
+body.body .wc-circle-link a {
+    --border-bottom:none;
+    --bg:none;
+}
+
+table.dataTable {
+    width:100% !important;
+    max-width:100% !important;
+}
+table.dataTable * {
+    --font-size:var(--font-size-default-small);
+}
+
+.tablepress-phone {
+	text-wrap: nowrap;
+}
+
+/*
+.elementor-hidden {
+    display: none !important;
+}
+
+.elementor-editor-active .elementor-hidden {
+    display: var(--display) !important;
+    opacity: .5;
+    cursor: not-allowed
+}
+
+.elementor-editor-active .elementor-hidden:hover:before {
+    content: "HIDDEN SECTION";
+    position: absolute;
+    background: red;
+    color: #fff;
+    left: 50%;
+    transform: translate(-50%);
+    padding: .5rem;
+    z-index: 1000
+}
+*/
+
+.wc-auto-col-3 {
+    columns: 300px 3;
+    column-gap: 3rem;
+}
+
+a.btn[style*='white-ram'] .btn--icon {
+    background-size: 60% !important;
+    background-position: center !important;
+}
+
+body {
+    --font-size-feature-h1: clamp(3rem, 5vw, 7rem);
+    --font-size-feature-h2: clamp(2.5rem, 4vw, 6rem);
+}
+
+body :is(.wc-callout-headline) :is(h1,h2,h3,h4,h5,h6) {
+    --font-size-feature-h1:clamp(3rem, 7vw, 9rem);
+}
+
+/*manual event mod*/
+body .wc-event {
+    --gap:0;
+}
+
+body.elementor-editor-active .wc-events:not(:has(.e-loop-item)) :is(.wc-event__link, .wc-event__link *) {
+    position:static !important;
+}
+body.elementor-editor-active .wc-events:not(:has(.e-loop-item)) :is(.wc-event__link .btn) {
+    text-indent: unset !important;
+    color:white !important;
+    background:var(--color-flower-trial-red) !important;
+    padding:1rem 2rem !important;
+    position:relative !important;
+}
+body.elementor-editor-active .wc-events:not(:has(.e-loop-item)) .wc-event__link .elementor-button-text {
+    display:inline;
+}
+
+body.elementor-editor-active .wc-events:not(:has(.e-loop-item)) :is(.wc-event__link .btn):before {
+    content:"BUTTON TEXT IN EDITOR ONLY, BUT NEEDED FOR A11Y";
+    font-size:12px;
+    display:block !important;
+    width:max-content;
+    position:absolute !important;
+    background:red;
+    padding:.2rem;
+    top:-1rem;
+    left:0;
+}
+
+body .footer .elementor-shape-rounded .elementor-icon.elementor-social-icon {
+    display: flex;
+}
+
+/*equal height events*/
+.e-loop-item:has(.wc-event){
+    align-items: stretch !important;
+    display: flex;
+}
+.wc-event {
+    align-self: stretch !important;
+}
+.wc-event .wc-event__content .elementor-widget-text-editor{
+    flex-grow: 1;
+    background: var(--color-energy-green);
+}
+
+body .wc-event > .e-con-inner {
+    align-self: stretch !important;
+    align-items: stretch !important;
+    flex-grow: 1 !important;
+}
+
+body .wc-event .e-con-inner .e-child:has(.wc-event__content) {   
+    flex-grow:1 !important;
+}
+
+.wc-event__content {
+    height:100%;
+}
+
+.wc-u-spacing {
+    margin-block:4rem !important;
+}
+
+/*tab focus*/
+.wc-toggle .elementor-tab-title:focus-visible {
+    outline: 5px auto Highlight;
+    outline: 5px auto -webkit-focus-ring-color;
+}
+
+/*alert a*/
+@media screen and (max-width: 768px) {
+  body .csu-alert .elementor-alert:before {
+      width: 50px;
+  }
+}
+
+
+body .csu-alert a {
+    text-decoration: none !important;
+        font-size: var(--font-size-default-small);
+}
+
+:is(.wc-spacing-top, .wc-spacing-bottom){
+    --space:4rem;
+}
+
+body.body .wc-spacing-top {
+    --margin-top:var(--space);
+}
+
+body.body .wc-spacing-bottom {
+    --margin-bottom:var(--space);
+}
+
+.student-stories img {
+    object-position: top;
+}
+.student-stories p:nth-child(2) {
+    --font-size:var(--font-size-default-smaller);
+}
+
+/*video block updates*/
+.wc-video-image img {
+    width:100% !important;
+    max-width:100% !important;
+    min-width:100% !important;
+    object-position:top;
+}
+
+body .wc-video-image a {
+    display:block;
+    border:0 !important;
+    margin-bottom:0 !important;
+}
+
+body.body .wc-student-story-block {
+    --width:1400px;
+}
+
+/*animated accordions*/
+body.body .e-n-accordion-item {
+  display:block;
+}
+body.body .e-n-accordion-item::details-content {
+  height:0px;
+  overflow-y:clip;
+  interpolate-size:allow-keywords;
+  transition:all .3s ease allow-discrete;
+}
+body.body .e-n-accordion-item[open]::details-content {
+  height:auto;
+}
+
+/*5050 gap*/
+body.body .wc-5050 .e-con-inner {
+    --gap: 1rem;
+    gap: var(--gap);
+}
+.wc-5050.no-line :is(h1,h2,h3,h4,h5,h6):after {
+    content:none;
+}
+
+/*slider*/
+.wc-header .elementor-widget-slides {
+    margin-left:var(--brush-width);
+    width:calc(100% - var(--brush-width)) !important;
+}
+body.body .wc-header :is(.elementor-widget-slides, .elementor-swiper, .elementor-slides-wrapper, .swiper-slide) {
+    --height:100%;
+    height:var(--height) !important;
+}
+.wc-header .swiper-slide-inner {
+    text-align:left !important;
+    justify-content: left !important;
+}
+.wc-header :is(.elementor-slide-description, p) {
+    --color:white;
+    color:var(--color) !important;
+}
+body.body .wc-header .elementor-slide-button {
+    --bg: var(--color-flower-trial-red);
+    --font-weight: 600;
+    --align: left;
+    --color:white;
+    color:var(--color) !important;
+    text-transform: uppercase;
+    letter-spacing: .15rem;
+    border-radius: 0px;
+    padding: .75vw .75vw .75vw 1.2vw;
+    background: var(--bg) !important;
+    transition: background ease .2s;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    margin: 0;
+    
+    border:none !important;
+    
+}
+body.body .wc-header .elementor-slide-button:is(:hover, :focus) {
+    --bg: var(--color-flower-trial-red_dark);
+    cursor:pointer;
+}
+
+
+/*arrow*/
+:where(.wc-header .elementor-slide-button):after {
+    --size: 30px;
+    --scale: 1;
+    --hoverscale: 1.8;
+    --margin-left: 1rem;
+    --rotate:45deg;
+    --bg:white;
+    --order:20;
+    order:var(--order);
+    border-radius: 50%;
+    background:var(--bg);
+    aspect-ratio: 1 / 1;
+    display: block;
+    width: var(--size);
+    min-width: var(--size);
+    height: var(--size);
+    margin-left:var(--margin-left);
+
+    transform: scale(var(--scale)) rotate(var(--rotate));
+    transition: .1s transform ease;
+    content: var(--arrow45red);
+}
+:where(.wc-header .elementor-slide-button):is(:hover, :focus) {
+    --bg:var(--color-flower-trial-red_dark);
+    
+}
+:where(.wc-header .elementor-slide-button):is(:hover, :focus):after {
+    --scale: 1.25;    
+}
+
+.wc-header .swiper-slide-inner {
+    padding-left:0 !important;
+}
+
+body.body .wc-header .elementor-swiper-button {
+    top:unset;
+    bottom:1rem;
+}
+
+@media only screen and (max-width: 768px) {
+    .body .wc-header:has(.elementor-widget-slides, .swiper /*.elementor-slide-description*/) {
+        --aspect-ratio: 1.3 / 1;
+    }
+}
+
+/*slider buttons*/
+.body .wc-header:has(.elementor-widget-slides) {
+    border-width:3rem;
+}
+.body .wc-header .elementor-swiper-button {
+    --bg:var(--color-flower-trial-red);
+    --scale:1;
+    --transform:none;
+    bottom:-2.6rem !important;
+    background:var(--bg);
+    padding:.5rem;
+    border-radius:50%;
+    transition:background .3s ease;
+    transform: var(--transform) !important;
+}
+.body .wc-header .elementor-swiper-button:is(:hover, :focus) {
+    --bg:var(--color-flower-trial-red_dark);
+    --scale:1.25;
+}
+.wc-header .elementor-swiper-button svg{
+    transform:scale(var(--scale));
+    fill:white !important;
+    position:relative;
+    left:-2px;
+    transition:all .3s ease;
+}
+body.body .wc-header .elementor-swiper-button-next svg{
+    left:1px;
+}
+
+body.body .wc-header .elementor-swiper-button-next {
+    right:unset !important;
+    --transform:translateX(170%);
+}
+
+/*bg slides*/
+.wc-header.wc-slide-bg .elementor-widget-text-editor {
+    position:unset;
+}
+.wc-slide-bg :is(.elementor-background-slideshow, .e-con-inner) {
+    margin-left: var(--brush-width) !important;
+    width: calc(100% - var(--brush-width));
+}
+
+.wc-slide-bg .swiper {
+    width: calc(100% - var(--brush-width)) !important;
+}
+
+
+body.body .wc-slide-bg .elementor-widget-text-editor {
+    height:max-content;
+    left:unset;
+}
+
+.wc-slide-bg .e-con-inner {
+    flex-direction:column;
+    gap:0 !important;
+}
+
+.wc-slide-bg :is(.wc-cta, .wc-cta *, .wc-lockup) {
+    margin-bottom:0;
+    margin-top:0;
+}
+
+.wc-slide-bg .e-con-inner {
+    justify-content: center !important;
+}
+
+
+/*slider pause*/
+.wc-slide-pause-btn {
+  --size: 40px;
+  --icon-size: calc(var(--size) * 0.5); /* Adjust for inner icon size */
+  width: var(--size);
+  height: var(--size);
+  position:absolute;
+  right:1rem;
+  bottom:1rem;
+    
+  background: var(--color-primary);
+  border: none;
+  cursor: pointer;
+  text-indent: -99999rem;
+  overflow: clip;
+  transition:background .3s ease;
+}
+
+.wc-slide-pause-btn:is(:hover, :focus) {
+    background: var(--color-oval-green);
+}
+
+/* Play state */
+.wc-slide-pause-btn[aria-pressed="true"]::before {
+  content: '' !important;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-40%, -50%);
+  width: 0;
+  height: 0;
+  border-top: calc(var(--icon-size) / 2) solid transparent;
+  border-bottom: calc(var(--icon-size) / 2) solid transparent;
+  border-left: calc(var(--icon-size) / 1.25) solid white;
+}
+
+/* Pause state */
+.wc-slide-pause-btn[aria-pressed="false"]::before,
+.wc-slide-pause-btn[aria-pressed="false"]::after {
+  content: '' !important;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(var(--icon-size) * 0.35);
+  height: var(--icon-size);
+  background: white;
+}
+
+.wc-slide-pause-btn[aria-pressed="false"]::before {
+  left: calc(var(--size) * 0.25);
+}
+
+.wc-slide-pause-btn[aria-pressed="false"]::after {
+  right: calc(var(--size) * 0.25);
+}
+
+
+/*research stats*/
+.wc-research-stats {
+    background:var(--color-energy-green);
+    background:var(--color-primary);
+    padding-block:3rem;
+}
+
+.wc-research-stats * {
+    --color:white;
+    --font-family:var(--font-secondary);
+    font-style:normal;
+}
+.wc-research-stats :is(h2,h3,h4,h5,h6) {
+    font-weight:700;
+    letter-spacing:.1rem;
+    font-size:var(--font-size-h1);
+}
+.wc-research-stats > .e-con-inner > * {
+    width:100%;
+}
+@media only screen and (min-width: 992px) {
+    .wc-research-stats > .e-con-inner > *:not(:last-child):after  {
+        content:"";
+        position:absolute;
+        inset:0px;
+        righ:0px;
+        border-right:.25rem solid white;
+        
+    }
+}
+</style>	<script type='text/javascript'>
+// enterDom('.wc-toggle .elementor-tab-title a', function(el) {
+// 	el.removeAttribute(tabindex);
+// 	console.log("done" + el);
+// });
+document.addEventListener("DOMContentLoaded", function(){
+    document.querySelectorAll('.wc-toggle .elementor-tab-title a').forEach((el) => {
+        el.removeAttribute('tabindex');
+    });
+     document.querySelectorAll('.wc-toggle .elementor-tab-title').forEach((el) => {
+        el.setAttribute('tabindex', '0');
+    });
+    
+});
+
+/*swiper-pause*/
+
+// Store all swiper/pauseButton pairs globally
+const wcSlideshowInstances = [];
+
+function addPauseButton(swiperEl) {
+  if (!swiperEl || !swiperEl.swiper) {
+    console.warn('No swiper instance found for:', swiperEl);
+    return;
+  }
+
+  const swiperInstance = swiperEl.swiper;
+  const container = swiperEl.closest('.wc-slide-bg');
+
+  if (!container) {
+    console.warn('No .wc-slide-bg container found for:', swiperEl);
+    return;
+  }
+
+  const pauseButton = document.createElement('button');
+  pauseButton.textContent = 'Pause Slideshow';
+  pauseButton.setAttribute('aria-pressed', 'false');
+  pauseButton.setAttribute('aria-label', 'Pause background slideshow');
+  pauseButton.setAttribute('role', 'button');
+  pauseButton.classList.add('wc-slide-pause-btn');
+
+  container.appendChild(pauseButton);
+
+  let isPaused = false;
+
+  function toggleSlideshow() {
+    if (isPaused) {
+      swiperInstance.autoplay.start();
+      pauseButton.textContent = 'Pause Slideshow';
+      pauseButton.setAttribute('aria-pressed', 'false');
+    } else {
+      swiperInstance.autoplay.stop();
+      pauseButton.textContent = 'Play Slideshow';
+      pauseButton.setAttribute('aria-pressed', 'true');
+    }
+    isPaused = !isPaused;
+  }
+
+  pauseButton.addEventListener('click', toggleSlideshow);
+
+  // Save to global list
+  wcSlideshowInstances.push({ swiperInstance, pauseButton, get isPaused() { return isPaused; }, toggleSlideshow });
+}
+
+// Global ESC key toggle — toggles all slideshows
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    wcSlideshowInstances.forEach(instance => {
+      instance.toggleSlideshow();
+    });
+  }
+});
+
+// Your mutation observer / DOM detection
+enterDom('.wc-slide-bg .swiper', function(el) {
+  addPauseButton(el);
+});
+
+
+</script>	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v25.4 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Colorado State University</title>
+	<meta name="description" content="At Colorado State, there’s this energy we all share—this undeniable excitement for what’s next. And it’s a feeling you can only find here." />
+	<link rel="canonical" href="https://www.colostate.edu/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Colorado State University" />
+	<meta property="og:description" content="At Colorado State, there’s this energy we all share—this undeniable excitement for what’s next. And it’s a feeling you can only find here." />
+	<meta property="og:url" content="https://www.colostate.edu/" />
+	<meta property="og:site_name" content="Colorado State University" />
+	<meta property="article:publisher" content="https://www.facebook.com/coloradostateuniversity" />
+	<meta property="article:modified_time" content="2025-05-06T17:38:25+00:00" />
+	<meta property="og:image" content="https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR.jpg" />
+	<meta property="og:image:width" content="1390" />
+	<meta property="og:image:height" content="950" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@coloradostateu" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.colostate.edu/","url":"https://www.colostate.edu/","name":"Colorado State University","isPartOf":{"@id":"https://www.colostate.edu/#website"},"about":{"@id":"https://www.colostate.edu/#organization"},"primaryImageOfPage":{"@id":"https://www.colostate.edu/#primaryimage"},"image":{"@id":"https://www.colostate.edu/#primaryimage"},"thumbnailUrl":"http://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR-1024x700.jpg","datePublished":"2024-04-29T23:19:11+00:00","dateModified":"2025-05-06T17:38:25+00:00","description":"At Colorado State, there’s this energy we all share—this undeniable excitement for what’s next. And it’s a feeling you can only find here.","breadcrumb":{"@id":"https://www.colostate.edu/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.colostate.edu/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.colostate.edu/#primaryimage","url":"https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR.jpg","contentUrl":"https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR.jpg","width":1390,"height":950,"caption":"Student mountain climbing at Horsetooth Reservoir"},{"@type":"BreadcrumbList","@id":"https://www.colostate.edu/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://www.colostate.edu/#website","url":"https://www.colostate.edu/","name":"Colorado State University","description":"","publisher":{"@id":"https://www.colostate.edu/#organization"},"alternateName":"CSU","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.colostate.edu/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://www.colostate.edu/#organization","name":"Colorado State University","alternateName":"CSU","url":"https://www.colostate.edu/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.colostate.edu/#/schema/logo/image/","url":"https://www.colostate.edu/wp-content/uploads/2024/08/brand.webp","contentUrl":"https://www.colostate.edu/wp-content/uploads/2024/08/brand.webp","width":1200,"height":675,"caption":"Colorado State University"},"image":{"@id":"https://www.colostate.edu/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/coloradostateuniversity","https://x.com/coloradostateu"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<script>
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.1.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.1.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.colostate.edu\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.1"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\ud83d\udd25","\ud83d\udc26\u200b\ud83d\udd25")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+<link rel='stylesheet' id='ctrumbowyg-css' href='https://www.colostate.edu/wp-content/themes/hello-csu/adminpanel/nuxy/metaboxes/assets/vendors/trumbowyg/ctrumbowyg.css?ver=6.8.1' media='all' />
+<link rel='stylesheet' id='color-trumbowyg-css' href='https://www.colostate.edu/wp-content/themes/hello-csu/adminpanel/nuxy/metaboxes/assets/vendors/trumbowyg/color-trumbowyg.css?ver=6.8.1' media='all' />
+<link rel='stylesheet' id='theme_main-css' href='https://www.colostate.edu/wp-content/themes/hello-csu/assets/css/style.css?ver=1.1.2' media='all' />
+<link rel='stylesheet' id='poppins_font-css' href='https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&#038;display=swap' media='all' />
+<link rel='stylesheet' id='bodoni_font-css' href='https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&#038;display=swap' media='all' />
+<link rel='stylesheet' id='magnific-popup-css' href='https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css' media='all' />
+<link rel='stylesheet' id='fontawesome-css' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css?ver=6.5.2' media='all' />
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<style id='classic-theme-styles-inline-css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<link rel='stylesheet' id='hello-elementor-css' href='https://www.colostate.edu/wp-content/themes/hello-csu/style.min.css?ver=3.0.1' media='all' />
+<link rel='stylesheet' id='hello-elementor-theme-style-css' href='https://www.colostate.edu/wp-content/themes/hello-csu/theme.min.css?ver=3.0.1' media='all' />
+<link rel='stylesheet' id='hello-elementor-header-footer-css' href='https://www.colostate.edu/wp-content/themes/hello-csu/header-footer.min.css?ver=3.0.1' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://www.colostate.edu/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1751437068' media='all' />
+<style id='elementor-frontend-inline-css'>
+.elementor-kit-9{--e-global-color-primary:var(--color-primary);--e-global-color-secondary:var(--color-secondary);--e-global-color-text:var(--color-text);--e-global-color-accent:var(--color-accent);--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;}.elementor-kit-9 e-page-transition{background-color:#FFBC7D;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1368px;}.e-con{--container-max-width:1368px;}.elementor-widget:not(:last-child){margin-block-end:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}.page-header{display:var(--page-title-display);}.site-header{padding-inline-end:0px;padding-inline-start:0px;}@media(max-width:991px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:991px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}
+.elementor-2040 .elementor-element.elementor-element-a0b2a67{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-72645e4{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-6f65bb1{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-9cbc2fd{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-b06ffed{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-d3119bf{--display:flex;}.elementor-2040 .elementor-element.elementor-element-9241aa6{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;}.elementor-2040 .elementor-element.elementor-element-ac83f2f{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;}.elementor-2040 .elementor-element.elementor-element-c9d6849{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-27f81a8{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-7a6286a{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-ed79073{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-330e114{--display:flex;}.elementor-2040 .elementor-element.elementor-element-48bddb2 .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-48bddb2 .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-48bddb2 .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-54fd1e5{--display:flex;}.elementor-2040 .elementor-element.elementor-element-5a94328 .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-5a94328 .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-5a94328 .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-e32d41d{--display:flex;}.elementor-2040 .elementor-element.elementor-element-e22178b .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-e22178b .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-e22178b .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-91905f2{--display:flex;}.elementor-2040 .elementor-element.elementor-element-1397bec .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-1397bec .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-1397bec .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-f97c68f{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-209c999{--display:flex;}.elementor-2040 .elementor-element.elementor-element-bf215ac .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-bf215ac .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-bf215ac .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-b43fb05{--display:flex;}.elementor-2040 .elementor-element.elementor-element-0164a8d .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-0164a8d .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-0164a8d .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-2124486{--display:flex;}.elementor-2040 .elementor-element.elementor-element-8daa675 .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-8daa675 .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-8daa675 .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-d19622f{--display:flex;}.elementor-2040 .elementor-element.elementor-element-f5a3c15 .elementor-cta .elementor-cta__bg, .elementor-2040 .elementor-element.elementor-element-f5a3c15 .elementor-cta .elementor-cta__bg-overlay{transition-duration:1500ms;}.elementor-2040 .elementor-element.elementor-element-f5a3c15 .elementor-cta__content{text-align:center;}.elementor-2040 .elementor-element.elementor-element-7920ece{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-7920ece.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-2040 .elementor-element.elementor-element-d6e160e{--display:grid;--e-con-grid-template-columns:repeat(3, 1fr);--e-con-grid-template-rows:repeat(1, 1fr);--grid-auto-flow:row;}.elementor-2040 .elementor-element.elementor-element-f257567.elementor-position-right .elementor-image-box-img{margin-left:15px;}.elementor-2040 .elementor-element.elementor-element-f257567.elementor-position-left .elementor-image-box-img{margin-right:15px;}.elementor-2040 .elementor-element.elementor-element-f257567.elementor-position-top .elementor-image-box-img{margin-bottom:15px;}.elementor-2040 .elementor-element.elementor-element-f257567 .elementor-image-box-wrapper .elementor-image-box-img{width:30%;}.elementor-2040 .elementor-element.elementor-element-f257567 .elementor-image-box-img img{transition-duration:0.3s;}.elementor-2040 .elementor-element.elementor-element-376c242.elementor-position-right .elementor-image-box-img{margin-left:15px;}.elementor-2040 .elementor-element.elementor-element-376c242.elementor-position-left .elementor-image-box-img{margin-right:15px;}.elementor-2040 .elementor-element.elementor-element-376c242.elementor-position-top .elementor-image-box-img{margin-bottom:15px;}.elementor-2040 .elementor-element.elementor-element-376c242 .elementor-image-box-wrapper .elementor-image-box-img{width:30%;}.elementor-2040 .elementor-element.elementor-element-376c242 .elementor-image-box-img img{transition-duration:0.3s;}.elementor-2040 .elementor-element.elementor-element-201325c.elementor-position-right .elementor-image-box-img{margin-left:15px;}.elementor-2040 .elementor-element.elementor-element-201325c.elementor-position-left .elementor-image-box-img{margin-right:15px;}.elementor-2040 .elementor-element.elementor-element-201325c.elementor-position-top .elementor-image-box-img{margin-bottom:15px;}.elementor-2040 .elementor-element.elementor-element-201325c .elementor-image-box-wrapper .elementor-image-box-img{width:30%;}.elementor-2040 .elementor-element.elementor-element-201325c .elementor-image-box-img img{transition-duration:0.3s;}.elementor-2040 .elementor-element.elementor-element-52dcb36{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;}.elementor-2040 .elementor-element.elementor-element-9fde4e1{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-6b5f25c{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-1868de5{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;}.elementor-2040 .elementor-element.elementor-element-4d52c57{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-d60a049{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-6c6c0e6{--display:grid;--e-con-grid-template-columns:repeat(2, 1fr);--e-con-grid-template-rows:repeat(1, 1fr);--grid-auto-flow:row;}.elementor-2040 .elementor-element.elementor-element-f39a8b8{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-bd79165{--display:flex;}.elementor-2040 .elementor-element.elementor-element-fa3aaad{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-c81df68{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-16302b9{--display:flex;}.elementor-2040 .elementor-element.elementor-element-fb8c653{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;}.elementor-2040 .elementor-element.elementor-element-146b85b{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-368118a{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-4a30ad7{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2040 .elementor-element.elementor-element-f939326{--grid-columns:3;}@media(min-width:992px){.elementor-2040 .elementor-element.elementor-element-7920ece{--width:80%;}.elementor-2040 .elementor-element.elementor-element-9fde4e1{--width:50%;}.elementor-2040 .elementor-element.elementor-element-6b5f25c{--width:50%;}.elementor-2040 .elementor-element.elementor-element-146b85b{--width:50%;}.elementor-2040 .elementor-element.elementor-element-368118a{--width:50%;}}@media(max-width:991px){.elementor-2040 .elementor-element.elementor-element-d6e160e{--e-con-grid-template-columns:repeat(1, 1fr);--e-con-grid-template-rows:repeat(1, 1fr);--grid-auto-flow:row;}.elementor-2040 .elementor-element.elementor-element-f257567 .elementor-image-box-img{margin-bottom:15px;}.elementor-2040 .elementor-element.elementor-element-376c242 .elementor-image-box-img{margin-bottom:15px;}.elementor-2040 .elementor-element.elementor-element-201325c .elementor-image-box-img{margin-bottom:15px;}.elementor-2040 .elementor-element.elementor-element-6c6c0e6{--e-con-grid-template-columns:repeat(1, 1fr);--grid-auto-flow:row;}.elementor-2040 .elementor-element.elementor-element-f939326{--grid-columns:1;}}@media(max-width:991px){.elementor-2040 .elementor-element.elementor-element-d6e160e{--grid-auto-flow:row;}.elementor-2040 .elementor-element.elementor-element-6c6c0e6{--grid-auto-flow:row;}.elementor-2040 .elementor-element.elementor-element-f939326{--grid-columns:2;}}
+.elementor-2486 .elementor-element.elementor-element-a3484c0{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2486 .elementor-element.elementor-element-51757ac{--grid-template-columns:repeat(0, auto);--grid-column-gap:5px;--grid-row-gap:0px;}.elementor-2486 .elementor-element.elementor-element-51757ac .elementor-widget-container{text-align:left;}.elementor-2486 .elementor-element.elementor-element-f8139e0{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;}.elementor-2486 .elementor-element.elementor-element-70af3e5{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2486 .elementor-element.elementor-element-0ab39e7{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2486 .elementor-element.elementor-element-31af7f7{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-theme-builder-content-area{height:400px;}.elementor-location-header:before, .elementor-location-footer:before{content:"";display:table;clear:both;}
+</style>
+<link rel='stylesheet' id='widget-social-icons-css' href='https://www.colostate.edu/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.30.0' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='https://www.colostate.edu/wp-content/uploads/elementor/css/custom-apple-webkit.min.css?ver=1751437068' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='https://www.colostate.edu/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.30.0' media='all' />
+<link rel='stylesheet' id='swiper-css' href='https://www.colostate.edu/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' media='all' />
+<link rel='stylesheet' id='e-swiper-css' href='https://www.colostate.edu/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=3.30.0' media='all' />
+<link rel='stylesheet' id='widget-call-to-action-css' href='https://www.colostate.edu/wp-content/uploads/elementor/css/custom-pro-widget-call-to-action.min.css?ver=1751437069' media='all' />
+<link rel='stylesheet' id='e-transitions-css' href='https://www.colostate.edu/wp-content/plugins/elementor-pro/assets/css/conditionals/transitions.min.css?ver=3.30.0' media='all' />
+<link rel='stylesheet' id='widget-image-box-css' href='https://www.colostate.edu/wp-content/uploads/elementor/css/custom-widget-image-box.min.css?ver=1751437068' media='all' />
+<link rel='stylesheet' id='widget-accordion-css' href='https://www.colostate.edu/wp-content/uploads/elementor/css/custom-widget-accordion.min.css?ver=1751437068' media='all' />
+<link rel='stylesheet' id='widget-loop-common-css' href='https://www.colostate.edu/wp-content/plugins/elementor-pro/assets/css/widget-loop-common.min.css?ver=3.30.0' media='all' />
+<link rel='stylesheet' id='widget-loop-grid-css' href='https://www.colostate.edu/wp-content/uploads/elementor/css/custom-pro-widget-loop-grid.min.css?ver=1751437069' media='all' />
+<link rel='stylesheet' id='tablepress-default-css' href='https://www.colostate.edu/wp-content/plugins/tablepress/css/build/default.css?ver=3.1.3' media='all' />
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js?ver=3.5.1" id="jquery-core-js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/3.3.1/jquery-migrate.min.js?ver=3.3.1" id="jquery-migrate-js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.js?ver=6.8.1" id="magnific-popup-js"></script>
+<script src="https://cdn.jsdelivr.net/npm/perfect-scrollbar@1.5.5/dist/perfect-scrollbar.min.js?ver=6.8.1" id="perfect-scrollbar-js"></script>
+<link rel="https://api.w.org/" href="https://www.colostate.edu/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.colostate.edu/wp-json/wp/v2/pages/2040" /><link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.colostate.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.colostate.edu%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.colostate.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.colostate.edu%2F&#038;format=xml" />
+<link rel="icon" href="https://www.colostate.edu/wp-content/themes/hello-csu/favicon.ico" type="image/x-icon">	<script type="text/javascript">
+		var stm_wpcfto_ajaxurl = 'https://www.colostate.edu/wp-admin/admin-ajax.php';
+	</script>
+
+	<style>
+		.vue_is_disabled {
+			display: none;
+		}
+	</style>
+		<script>
+		var stm_wpcfto_nonces = {"wpcfto_save_settings":"1037652efa","get_image_url":"811ecb8609","wpcfto_upload_file":"3279aea1fd","wpcfto_search_posts":"3d06c4692d"};
+	</script>
+	<meta name="generator" content="Elementor 3.30.0; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-internal, google_font-disabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			</head>
+<body class="home wp-singular page wp-theme-hello-csu body blog-layout-img-none elementor_v3 elementor-default elementor-kit-9 elementor-page elementor-page-2040 elementor-page-4171">
+<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+<section class="sidenavbar">
+	<div class="top-btns">
+		<a href="https://admissions.colostate.edu/apply" class="btn btn--primary btn--apply"><span class="text">Apply Now</span></a>
+		<a href="#" class="btn btn--primary btn--menu"><span class="text">Menu</span><svg version="1.1" baseProfile="tiny" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 25.8 25.8" overflow="visible" xml:space="preserve"><g><polygon class="top" fill="#FFFFFF" points="24.2,3.7 3.7,3.7 2,5.6 22.5,5.6"/><polygon class="middle" fill="#FFFFFF" points="24.2,11.8 3.7,11.9 2,13.8 22.5,13.8"/><polygon class="bottom" fill="#FFFFFF" points="24.2,20 3.7,20.1 2,22 22.5,21.9"/></g></svg><span class="x"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span></a>
+	</div>
+
+	<a href="#" class="btn btn--primary btn--search"><span class="text">Search</span></a>
+
+	<div class="logo">
+		<img src="https://www.colostate.edu/wp-content/themes/hello-csu/assets/img/csu-logo-vertical.svg" type="image/svg+xml" alt="Colorado State University" aria-hidden="true" />
+	</div>
+</section><!-- start content wrap -->
+<div class="content-wrap">
+
+
+
+<div class="megamenu">
+	<section class="widget block-7 widget_block"><style id="elementor-post-3271">.elementor-3271 .elementor-element.elementor-element-91dcf96{--display:flex;}</style><p>		<div data-elementor-type="section" data-elementor-id="3271" class="elementor elementor-3271" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-91dcf96 wc-stack-menu e-flex e-con-boxed e-con e-parent" data-id="91dcf96" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-7aa1a1d elementor-widget elementor-widget-text-editor" data-id="7aa1a1d" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<ul><li><a href="https://admissions.colostate.edu">Admissions</a></li><li><a href="https://www.colostate.edu/academics/">Academics</a></li><li><a href="https://www.colostate.edu/life-at-csu/">Life At CSU</a></li><li><a href="https://www.colostate.edu/inclusive-excellence/">Inclusive Excellence</a></li><li><a href="https://www.colostate.edu/research/">Research</a></li><li><a href="http://learn.colostate.edu/">Engagement &amp; Extension</a></li><li><a href="https://csurams.com">Athletics</a></li><li><a href="https://alumni.colostate.edu">Alumni</a></li><li><a href="https://giving.colostate.edu">Give</a></li><li><a href="https://source.colostate.edu">SOURCE (News)</a></li><li><a href="https://www.colostate.edu/events/">Events</a></li></ul>								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		</p>
+</section>	</div>
+
+<div class="modal-search">
+	<!-- panel.search -->
+	<div class="search-panel">
+
+		<!-- panel interior -->
+		<div class="panel-interior">
+
+			<script>
+
+				(function() {
+
+					var cx     = '001074770120494240330:mi6vhrgu4bn';
+					var gcse   = document.createElement( 'script' );
+
+					gcse.type  = 'text/javascript';
+					gcse.async = true;
+					gcse.src   = 'https://cse.google.com/cse.js?cx=' + cx;
+					gcse.enableAutoComplete="false";
+
+					var s = document.getElementsByTagName( 'script' )[ 0 ];
+
+					s.parentNode.insertBefore(gcse, s);
+
+				})();
+
+			</script>
+
+			<gcse:search enableAutoComplete="false"></gcse:search>
+
+		</div>
+		<!-- END panel interior -->
+		<section class="widget block-8 widget_block"><div class="links">
+			<h2>Popular Links</h2>
+			<ul>
+				<li><a href="/resources/"><span class="fa-solid fa-key" aria-hidden="true"></span> <span class="text">Resources</a></li>
+				<li><a href="https://admissions.colostate.edu/visits-events/" class="wc-external-link"><span class="fa-solid fa-map-location-dot" aria-hidden="true"></span> <span class="text">Visit</span></a></li>
+				<li><a href="https://giving.colostate.edu/" class="wc-external-link"><span class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></span> <span class="text">Give</span></a></li>
+				<li><a href="https://calendar.colostate.edu/" class="wc-external-link"><span class="fa-solid fa-calendar-days" aria-hidden="true"></span> <span class="text">Calendar</span></a></li>
+				<li><a href="https://admissions.colostate.edu/cost-financial-aid/" class="wc-external-link"><span class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></span> <span class="text">Cost & Financial Aid</span></a></li>
+				<li><a href="/academics/"><span class="fa-solid fa-building-columns" aria-hidden="true"></span> <span class="text">Colleges</span></a></li>
+			</ul>
+		</div></section>		<!-- <div class="links">
+			<h2>Popular Links</h2>
+			<ul>
+				<li><a href=""><span class="fa-solid fa-key" aria-hidden="true"></span> <span class="text">Resources</a></li>
+				<li><a href=""><span class="fa-solid fa-map-location-dot" aria-hidden="true"></span> <span class="text">Visit</span></a></li>
+				<li><a href=""><span class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></span> <span class="text">Give</span></a></li>
+				<li><a href=""><span class="fa-solid fa-calendar-days" aria-hidden="true"></span> <span class="text">Calendar</span></a></li>
+				<li><a href=""><span class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></span> <span class="text">Cost & Financial Aid</span></a></li>
+				<li><a href=""><span class="fa-solid fa-building-columns" aria-hidden="true"></span> <span class="text">Colleges</span></a></li>
+			</ul>
+		</div> -->
+			</div>
+	<!-- END panel.search -->
+
+
+</div>
+
+<header id="site-header" class="site-header"><div class="header-wrap">
+
+	<div class="site-branding">
+		<h1><a href="https://www.colostate.edu/">
+			<span class="text">
+				Colorado State University			</span>
+			<!-- <img src="https://www.colostate.edu/wp-content/themes/hello-csu/assets/img/csu-full.svg" type="image/svg+xml" alt="Colorado State University" style="width:100%"/> -->
+			<svg viewBox="0 0 510 125" xmlns="http://www.w3.org/2000/svg" class="csulogo">
+<g fill-rule="evenodd" class="stacked"><path d="m152.4 57h9.4c4.2 0 6.4-2.1 6.4-6v-4.5h-6.2v4.2c0 .4-.1.8-1 .8h-7.9c-.8 0-1-.4-1-.8v-16.4c0-.4.1-.8 1-.8h7.9c.9 0 1 .4 1 .8v4.2h6.2v-4.5c0-3.9-2.3-6-6.4-6h-9.4c-4.2 0-6.4 2.1-6.4 6v17c0 3.9 2.3 6 6.4 6" fill="#fefefe"/><path d="m180.7 57h9.9c4.2 0 6.4-2.1 6.4-6v-17c0-3.9-2.3-6-6.4-6h-9.9c-4.2 0-6.4 2.1-6.4 6v17c-.1 3.9 2.2 6 6.4 6m-.3-6.3v-16.4c0-.4.1-.8 1-.8h8.4c.9 0 1 .4 1 .8v16.4c0 .4-.1.8-1 .8h-8.4c-.9 0-1-.4-1-.8" fill="#fefefe"/><path d="m223 51.5h-13.6v-23.5h-6.4v29h20z" fill="#fefefe"/><path d="m251.2 51v-17c0-3.9-2.3-6-6.5-6h-10.1c-4.2 0-6.5 2.1-6.5 6v17c0 3.9 2.3 6 6.5 6h10.1c4.1 0 6.5-2.1 6.5-6m-6.3-16.7v16.4c0 .4-.1.8-1 .8h-8.6c-.8 0-1-.4-1-.8v-16.4c0-.4.1-.8 1-.8h8.6c.9 0 1 .4 1 .8" fill="#fefefe"/><path d="m275.4 46c2.8-.7 4.3-2.7 4.3-5.8v-6.2c0-3.9-2.3-6-6.5-6h-15.8v29h6.3v-10.7h5.1l5.5 10.7h6.9zm-11.8-12.6h8.8c.8 0 1 .4 1 .8v5.9c0 .4-.1.8-1 .8h-8.8z" fill="#fefefe"/><path d="m293.9 50.1h9.9l2.3 6.9h6.9l-10.6-29h-6.9l-10.5 29h6.6zm1.8-5.4 3.1-9.4 3.1 9.4z" fill="#fefefe"/><path d="m333.1 28h-16.1v29h16.1c4.2 0 6.5-2.1 6.5-6v-17c.1-3.9-2.2-6-6.5-6zm-9.8 5.5h9.1c.8 0 1 .4 1 .8v16.4c0 .4-.1.8-1 .8h-9.1z" fill="#fefefe"/><path d="m352.2 57h10c4.2 0 6.5-2.1 6.5-6v-17c0-3.9-2.3-6-6.5-6h-10c-4.2 0-6.5 2.1-6.5 6v17c-.1 3.9 2.3 6 6.5 6m-.3-6.3v-16.4c0-.4.1-.8 1-.8h8.6c.9 0 1 .4 1 .8v16.4c0 .4-.1.8-1 .8h-8.6c-.8 0-1-.4-1-.8" fill="#fefefe"/><path d="m400.4 40.4-7.9-1.6c-1.4-.3-1.5-.6-1.5-1.3v-3.2c0-.4.1-.9 1-.9h7.3c.8 0 1 .3 1 .9v3.4h6.2v-3.7c0-3.9-2.3-6-6.5-6h-8.7c-4.2 0-6.5 2.1-6.5 6v4.1c0 4.2 3.2 5.5 6.6 6.2l7.9 1.6c1.4.3 1.5.5 1.5 1.3v3.6c0 .5-.2.9-1 .9h-7.9c-.8 0-1-.3-1-.9v-3.7h-6.2v3.9c0 3.9 2.3 6 6.5 6h9.3c4.2 0 6.5-2.1 6.5-6v-4.5c-0-4.2-3.2-5.4-6.6-6.1" fill="#fefefe"/><path d="m435 28h-24v5.4h8.7v23.6h6.6v-23.6h8.7z" fill="#fefefe"/><path d="m444.5 28-10.5 29h6.6l2.3-6.9h9.9l2.3 6.9h6.9l-10.6-29zm6.5 16.7h-6.3l3.1-9.4z" fill="#fefefe"/><path d="m461 33.4h8.7v23.6h6.6v-23.6h8.7v-5.4h-24z" fill="#fefefe"/><path d="m489 28v29h20v-5.5h-13.9v-6.6h11.4v-5.4h-11.4v-6h13.9v-5.5z" fill="#fefefe"/><path d="m162.4 92.7c0 .4-.1.8-1 .8h-8.8c-.9 0-1.1-.4-1.1-.8v-22.7h-6.5v23c0 3.9 2.4 6 6.8 6h10.3c4.4 0 6.8-2.1 6.8-6v-23h-6.6v22.7z" fill="#fefefe"/><path d="m193.8 88.6-12.3-18.6h-6.5v29h6.2v-19.1l12.7 19.1h6.1v-29h-6.2z" fill="#fefefe"/><path d="m205 99h7v-29h-7z" fill="#fefefe"/><path d="m230.1 91.3-6.4-21.3h-6.7l9.7 29h6.6l9.7-29h-6.5z" fill="#fefefe"/><path d="m249 99h20v-5.5h-13.9v-6.6h11.4v-5.4h-11.4v-6h13.9v-5.5h-20z" fill="#fefefe"/><path d="m296.2 82.3v-6.3c0-3.9-2.3-6-6.5-6h-15.7v29h6.2v-10.7h5l5.4 10.7h6.8l-5.6-11c2.9-.7 4.4-2.7 4.4-5.7zm-16-6.9h8.7c.8 0 1 .4 1 .8v5.9c0 .4-.1.8-1 .8h-8.7z" fill="#fefefe"/><path d="m317.5 82.4-7.8-1.6c-1.4-.3-1.5-.6-1.5-1.3v-3.2c0-.4.1-.9 1-.9h7.3c.8 0 1 .3 1 .9v3.4h6.1v-3.7c0-3.9-2.3-6-6.5-6h-8.7c-4.2 0-6.5 2.1-6.5 6v4.1c0 4.2 3.1 5.5 6.5 6.2l7.8 1.6c1.4.3 1.5.5 1.5 1.3v3.6c0 .5-.2.9-1 .9h-7.9c-.8 0-1-.3-1-.9v-3.7h-6.2v3.9c0 3.9 2.3 6 6.5 6h9.2c4.2 0 6.5-2.1 6.5-6v-4.5c.2-4.2-2.9-5.4-6.3-6.1" fill="#fefefe"/><path d="m331 99h7v-29h-7z" fill="#fefefe"/><path d="m341 75.4h8.7v23.6h6.6v-23.6h8.7v-5.4h-24z" fill="#fefefe"/><path d="m379.5 82.6-6.6-12.6h-6.9l10.4 18.8v10.2h6.2v-10.2l10.4-18.8h-6.8z" fill="#fefefe"/></g><g class="ram"><path d="m62.5 0c-34.4 0-62.5 28-62.5 62.5s28.1 62.5 62.5 62.5c34.5 0 62.5-28 62.5-62.5s-28-62.5-62.5-62.5" fill="#c8c372"/><path d="m62.5 2.6c-33 0-59.9 26.9-59.9 59.9 0 33.1 26.9 59.9 59.9 59.9s59.9-26.9 59.9-59.9-26.8-59.9-59.9-59.9" fill="#1e4d2b"/><path d="m37.3 50.5c-2.2.4-2.6 3.5-.9 5.4-1.5-.2-3.7-2.2-9-.6-1.8.6-3.9 1.3-4.2 3.6-.2 1.7 2.1 3.6 3.6 4.7 1.5 1.2 4 1.3 5.2 3.2 1.1 1.6 1.9 4.1 2.2 6.3.5 4.3.4 9.7 3.4 13.2.6-2.1-1-6.8-1-13 0-2.3-.9-4.9-2.2-6.6 2.5-.2 2.5.1 2.7-.6.2-.8-.2-1.6-.8-2.3-1.8-2.1-4.3-1-6.6-1.7-1.5-.5-3.8-1.3-3.9-3.4-.1-1.4 4.4-1.7 4.4-1.7 3.6.3 3.2 2.3 5.6 2.5 2 .2 2.9-2 3.5-3.3 1-1.9 2.1-6.3-2-5.7z" fill="#fefefe"/><path d="m53.1 76.6c1.7-2.5 3.4-8.1 2.4-10.4-1.6-.6-3.6-1.9-4.7-3.7-1.2-1.7-1.9-3.6-3.9-4.2-1.4-.5-2.9-.2-4.1.4-1.8 1.1-2.3 3.6-2.5 5.5-.1 4.1.6 10.1 2.4 13.9 1.1 2.8 3.5 7.5 6.5 11.9-.9-6.9 3-11.5 3.9-13.4zm-5.4-9c-.8-1.4-2.9-1.1-3.8-1.7-1.6-1-1.5-3.2 0-4.5 1.9-1.7 6.8 3.8 5.8 8.2-.6.1-.8-.2-2-2z" fill="#fefefe"/><path d="m68.8 95.3c-2.1.2-4.3.7-6.1.6-1.8 0-4.1-.4-6.1-.6-.3 0-.6.2-.6.2-1.2 2.6 5.7 4 6.7 3.9 1 0 7.9-1.4 6.7-3.9-.1 0-.3-.2-.6-.2z" fill="#fefefe"/><path d="m62.7 72.9c-.1 0-.1 0 0 0-2 0-3.1 1.7-4.9 3.6-3.1 3.4-9.5 11.9-4.9 15.9 2.1 1.8 4.8 3 8.5 1.9.9-.6.4-2.5-.1-3.4-1.7-2.3-4.5-1.4-5.2-2.5s-.2-1.9.2-2.5c.6-.8 1.7-.6 2.6-.4 1.6.4 2.7 1 3.6 2v.1-.1c1-1 2.1-1.6 3.6-2 .9-.2 1.9-.4 2.6.4.5.6.9 1.4.2 2.5-.8 1.1-3.4.2-5.2 2.5-.5.9-1.1 2.8-.1 3.4 3.8 1.1 6.4-.1 8.5-1.9 4.7-4-1.7-12.5-4.9-15.9-1.6-1.9-2.7-3.5-4.5-3.6z" fill="#fefefe"/><path d="m102.4 59c-.3-2.3-2.3-3.1-4.2-3.6-5.3-1.7-7.5.4-9 .6 1.7-1.9 1.3-5.1-.9-5.4-4.1-.6-3 3.8-2 5.8.6 1.3 1.5 3.4 3.5 3.3 2.5-.2 2.1-2.2 5.7-2.5 0 0 4.5.3 4.4 1.7-.2 2.1-2.5 2.9-4 3.4-2.2.7-4.8-.4-6.6 1.7-.6.7-1 1.5-.8 2.3s.3.4 2.8.6c-1.4 1.7-2.2 4.3-2.2 6.6-.1 6.1-1.6 10.9-1 13 3-3.6 2.9-8.9 3.4-13.2.3-2.2 1.1-4.7 2.2-6.3 1.3-1.9 3.6-2 5.2-3.2 1.4-1.2 3.7-3 3.5-4.8z" fill="#fefefe"/><path d="m82.3 58.7c-1.1-.6-2.7-.9-4-.4-2.1.6-2.7 2.5-3.9 4.2-1.2 1.8-3.1 3-4.7 3.7-1 2.3.7 7.9 2.4 10.4.9 1.9 4.8 6.5 4 13.5 3-4.4 5.5-9.1 6.5-11.9 1.8-3.8 2.6-9.8 2.4-13.9-.4-2-.9-4.6-2.7-5.6zm-1.2 7.2c-.9.6-3 .3-3.8 1.7-1.1 1.9-1.4 2.1-1.9 2-1.1-4.4 3.8-10 5.7-8.2 1.6 1.3 1.6 3.4 0 4.5z" fill="#fefefe"/><path d="m62.5 5.8c-31.2 0-56.6 25.5-56.6 56.7s25.4 56.7 56.7 56.7c31.2 0 56.6-25.5 56.6-56.7s-25.5-56.7-56.7-56.7zm35.6 95.9c-1.7.7-3.5 1-5.3.2-1.4-.6-2.2-2-2.5-3.5-.3-2.3.9-4.9 2-6.7 1.5-2.5 5-7 9-10 5.7-4.2 9.7-5.4 8.2-6.4-1-.7-6.4 2.3-7.5 2.8-6 3.2-14.4 12.2-15.3 18.9-.8 5.3 5.3 9 9.4 7.6-13.4 11.4-28.3 11.9-33.5 12-5.2-.1-20.2-.6-33.5-12 4.1 1.4 10.2-2.3 9.4-7.6-1-6.7-9.4-15.7-15.4-18.8-1.1-.6-6.5-3.5-7.5-2.8-1.5 1 2.5 2.1 8.2 6.4 4 3 7.4 7.4 9 10 1.1 1.8 2.4 4.5 2.1 6.7-.2 1.5-1.1 2.9-2.5 3.5-1.8.8-3.6.5-5.3-.2-2.7-1-4.9-3.1-6.7-5.6-3.6-4.8-7-10.4-8.8-16.2 1.5 3.4 11.1 17.4 15.3 17.6 4.4.2-4.3-11.4-10.2-16.3-1.4-1.2-3.1-2.6-3.4-4.7-.3-1.6.6-2.6 2.1-2.7 2.4-.1 8.5 3.1 8.6 3-10.7-19.2 5.7-29-1.1-33.2-2.4-1.5-7.4 0-10.1.4 25.2-14.9 29.7 0 37.3 6.8 1.2 1.1 6.5 0 7.6-1.3 1.4-1.6 4-7.5 1-11.3-4.4-5.6-22.7-22.1-39.4-7.5 7.8-13.2 26.7-22.8 43.3-22.4 16.5-.4 35.3 9.2 43.4 22.3-16.7-14.6-35 1.9-39.5 7.5-3 3.8-.4 9.7 1 11.3 1.1 1.3 6.4 2.3 7.6 1.3 7.6-6.8 12-21.7 37.3-6.8-2.7-.4-7.8-1.9-10.1-.4-6.8 4.2 9.6 13.9-1.1 33.2.1.1 6.3-3.1 8.6-3 1.6.1 2.4 1.1 2.1 2.7-.3 2.2-2 3.6-3.4 4.7-5.9 4.9-14.6 16.5-10.2 16.3 4.3-.2 13.9-14.3 15.4-17.6-1.8 5.9-5.3 11.4-8.8 16.2-1.9 2.6-4.1 4.7-6.8 5.6z" fill="#fefefe"/></g><g class="csu" fill="#fff" transform="translate(5, 0)"><path d="m178.6 25.2h-22.2c-9.8 0-15.3 4.9-15.3 13.9v39.2c0 8.9 5.4 13.9 15.3 13.9h22.2c9.8 0 15.3-4.9 15.3-13.9v-10.5h-14.7v9.8c0 .9-.2 1.9-2.4 1.9h-18.7c-2 0-2.3-.9-2.3-1.9v-37.9c0-1 .3-1.9 2.3-1.9h18.7c2.2 0 2.4 1 2.4 1.9v9.8h14.7v-10.5c-.1-8.9-5.5-13.8-15.3-13.8"></path><path d="m240.4 53.7l-18.4-3.7c-3.3-.7-3.5-1.3-3.5-3.1v-7.5c0-1 .2-2 2.4-2h17.1c1.9 0 2.3.8 2.3 2v7.7h14.5v-8.1c0-8.9-5.4-13.9-15.3-13.9h-20.5c-9.8 0-15.3 4.9-15.3 13.9v9.4c0 9.7 7.4 12.6 15.4 14.2l18.4 3.7c3.2.7 3.5 1.2 3.5 3v8.4c0 1.2-.4 2-2.3 2h-18.5c-1.9 0-2.3-.8-2.3-2v-8.4h-14.5v8.9c0 8.9 5.4 13.9 15.3 13.9h21.7c9.8 0 15.3-4.9 15.3-13.9v-10.3c.1-10.3-7.9-12.7-15.3-14.2"></path><path d="m303.7 25.2v52.4c0 1-.3 1.9-2.3 1.9h-19.6c-2.2 0-2.3-1-2.3-1.9v-52.4h-14.7v53c0 8.9 5.4 13.9 15.3 13.9h23c9.8 0 15.3-4.9 15.3-13.9v-53h-14.7"></path></g></svg>		</a></h1>
+	<!-- <img src="https://static.colostate.edu/logo/reslogo-v2/assets/img/csu-responsive-symbol.min.svg" type="image/svg+xml" id="svgsignature" style="width:100%;" alt="Colorado State University" /></a></h1></div><div id="responsiveLogoSubsytem"> -->
+	</div>
+
+</div>
+
+	<!-- 		<header class="page-header">
+			<h1 class="entry-title">Home</h1>		</header>
+	 -->
+
+</header>
+
+
+<main id="content" class="site-main post-2040 page type-page status-publish hentry">
+				<header class="page-header">
+			<h1 class="entry-title">Home</h1>		</header>
+	
+	<div class="page-content">
+				<div data-elementor-type="wp-page" data-elementor-id="2040" class="elementor elementor-2040" data-elementor-post-type="page">
+				<div class="elementor-element elementor-element-a0b2a67 stretch no-gap wc-hero wc-coral e-flex e-con-boxed e-con e-parent" data-id="a0b2a67" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0651bf1 elementor-widget elementor-widget-image" data-id="0651bf1" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img fetchpriority="high" decoding="async" width="800" height="547" src="https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR-1024x700.jpg" class="attachment-large size-large wp-image-4593" alt="Student mountain climbing at Horsetooth Reservoir" srcset="https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR-1024x700.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR-300x205.jpg 300w, https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR-768x525.jpg 768w, https://www.colostate.edu/wp-content/uploads/2025/02/home-header_0014_Climb-HR.jpg 1390w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
+				</div>
+				<div class="elementor-element elementor-element-026b594 elementor-widget elementor-widget-text-editor" data-id="026b594" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2 class="wc-lockup"><span class="wc-sans wc-energy">Find Your</span><br /><span class="wc-serif wc-blue">Life-Changing</span><br /><span class="wc-sans wc-energy">Energy</span></h2>								</div>
+				</div>
+				<div class="elementor-element elementor-element-de12bbb wc-play-btn popup-vimeo elementor-widget elementor-widget-button" data-id="de12bbb" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://vimeo.com/899954129" role="button">
+												
+			<span class="elementor-button-text">play</span>
+		</a>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-72645e4 wc-cta-group e-flex e-con-boxed e-con e-parent" data-id="72645e4" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-9527fed elementor-widget elementor-widget-text-editor" data-id="9527fed" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>At Colorado State University, there&#8217;s an incomparable energy we all share-inspired by the endless possibility for what&#8217;s next. And it&#8217;s a feeling you can only find here.</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-6f65bb1 wc-cta wc-btn-row e-flex e-con-boxed e-con e-child" data-id="6f65bb1" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-39c5ed8 elementor-widget elementor-widget-button" data-id="39c5ed8" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://admissions.colostate.edu/visits-events/" role="button">
+												
+			<span class="elementor-button-text">Visit</span>
+		</a>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-f1630f4 elementor-widget elementor-widget-button" data-id="f1630f4" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://admissions.colostate.edu/apply/" role="button">
+												
+			<span class="elementor-button-text">Apply</span>
+		</a>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-6563695 elementor-widget elementor-widget-button" data-id="6563695" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://admissions.colostate.edu/contact-us/subscribe/" role="button">
+												
+			<span class="elementor-button-text">Get Info</span>
+		</a>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-9cbc2fd wc-discover e-flex e-con-boxed e-con e-parent" data-id="9cbc2fd" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-adf4ce4 elementor-widget elementor-widget-text-editor" data-id="adf4ce4" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2>Find Your Wavelength. <span class="wc-kicker wc-sans wc-blue">Discover What&#8217;s</span> <span class="wc-kicker wc-serif wc-energy">Possible</span></h2><p>As a student at Colorado State University, you&#8217;re inspired to pursue your full potential and discover all-new possibilities inside and outside the classroom. Explore new paths, reveal new dimensions of yourself, and discover the energy that is uniquely yours.</p>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-b06ffed stretch no-gap wc-header wc-header_one-third wc-green wc-slide-bg e-flex e-con-boxed e-con e-parent" data-id="b06ffed" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;slideshow&quot;,&quot;background_slideshow_gallery&quot;:[{&quot;id&quot;:4903,&quot;url&quot;:&quot;http:\/\/www.colostate.edu\/wp-content\/uploads\/2025\/05\/04043_00779.jpg&quot;},{&quot;id&quot;:4800,&quot;url&quot;:&quot;http:\/\/www.colostate.edu\/wp-content\/uploads\/2025\/04\/06032_00778.jpg&quot;},{&quot;id&quot;:4876,&quot;url&quot;:&quot;http:\/\/www.colostate.edu\/wp-content\/uploads\/2025\/04\/lab.jpg&quot;},{&quot;id&quot;:4799,&quot;url&quot;:&quot;http:\/\/www.colostate.edu\/wp-content\/uploads\/2025\/04\/02073_00438.jpg&quot;}],&quot;background_slideshow_slide_duration&quot;:3000,&quot;background_slideshow_transition_duration&quot;:1000,&quot;background_slideshow_loop&quot;:&quot;yes&quot;,&quot;background_slideshow_slide_transition&quot;:&quot;fade&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0fad439 elementor-widget elementor-widget-text-editor" data-id="0fad439" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2 class="wc-lockup"><span class="wc-sans wc-energye">High-Impact Research.</span> <span class="wc-serif wc-blue"> Everyday Solutions.</span></h2>								</div>
+				</div>
+				<div class="elementor-element elementor-element-8525607 wc-cta elementor-widget elementor-widget-button" data-id="8525607" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://www.colostate.edu/research" role="button">
+												
+			<span class="elementor-button-text">Explore Our Research</span>
+		</a>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-d3119bf wc-source-news-block wc-student-story-block wc-spacing-top e-flex e-con-boxed e-con e-parent" data-id="d3119bf" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-b34dff9 elementor-widget elementor-widget-text-editor" data-id="b34dff9" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2 class="wc-lockup" style="text-align: center;"><span class="wc-serif wc-blue" style="margin-inline: auto;">What’s Your CSU Story? </span></h2>								</div>
+				</div>
+				<div class="elementor-element elementor-element-18fa04f elementor-widget elementor-widget-html" data-id="18fa04f" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<div class="homenews student-stories"></div>
+<script>
+function returnFeeds(feeds, maxItems){
+//   console.log("code updated");
+  var arrayLength = feeds.length;
+  var feedLoaded = [];
+  var output = [];
+  for (var i = 0; i < arrayLength; i++) {
+      //alert(feeds[i]);
+      //Do something
+    feedLoaded[i] = false;
+    // console.log('feedloaded current: ' + i + ':' + feedLoaded);
+    getFeed(feeds[i], i);
+  }
+  function getFeed(url, feed){
+    $.getJSON(url, function(data){
+       // console.log(data)
+       for (var o=0; o<data.length; o++){
+          var object = {}
+          if(data[o].title){
+            object = data[o]
+            output.push(object);            
+          }
+
+        }
+        feedLoaded[feed] = true;
+        //console.log('feedloaded current: ' + i + ':' + feedLoaded);
+        sortData();
+    });
+  }
+  
+  function sortData(){
+    //console.log('status: ' + url1 +' | ' + url2);
+    // console.log(output);
+    if (feedLoaded.every(function(e){ return e === true })
+    ) {
+  // Here I'm building an article div with the title, excerpt and link to the live version.
+      output.sort(function (a, b) {
+        return a.date.localeCompare(b.date);
+      });
+      output.reverse();
+      
+      //console.log("l:" + output.length );
+
+            var divBody = '';
+            var count = 0;
+           $.each(output, function(index) {
+            if(output[index].title && count < maxItems){
+                
+                // Default to empty strings if values are null or undefined
+                var studentURL = output[index].featured_image && output[index].featured_image.media_url_medium_large ? output[index].featured_image.media_url_medium_large : '';
+                var altText = output[index].featured_image && output[index].featured_image.alt ? output[index].featured_image.alt : '';
+                var link = output[index].link ? output[index].link : '';
+                var renderedTitle = output[index].title && output[index].title.rendered ? output[index].title.rendered : '';
+                // Uncomment below line if you need excerpt
+                var renderedExcerpt = output[index].excerpt && output[index].excerpt.rendered ? output[index].excerpt.rendered : '';
+        
+                divBody += "<div class='articlewrapper'>";
+                divBody += "<div class='img'><img loading='lazy' src='"+studentURL+"' alt='"+altText+"'></div>";
+                divBody += "<div class='article-content'>";
+                divBody += "<p><a href='" + link + "'>" + "<span>" + renderedTitle + "</span></a></p>";
+                // Uncomment below line if you need excerpt
+                divBody += renderedExcerpt;
+                divBody += "</div>";
+                divBody += "</div>";
+        
+                count++;
+            }
+        });
+
+            // Take our constructed div And put it into the above div
+            $('.student-stories').html(divBody);
+    } else {
+    //   console.log('not loaded yet: ' + feedLoaded + ':');
+    }
+
+  }
+}
+
+
+var apistring = 'yourcsustory.colostate.edu/wp-json/wp/v2/posts/?_fields=title,excerpt,link,sticky,featured_image,featured_media,date&taxonomy-slug[tag]=student'
+var perpage = '4';
+
+var url = 'https://'+apistring+'&per_page='+perpage;
+
+
+//array of urls, and number of results
+//returnFeeds([url, otherUrl,], 5);
+returnFeeds([url], 2);
+
+</script>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-9241aa6 stretch no-gap wc-breaker e-flex e-con-boxed e-con e-parent" data-id="9241aa6" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0f04c04 elementor-widget elementor-widget-text-editor" data-id="0f04c04" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2 class="wc-lockup"><span class="wc-sans wc-transparent">Find Your</span>
+<span class="wc-serif wc-blue">Solution-Seeking</span>
+<span class="wc-sans  wc-transparent">Energy</span></h2>								</div>
+				</div>
+				<div class="elementor-element elementor-element-f9689ec elementor-widget elementor-widget-image" data-id="f9689ec" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img decoding="async" width="768" height="744" src="https://www.colostate.edu/wp-content/uploads/2024/08/04053_00192-768x744.jpg" class="attachment-medium_large size-medium_large wp-image-4047" alt="Mechanical Engineering student" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/04053_00192-768x744.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_00192-300x291.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_00192-1024x992.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_00192-1536x1488.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_00192.jpg 1920w" sizes="(max-width: 768px) 100vw, 768px" />															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-ac83f2f stretch no-gap wc-feature-block  e-flex e-con-boxed e-con e-parent" data-id="ac83f2f" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-c9d6849 stretch no-gap wc-feature-block e-con-full e-flex e-con e-child" data-id="c9d6849" data-element_type="container">
+		<div class="elementor-element elementor-element-27f81a8 wc-block-title e-flex e-con-boxed e-con e-child" data-id="27f81a8" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0c5ad3c elementor-widget elementor-widget-text-editor" data-id="0c5ad3c" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Our Colleges</p>								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-7a6286a f-colleges e-con-full e-flex e-con e-child" data-id="7a6286a" data-element_type="container">
+		<div class="elementor-element elementor-element-ed79073 wc-college-row e-flex e-con-boxed e-con e-child" data-id="ed79073" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-330e114 e-flex e-con-boxed e-con e-child" data-id="330e114" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-48bddb2 elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="48bddb2" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://agsci.colostate.edu">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-1-agricultural-sciences-CSU-student-leading-cattle-1024x683.jpeg);" role="img" aria-label="Agricultural Sciences CSU Student Leading Cattle"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						College of Agricultural Sciences					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-54fd1e5 e-flex e-con-boxed e-con e-child" data-id="54fd1e5" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-5a94328 elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="5a94328" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://biz.colostate.edu">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-2-business-CSU-business-student-with-professor-683x1024.jpeg);" role="img" aria-label="colleges-2-business-CSU-business-student-with-professor.jpeg"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						College of Business					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-e32d41d e-flex e-con-boxed e-con e-child" data-id="e32d41d" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-e22178b elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="e22178b" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://www.engr.colostate.edu">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-3-engineering-CSU-student-working-with-springs.png);" role="img" aria-label="colleges-3-engineering-CSU-student-working-with-springs.png"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						Walter Scott, Jr. College of Engineering					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-91905f2 e-flex e-con-boxed e-con e-child" data-id="91905f2" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-1397bec elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="1397bec" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://www.chhs.colostate.edu/">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-4-health-human-sciences-CSU-student-with-patient-870x1024.jpg);" role="img" aria-label="colleges-4-health-human-sciences-CSU-student-with-patient.jpg"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						College of Health and Human Sciences					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-f97c68f wc-college-row e-flex e-con-boxed e-con e-child" data-id="f97c68f" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-209c999 e-flex e-con-boxed e-con e-child" data-id="209c999" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-bf215ac elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="bf215ac" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://www.libarts.colostate.edu">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-5-liberal-arts-CSU-student-and-professor-in-lecture-1024x683.jpeg);" role="img" aria-label="colleges-5-liberal-arts-CSU-student-and-professor-in-lecture.jpeg"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						College of Liberal Arts					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-b43fb05 e-flex e-con-boxed e-con e-child" data-id="b43fb05" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-0164a8d elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="0164a8d" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://www.natsci.colostate.edu">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-6-natural-sciences-CSU-students-researching-1024x683.jpeg);" role="img" aria-label="colleges-6-natural-sciences-CSU-students-researching.jpeg"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						College of Natural Sciences					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-2124486 e-flex e-con-boxed e-con e-child" data-id="2124486" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-8daa675 elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="8daa675" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://vetmedbiosci.colostate.edu">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-7-veterinary-medicine-biomedical-sciences-1024x683.jpg);" role="img" aria-label="colleges-7-veterinary-medicine-biomedical-sciences.jpg"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						College of Veterinary Medicine and Biomedical Sciences					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-d19622f e-flex e-con-boxed e-con e-child" data-id="d19622f" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-f5a3c15 elementor-cta--skin-classic elementor-animated-content elementor-bg-transform elementor-bg-transform-zoom-in elementor-widget elementor-widget-call-to-action" data-id="f5a3c15" data-element_type="widget" data-widget_type="call-to-action.default">
+				<div class="elementor-widget-container">
+							<a class="elementor-cta" href="https://www.warnercnr.colostate.edu">
+					<div class="elementor-cta__bg-wrapper">
+				<div class="elementor-cta__bg elementor-bg" style="background-image: url(https://www.colostate.edu/wp-content/uploads/2024/07/colleges-8-warner-natural-resources-CSU-student-examining-tree-rings-683x1024.jpeg);" role="img" aria-label="colleges-8-warner-natural-resources-CSU-student-examining-tree-rings.jpeg"></div>
+				<div class="elementor-cta__bg-overlay"></div>
+			</div>
+							<div class="elementor-cta__content">
+				
+				
+				
+									<div class="elementor-cta__button-wrapper elementor-cta__content-item elementor-content-item ">
+					<span class="elementor-cta__button elementor-button elementor-size-">
+						Warner College of Natural Resources					</span>
+					</div>
+							</div>
+						</a>
+						</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-7920ece wc-callout e-con-full e-flex e-con e-parent" data-id="7920ece" data-element_type="container">
+				<div class="elementor-element elementor-element-34aaf00 wc-callout-headline elementor-widget elementor-widget-text-editor" data-id="34aaf00" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h3><span class="wc-callout-headline-top">Let It</span><br />Move You</h3>								</div>
+				</div>
+				<div class="elementor-element elementor-element-bf41b7e wc-callout-text elementor-widget elementor-widget-text-editor" data-id="bf41b7e" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Groundbreaking research. A transformative student body. An institution on the rise. All in the foothills of the great Rocky Mountains.</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-d6e160e e-grid e-con-boxed e-con e-parent" data-id="d6e160e" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-f257567 wc-circle-link elementor-position-top elementor-widget elementor-widget-image-box" data-id="f257567" data-element_type="widget" data-widget_type="image-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><a href="https://admissions.colostate.edu/about-csu/location/" tabindex="-1"><img loading="lazy" decoding="async" width="768" height="512" src="https://www.colostate.edu/wp-content/uploads/2024/08/gallery_image-9-768x512.jpg" class="attachment-medium_large size-medium_large wp-image-4038" alt="Students at CSU Football Game" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/gallery_image-9-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/gallery_image-9-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/gallery_image-9-1024x683.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/gallery_image-9-1536x1024.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/gallery_image-9.jpg 1920w" sizes="(max-width: 768px) 100vw, 768px" /></a></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title"><a href="https://admissions.colostate.edu/about-csu/location/">Welcome to Fort Collins.<br/> This is Ram Country.</a></h3><p class="elementor-image-box-description">Location</p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-376c242 wc-circle-link elementor-position-top elementor-widget elementor-widget-image-box" data-id="376c242" data-element_type="widget" data-widget_type="image-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><a href="https://sustainability.colostate.edu/" tabindex="-1"><img loading="lazy" decoding="async" width="768" height="512" src="https://www.colostate.edu/wp-content/uploads/2024/08/23014_60067-768x512.jpg" class="attachment-medium_large size-medium_large wp-image-4036" alt="Cyclist on Campus" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/23014_60067-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_60067-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_60067-1024x683.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_60067-1536x1024.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_60067.jpg 1920w" sizes="(max-width: 768px) 100vw, 768px" /></a></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title"><a href="https://sustainability.colostate.edu/">Tap into the endlessly renewable energy that powers us all.</a></h3><p class="elementor-image-box-description">Sustainability </p></div></div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-201325c wc-circle-link elementor-position-top elementor-widget elementor-widget-image-box" data-id="201325c" data-element_type="widget" data-widget_type="image-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><a href="https://about.colostate.edu/" tabindex="-1"><img loading="lazy" decoding="async" width="768" height="1151" src="https://www.colostate.edu/wp-content/uploads/2024/08/Horsetooth-Rock-Fort-Collins-credit-Richard-Haro-768x1151.jpg" class="attachment-medium_large size-medium_large wp-image-4039" alt="Horsetooth Rock Fort Collins credit Richard Haro" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/Horsetooth-Rock-Fort-Collins-credit-Richard-Haro-768x1151.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/Horsetooth-Rock-Fort-Collins-credit-Richard-Haro-200x300.jpg 200w, https://www.colostate.edu/wp-content/uploads/2024/08/Horsetooth-Rock-Fort-Collins-credit-Richard-Haro-683x1024.jpg 683w, https://www.colostate.edu/wp-content/uploads/2024/08/Horsetooth-Rock-Fort-Collins-credit-Richard-Haro-1025x1536.jpg 1025w, https://www.colostate.edu/wp-content/uploads/2024/08/Horsetooth-Rock-Fort-Collins-credit-Richard-Haro.jpg 1281w" sizes="(max-width: 768px) 100vw, 768px" /></a></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title"><a href="https://about.colostate.edu/">Discover that unique feeling you can’t find anywhere else.</a></h3><p class="elementor-image-box-description">About</p></div></div>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-52dcb36 wc-5050 e-flex e-con-boxed e-con e-parent" data-id="52dcb36" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-9fde4e1 e-con-full e-flex e-con e-child" data-id="9fde4e1" data-element_type="container">
+				<div class="elementor-element elementor-element-a8c836c wc-prehead elementor-widget elementor-widget-text-editor" data-id="a8c836c" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Inclusive Excellence</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-ad1b2d3 elementor-widget elementor-widget-text-editor" data-id="ad1b2d3" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2><span class="wc-sans wc-transparent">What Makes Us Different </span><span class="wc-serif wc-energy">Makes Us Unstoppable</span></h2>								</div>
+				</div>
+				<div class="elementor-element elementor-element-4ee7509 elementor-widget elementor-widget-text-editor" data-id="4ee7509" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>We want Colorado State students, faculty, and staff from all backgrounds to feel valued, inspired, and empowered to achieve their fullest potential. Together, we share a collective desire to spark unstoppable change that makes the world a better place for everyone.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-c66af24 wc-cta elementor-widget elementor-widget-button" data-id="c66af24" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--secondary" href="https://www.colostate.edu/inclusive-excellence/" role="button">
+												
+			<span class="elementor-button-text">Find Your Wavelength</span>
+		</a>
+					</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-6b5f25c e-con-full e-flex e-con e-child" data-id="6b5f25c" data-element_type="container">
+				<div class="elementor-element elementor-element-50525bf elementor-widget elementor-widget-image" data-id="50525bf" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="800" height="534" src="https://www.colostate.edu/wp-content/uploads/2024/08/23014_57348-1024x683.jpg" class="attachment-large size-large wp-image-4035" alt="Students With CSU Flags at Homecoming" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/23014_57348-1024x683.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_57348-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_57348-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_57348-1536x1024.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/23014_57348.jpg 1920w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-1868de5 stretch no-gap wc-breaker e-flex e-con-boxed e-con e-parent" data-id="1868de5" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-244900b elementor-widget elementor-widget-text-editor" data-id="244900b" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2 class="wc-lockup"><span class="wc-sans wc-transparent">Tap Into a</span><br /><span class="wc-serif wc-purple">Higher Frequency</span></h2>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-4d52c57 stretch no-gap wc-feature-block wc-expanding-links e-flex e-con-boxed e-con e-parent" data-id="4d52c57" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d60a049 wc-block-title e-flex e-con-boxed e-con e-child" data-id="d60a049" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-01da633 elementor-widget elementor-widget-text-editor" data-id="01da633" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Our Programs</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-5ea4111 wc-cta elementor-widget elementor-widget-button" data-id="5ea4111" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://www.colostate.edu/academics/" role="button">
+												
+			<span class="elementor-button-text">Explore Academics</span>
+		</a>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-6c6c0e6 e-grid wc-toggle-wrap e-con-boxed e-con e-child" data-id="6c6c0e6" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-f39a8b8 e-flex e-con-boxed e-con e-child" data-id="f39a8b8" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-6603cdf wc-toggle elementor-widget elementor-widget-accordion" data-id="6603cdf" data-element_type="widget" data-widget_type="accordion.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-accordion">
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-1061" class="elementor-tab-title" data-tab="1" role="button" aria-controls="elementor-tab-content-1061" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><svg class="e-font-icon-svg e-fas-plus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+								<span class="elementor-accordion-icon-opened"><svg class="e-font-icon-svg e-fas-minus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">Undergraduate</a>
+					</div>
+					<div id="elementor-tab-content-1061" class="elementor-tab-content elementor-clearfix" data-tab="1" role="region" aria-labelledby="elementor-tab-title-1061"><p>Nearly 300 academic programs, and over 70 majors. Discover what drives you, then unleash its fullest potential.</p><div class="wc-cta"><a class="btn" href="https://admissions.colostate.edu/academics/">Undergraduate programs</a></div></div>
+				</div>
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-1062" class="elementor-tab-title" data-tab="2" role="button" aria-controls="elementor-tab-content-1062" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><svg class="e-font-icon-svg e-fas-plus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+								<span class="elementor-accordion-icon-opened"><svg class="e-font-icon-svg e-fas-minus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">Graduate </a>
+					</div>
+					<div id="elementor-tab-content-1062" class="elementor-tab-content elementor-clearfix" data-tab="2" role="region" aria-labelledby="elementor-tab-title-1062"><p>Become a catalyst for change, inspired by what moves you on your path to endless possibilities.</p><div class="wc-cta"><a class="btn" href="https://graduateschool.colostate.edu/programs/">Graduate programs</a></div></div>
+				</div>
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-1063" class="elementor-tab-title" data-tab="3" role="button" aria-controls="elementor-tab-content-1063" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><svg class="e-font-icon-svg e-fas-plus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+								<span class="elementor-accordion-icon-opened"><svg class="e-font-icon-svg e-fas-minus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">CSU Online</a>
+					</div>
+					<div id="elementor-tab-content-1063" class="elementor-tab-content elementor-clearfix" data-tab="3" role="region" aria-labelledby="elementor-tab-title-1063"><p>Harness the power of an online degree.</p><div class="wc-cta"><a class="btn" href="https://online.colostate.edu/">Online programs</a></div></div>
+				</div>
+							<div class="elementor-accordion-item">
+					<div id="elementor-tab-title-1064" class="elementor-tab-title" data-tab="4" role="button" aria-controls="elementor-tab-content-1064" aria-expanded="false">
+													<span class="elementor-accordion-icon elementor-accordion-icon-left" aria-hidden="true">
+															<span class="elementor-accordion-icon-closed"><svg class="e-font-icon-svg e-fas-plus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+								<span class="elementor-accordion-icon-opened"><svg class="e-font-icon-svg e-fas-minus" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+														</span>
+												<a class="elementor-accordion-title" tabindex="0">Research</a>
+					</div>
+					<div id="elementor-tab-content-1064" class="elementor-tab-content elementor-clearfix" data-tab="4" role="region" aria-labelledby="elementor-tab-title-1064"><p>We ask the questions that matter most, empowering every Ram to uncover things that move them.</p><div class="wc-cta"><a class="btn" href="https://www.colostate.edu/research/">Research</a></div></div>
+				</div>
+								</div>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-bd79165 wc-toggle-images e-flex e-con-boxed e-con e-child" data-id="bd79165" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-312d05d elementor-widget elementor-widget-image" data-id="312d05d" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="800" height="534" src="https://www.colostate.edu/wp-content/uploads/2024/08/01052_00250-1024x683.jpg" class="attachment-large size-large wp-image-4030" alt="Landscape Architecture Students Working on a Project" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/01052_00250-1024x683.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/01052_00250-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/01052_00250-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/01052_00250-1536x1024.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/01052_00250.jpg 1920w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
+				</div>
+				<div class="elementor-element elementor-element-e9c574c elementor-widget elementor-widget-image" data-id="e9c574c" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="800" height="534" src="https://www.colostate.edu/wp-content/uploads/2024/08/02062_00491-1024x683.jpg" class="attachment-large size-large wp-image-4031" alt="Students Collaborating on a Project" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/02062_00491-1024x683.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/02062_00491-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/02062_00491-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/02062_00491-1536x1025.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/02062_00491.jpg 1920w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
+				</div>
+				<div class="elementor-element elementor-element-44af353 elementor-widget elementor-widget-image" data-id="44af353" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="800" height="534" src="https://www.colostate.edu/wp-content/uploads/2024/08/16020_01872-1024x683.jpg" class="attachment-large size-large wp-image-4034" alt="CSU Online Student" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/16020_01872-1024x683.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/16020_01872-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/16020_01872-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/16020_01872-1536x1024.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/16020_01872.jpg 1920w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
+				</div>
+				<div class="elementor-element elementor-element-24026d1 elementor-widget elementor-widget-image" data-id="24026d1" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="800" height="534" src="https://www.colostate.edu/wp-content/uploads/2024/08/04053_01695-1024x683.jpg" class="attachment-large size-large wp-image-4033" alt="Student Working in the Lasers Lab" srcset="https://www.colostate.edu/wp-content/uploads/2024/08/04053_01695-1024x683.jpg 1024w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_01695-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_01695-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_01695-1536x1025.jpg 1536w, https://www.colostate.edu/wp-content/uploads/2024/08/04053_01695.jpg 1920w" sizes="(max-width: 800px) 100vw, 800px" />															</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-fa3aaad wc-callout e-flex e-con-boxed e-con e-parent" data-id="fa3aaad" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-9f29ef8 wc-callout-headline elementor-widget elementor-widget-text-editor" data-id="9f29ef8" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h3><span class="wc-callout-headline-top">SOURCE</span><br />News</h3>								</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-c81df68 wc-feature-block wc-news-block e-flex e-con-boxed e-con e-parent" data-id="c81df68" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-fa2ba24 elementor-widget elementor-widget-html" data-id="fa2ba24" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<div class="wc-block-title"><p>Enterprise News</p></div>
+<div class="enterprisenews c-news-block-wrapper"></div>
+<script>
+function returnEnterprise(feeds, maxItems){
+//   console.log("code updated");
+  var arrayLength = feeds.length;
+  var feedLoaded = [];
+  var output = [];
+  for (var i = 0; i < arrayLength; i++) {
+      //alert(feeds[i]);
+      //Do something
+    feedLoaded[i] = false;
+    // console.log('feedloaded current: ' + i + ':' + feedLoaded);
+    getFeed(feeds[i], i);
+  }
+  function getFeed(url, feed){
+    $.getJSON(url, function(data){
+       // console.log(data)
+       for (var o=0; o<data.length; o++){
+          var object = {}
+          if(data[o].title){
+            object = data[o]
+            output.push(object);            
+          }
+
+        }
+        feedLoaded[feed] = true;
+        //console.log('feedloaded current: ' + i + ':' + feedLoaded);
+        sortData();
+    });
+  }
+  
+  function sortData(){
+    //console.log('status: ' + url1 +' | ' + url2);
+    // console.log(output);
+    if (feedLoaded.every(function(e){ return e === true })
+    ) {
+    // Here I'm building an article div with the title, excerpt and link to the live version.
+    //   output.sort(function (a, b) {
+    //     return a.date.localeCompare(b.date);
+    //   });
+    //   output.reverse();
+      
+      //console.log("l:" + output.length );
+
+          var divBody = '';
+          var count = 0;
+          $.each(output, function(index) {
+            if(output[index].title && count < maxItems){
+                
+                // Default to empty strings if values are null or undefined
+                var sourceURL = output[index].featured_image && output[index].featured_image.source_url_medium_large ? output[index].featured_image.source_url_medium_large : '';
+                var altText = output[index].featured_image && output[index].featured_image.alt ? output[index].featured_image.alt : '';
+                var link = output[index].link ? output[index].link : '';
+                var renderedTitle = output[index].title && output[index].title.rendered ? output[index].title.rendered : '';
+                // Uncomment below line if you need excerpt
+                var renderedExcerpt = output[index].excerpt && output[index].excerpt.rendered ? output[index].excerpt.rendered : '';
+        
+                divBody += "<div class='enterprise-content-wrapper'>";
+                
+                divBody += "<div class='enterprise-content'>";
+                divBody += "<h2><span>" + renderedTitle + "</span></h2>";
+                // Uncomment below line if you need excerpt
+                
+                divBody += "<p><span>" + renderedExcerpt + "</span></p><div class='wc-cta'><a href='" + link + "' class='wc-cta btn btn--primary'>Explore Articles</a></div>";
+                divBody += "</div>";
+                divBody += "<div class='img'><img loading='lazy' src='"+sourceURL+"' alt='"+altText+"'></div>";
+                divBody += "</div>";
+        
+                count++;
+            }
+        });
+
+            // Take our constructed div And put it into the above div
+            $('.enterprisenews').html(divBody);
+    } else {
+    //   console.log('not loaded yet: ' + feedLoaded + ':');
+    }
+
+  }
+}
+
+
+var eapistring = 'source.colostate.edu/wp-json/wp/v2/posts/?_fields=title,excerpt,link,sticky,featured_image,featured_media,date&taxonomy-slug[category]=enterprise'
+var eperpage = '1';
+
+var eurl = 'https://'+eapistring+'&per_page='+eperpage;
+
+
+
+//array of urls, and number of results
+//returnFeeds([url, otherUrl,], 5);
+returnEnterprise([eurl], 1);
+
+</script>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-16302b9 wc-source-news-block e-flex e-con-boxed e-con e-parent" data-id="16302b9" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-12c6844 elementor-widget elementor-widget-html" data-id="12c6844" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<div class="homenews home-stories"></div>
+<script>
+function returnFeeds(feeds, maxItems){
+//   console.log("code updated");
+  var arrayLength = feeds.length;
+  var feedLoaded = [];
+  var output = [];
+  for (var i = 0; i < arrayLength; i++) {
+      //alert(feeds[i]);
+      //Do something
+    feedLoaded[i] = false;
+    // console.log('feedloaded current: ' + i + ':' + feedLoaded);
+    getFeed(feeds[i], i);
+  }
+  function getFeed(url, feed){
+    $.getJSON(url, function(data){
+       // console.log(data)
+       for (var o=0; o<data.length; o++){
+          var object = {}
+          if(data[o].title){
+            object = data[o]
+            output.push(object);            
+          }
+
+        }
+        feedLoaded[feed] = true;
+        //console.log('feedloaded current: ' + i + ':' + feedLoaded);
+        sortData();
+    });
+  }
+  
+  function sortData(){
+    //console.log('status: ' + url1 +' | ' + url2);
+    // console.log(output);
+    if (feedLoaded.every(function(e){ return e === true })
+    ) {
+  // Here I'm building an article div with the title, excerpt and link to the live version.
+      output.sort(function (a, b) {
+        return a.date.localeCompare(b.date);
+      });
+      output.reverse();
+      
+      //console.log("l:" + output.length );
+
+            var divBody = '';
+            var count = 0;
+           $.each(output, function(index) {
+            if(output[index].title && count < maxItems){
+                
+                // Default to empty strings if values are null or undefined
+                var sourceURL = output[index].featured_image && output[index].featured_image.source_url_medium_large ? output[index].featured_image.source_url_medium_large : '';
+                var altText = output[index].featured_image && output[index].featured_image.alt ? output[index].featured_image.alt : '';
+                var link = output[index].link ? output[index].link : '';
+                var renderedTitle = output[index].title && output[index].title.rendered ? output[index].title.rendered : '';
+                // Uncomment below line if you need excerpt
+                // var renderedExcerpt = output[index].excerpt && output[index].excerpt.rendered ? output[index].excerpt.rendered : '';
+        
+                divBody += "<div class='articlewrapper'>";
+                divBody += "<div class='img'><img loading='lazy' src='"+sourceURL+"' alt='"+altText+"'></div>";
+                divBody += "<div class='article-content'>";
+                divBody += "<p><a href='" + link + "'>" + "<span>" + renderedTitle + "</span></a></p>";
+                // Uncomment below line if you need excerpt
+                // divBody += "<br /><span>" + renderedExcerpt + "<a href='" + link + "'>read more</span></a></p>";
+                divBody += "</div>";
+                divBody += "</div>";
+        
+                count++;
+            }
+        });
+
+            // Take our constructed div And put it into the above div
+            $('.home-stories').html(divBody);
+    } else {
+    //   console.log('not loaded yet: ' + feedLoaded + ':');
+    }
+
+  }
+}
+
+
+var apistring = 'source.colostate.edu/wp-json/wp/v2/posts/?_fields=title,excerpt,link,sticky,featured_image,featured_media,date&taxonomy-slug[category]=csu-main-curation'
+var perpage = '10';
+
+var url = 'https://'+apistring+'&per_page='+perpage;
+var url2 = 'https://agsci.'+apistring+'&per_page='+perpage;
+var url3 = 'https://biz.'+apistring+'&per_page='+perpage;
+var url4 = 'https://chhs.'+apistring+'&per_page='+perpage;
+var url5 = 'https://libarts.'+apistring+'&per_page='+perpage;
+var url6 = 'https://natsci.'+apistring+'&per_page='+perpage;
+var url7 = 'https://cvmbs.'+apistring+'&per_page='+perpage;
+var url8 = 'https://engr.'+apistring+'&per_page='+perpage;
+var url9 = 'https://warnercnr.'+apistring+'&per_page='+perpage;
+
+
+//array of urls, and number of results
+//returnFeeds([url, otherUrl,], 5);
+returnFeeds([url, url2, url3, url4, url5, url6, url7, url8, url9], 4);
+
+</script>				</div>
+				</div>
+				<div class="elementor-element elementor-element-57af06a wc-cta elementor-align-center elementor-widget elementor-widget-button" data-id="57af06a" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--secondary" href="https://source.colostate.edu" role="button">
+												
+			<span class="elementor-button-text">More news from SOURCE</span>
+		</a>
+					</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-fb8c653 wc-lockup wc-u-spacing e-flex e-con-boxed e-con e-parent" data-id="fb8c653" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-146b85b e-con-full e-flex e-con e-child" data-id="146b85b" data-element_type="container">
+				<div class="elementor-element elementor-element-be76aea elementor-widget elementor-widget-text-editor" data-id="be76aea" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2>Upcoming Events</h2>								</div>
+				</div>
+				<div class="elementor-element elementor-element-c4d030d elementor-widget elementor-widget-text-editor" data-id="c4d030d" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>From concerts and workshops to keynote speakers, our ongoing events are the conduit for community building.</p>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-368118a e-con-full e-flex e-con e-child" data-id="368118a" data-element_type="container">
+				<div class="elementor-element elementor-element-7247c3d wc-cta elementor-align-right elementor-widget elementor-widget-button" data-id="7247c3d" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--secondary" href="https://www.colostate.edu/events/" role="button">
+												
+			<span class="elementor-button-text">See All Events</span>
+		</a>
+					</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-4a30ad7 wc-events elementor-hidden e-flex e-con-boxed e-con e-parent" data-id="4a30ad7" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-f939326 elementor-grid-3 elementor-grid-tablet-2 elementor-grid-mobile-1 elementor-widget elementor-widget-loop-grid" data-id="f939326" data-element_type="widget" data-settings="{&quot;template_id&quot;:2432,&quot;_skin&quot;:&quot;post&quot;,&quot;columns&quot;:&quot;3&quot;,&quot;columns_tablet&quot;:&quot;2&quot;,&quot;columns_mobile&quot;:&quot;1&quot;,&quot;edit_handle_selector&quot;:&quot;[data-elementor-type=\&quot;loop-item\&quot;]&quot;,&quot;row_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="loop-grid.post">
+				<div class="elementor-widget-container">
+							<div class="elementor-loop-container elementor-grid" role="list">
+		<style id="loop-2432">.elementor-2432 .elementor-element.elementor-element-2e41891{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2432 .elementor-element.elementor-element-2401253{--display:flex;}.elementor-2432 .elementor-element.elementor-element-550cf69{--display:flex;}</style><style id="elementor-post-2432">.elementor-2432 .elementor-element.elementor-element-2e41891{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2432 .elementor-element.elementor-element-2401253{--display:flex;}.elementor-2432 .elementor-element.elementor-element-550cf69{--display:flex;}</style>		<div data-elementor-type="loop-item" data-elementor-id="2432" class="elementor elementor-2432 e-loop-item e-loop-item-4522 post-4522 event type-event status-publish has-post-thumbnail hentry" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-2e41891 wc-event e-flex e-con-boxed e-con e-parent" data-id="2e41891" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-794fa0b wc-event__link elementor-widget elementor-widget-button" data-id="794fa0b" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://calendar.colostate.edu/?trumbaEmbed=view%3Devent%26eventid%3D177622579" role="button">
+												
+			<span class="elementor-button-text">Symposium for Inclusive Excellence</span>
+		</a>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-2401253 e-flex e-con-boxed e-con e-child" data-id="2401253" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-ddff1e6 elementor-widget elementor-widget-html" data-id="ddff1e6" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<p class="eventdate">Oct,21,Mon</p>				</div>
+				</div>
+				<div class="elementor-element elementor-element-70e5c9a elementor-widget elementor-widget-image" data-id="70e5c9a" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="768" height="768" src="https://www.colostate.edu/wp-content/uploads/2024/10/Symposium-for-Inclusive-Excellence-768x768.avif" class="attachment-medium_large size-medium_large wp-image-4524" alt="Symposium for Inclusive Excellence" srcset="https://www.colostate.edu/wp-content/uploads/2024/10/Symposium-for-Inclusive-Excellence-768x768.avif 768w, https://www.colostate.edu/wp-content/uploads/2024/10/Symposium-for-Inclusive-Excellence-300x300.avif 300w, https://www.colostate.edu/wp-content/uploads/2024/10/Symposium-for-Inclusive-Excellence-1024x1024.avif 1024w, https://www.colostate.edu/wp-content/uploads/2024/10/Symposium-for-Inclusive-Excellence-150x150.avif 150w, https://www.colostate.edu/wp-content/uploads/2024/10/Symposium-for-Inclusive-Excellence.avif 1080w" sizes="(max-width: 768px) 100vw, 768px" />															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-550cf69 e-flex e-con-boxed e-con e-child" data-id="550cf69" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-603ddb3 wc-event__content elementor-widget elementor-widget-theme-post-excerpt" data-id="603ddb3" data-element_type="widget" data-widget_type="theme-post-excerpt.default">
+				<div class="elementor-widget-container">
+					<p>Oct. 21-25. The 2024 Symposium features over 60 workshops, a special film screening in partnership with the ACT Human Rights Film Festival, renowned guest speakers, and thought-provoking discussion panels.</p>
+				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="loop-item" data-elementor-id="2432" class="elementor elementor-2432 e-loop-item e-loop-item-2459 post-2459 event type-event status-publish has-post-thumbnail hentry" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-2e41891 wc-event e-flex e-con-boxed e-con e-parent" data-id="2e41891" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-794fa0b wc-event__link elementor-widget elementor-widget-button" data-id="794fa0b" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://homecoming.colostate.edu/" role="button">
+												
+			<span class="elementor-button-text">Homecoming and Family Weekend</span>
+		</a>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-2401253 e-flex e-con-boxed e-con e-child" data-id="2401253" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-ddff1e6 elementor-widget elementor-widget-html" data-id="ddff1e6" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<p class="eventdate">Oct,24,Thu</p>				</div>
+				</div>
+				<div class="elementor-element elementor-element-70e5c9a elementor-widget elementor-widget-image" data-id="70e5c9a" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="768" height="512" src="https://www.colostate.edu/wp-content/uploads/2024/05/homecoming_5-768x512.jpg" class="attachment-medium_large size-medium_large wp-image-3973" alt="Photo of Homecoming bonfire with spirit squad and event attendees." srcset="https://www.colostate.edu/wp-content/uploads/2024/05/homecoming_5-768x512.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/05/homecoming_5-300x200.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/05/homecoming_5.jpg 1000w" sizes="(max-width: 768px) 100vw, 768px" />															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-550cf69 e-flex e-con-boxed e-con e-child" data-id="550cf69" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-603ddb3 wc-event__content elementor-widget elementor-widget-theme-post-excerpt" data-id="603ddb3" data-element_type="widget" data-widget_type="theme-post-excerpt.default">
+				<div class="elementor-widget-container">
+					<p>We welcome alumni and Rams fans back to campus for Homecoming and Family Weekend October 24-26, 2024 with multiple events. </p>
+				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				<div data-elementor-type="loop-item" data-elementor-id="2432" class="elementor elementor-2432 e-loop-item e-loop-item-4515 post-4515 event type-event status-publish has-post-thumbnail hentry" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-2e41891 wc-event e-flex e-con-boxed e-con e-parent" data-id="2e41891" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-794fa0b wc-event__link elementor-widget elementor-widget-button" data-id="794fa0b" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+					
+			<a data-type="php" class="btn-with-link btn btn--primary" href="https://visit.colostate.edu/ram-talks/" role="button">
+												
+			<span class="elementor-button-text">RamTalks</span>
+		</a>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-2401253 e-flex e-con-boxed e-con e-child" data-id="2401253" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-ddff1e6 elementor-widget elementor-widget-html" data-id="ddff1e6" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<p class="eventdate">Nov,06,Wed</p>				</div>
+				</div>
+				<div class="elementor-element elementor-element-70e5c9a elementor-widget elementor-widget-image" data-id="70e5c9a" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="768" height="227" src="https://www.colostate.edu/wp-content/uploads/2024/05/206100_ID_RamTalks-WebBanner-wb-p1-1-1024x302-1-768x227.jpg" class="attachment-medium_large size-medium_large wp-image-3972" alt="Photo with academic and topic icons" srcset="https://www.colostate.edu/wp-content/uploads/2024/05/206100_ID_RamTalks-WebBanner-wb-p1-1-1024x302-1-768x227.jpg 768w, https://www.colostate.edu/wp-content/uploads/2024/05/206100_ID_RamTalks-WebBanner-wb-p1-1-1024x302-1-300x88.jpg 300w, https://www.colostate.edu/wp-content/uploads/2024/05/206100_ID_RamTalks-WebBanner-wb-p1-1-1024x302-1.jpg 1024w" sizes="(max-width: 768px) 100vw, 768px" />															</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-550cf69 e-flex e-con-boxed e-con e-child" data-id="550cf69" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-603ddb3 wc-event__content elementor-widget elementor-widget-theme-post-excerpt" data-id="603ddb3" data-element_type="widget" data-widget_type="theme-post-excerpt.default">
+				<div class="elementor-widget-container">
+					<p>Bring your curiosity and energy, grab a cold one, and spend Wednesday happy hour with Ram Talks. Explore, learn, and create with CSU experts downtown at the new Fort Collins Welcome Center!</p>
+				</div>
+				</div>
+					</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				</div>
+		
+						</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				<div class="post-tags">
+					</div>
+			</div>
+
+	
+</main>
+
+	<footer id="footer" class="footer">
+		<div data-elementor-type="footer" data-elementor-id="2486" class="elementor elementor-2486 elementor-location-footer" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-a3484c0 wc-social e-flex e-con-boxed e-con e-parent" data-id="a3484c0" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-edc9c5b elementor-widget elementor-widget-text-editor" data-id="edc9c5b" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h2>Find Your Energy.</h2><p>#ColoradoState</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-51757ac e-grid-align-left elementor-shape-rounded elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="51757ac" data-element_type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-13a2406" href="https://instagram.com/coloradostateuniversity">
+						<span class="elementor-screen-only">Instagram</span>
+						<svg class="e-font-icon-svg e-fab-instagram" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-tiktok elementor-repeater-item-c3d7122" href="https://www.tiktok.com/@coloradostateuniversity">
+						<span class="elementor-screen-only">Tiktok</span>
+						<svg class="e-font-icon-svg e-fab-tiktok" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-repeater-item-f6b1cef" href="http://www.facebook.com/coloradostateuniversity">
+						<span class="elementor-screen-only">Facebook</span>
+						<svg class="e-font-icon-svg e-fab-facebook" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-x-twitter elementor-repeater-item-033bf14" href="https://twitter.com/ColoradoStateU">
+						<span class="elementor-screen-only">X-twitter</span>
+						<svg class="e-font-icon-svg e-fab-x-twitter" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-df6d145" href="http://www.youtube.com/coloradostateuniv">
+						<span class="elementor-screen-only">Youtube</span>
+						<svg class="e-font-icon-svg e-fab-youtube" viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-repeater-item-052394b" href="https://www.linkedin.com/school/colorado-state-university/">
+						<span class="elementor-screen-only">Linkedin</span>
+						<svg class="e-font-icon-svg e-fab-linkedin" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg>					</a>
+				</span>
+					</div>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-f8139e0 wc-footer-links e-flex e-con-boxed e-con e-parent" data-id="f8139e0" data-element_type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-70af3e5 e-con-full e-flex e-con e-child" data-id="70af3e5" data-element_type="container">
+				<div class="elementor-element elementor-element-bdbf3a5 elementor-widget elementor-widget-text-editor" data-id="bdbf3a5" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h3>Colleges:</h3><ul><li><a href="https://agsci.colostate.edu/">Agricultural Sciences</a></li><li><a href="https://biz.colostate.edu/">Business</a></li><li><a href="https://www.chhs.colostate.edu/">Health and Human Sciences</a></li><li><a href="https://www.libarts.colostate.edu/">Liberal Arts</a></li><li><a href="https://www.natsci.colostate.edu/">Natural Sciences</a></li><li><a href="https://vetmedbiosci.colostate.edu">Veterinary Medicine and Biomedical Sciences</a></li><li><a href="https://www.engr.colostate.edu/">Walter Scott, Jr. College of Engineering</a></li><li><a href="https://warnercnr.colostate.edu/">Warner College of Natural Resources</a></li></ul>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-0ab39e7 e-con-full e-flex e-con e-child" data-id="0ab39e7" data-element_type="container">
+				<div class="elementor-element elementor-element-bda9916 elementor-widget elementor-widget-text-editor" data-id="bda9916" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h3>Schools &amp; Programs:</h3><ul><li><a href="https://graduateschool.colostate.edu/">Graduate School</a></li><li><a href="https://international.colostate.edu/">International Programs</a></li><li><a href="https://lib.colostate.edu/">Morgan Library</a></li><li><a href="https://www.engr.colostate.edu/sbme/">School of Biomedical Engineering</a></li><li><a href="https://www.research.colostate.edu/samd/">School of Advanced Materials Discovery</a></li><li><a href="https://soe.chhs.colostate.edu/">School of Education</a></li><li><a href="https://sustainability.colostate.edu/">School of Global Environmental Sustainability</a></li><li><a href="https://smtd.colostate.edu/">School of Music, Theatre and Dance</a></li><li><a href="https://publichealth.colostate.edu/">School of Public Health</a></li><li><a href="http://www.ssw.chhs.colostate.edu/">School of Social Work</a></li></ul>								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-31af7f7 e-con-full e-flex e-con e-child" data-id="31af7f7" data-element_type="container">
+				<div class="elementor-element elementor-element-7755a2c elementor-widget elementor-widget-text-editor" data-id="7755a2c" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<h3>Contact:</h3>
+  					<ul>
+  						<li><a href="https://admissions.colostate.edu/contactus/"><span class="sr-only">Contact </span>Admissions</a></li>
+  						<li><a href="https://www.online.colostate.edu/contact/"><span class="sr-only">Contact </span>CSU Online</a></li>
+  						<li><a href="https://www.colostate.edu/contact"><span class="sr-only">Contact </span>more&#8230;</a></li>
+  					</ul>
+            <h3>CSU System:</h3>
+  					<ul>
+  						<li><a href="https://www.csupueblo.edu/">CSU-Pueblo</a></li>
+              			<li><a href="https://csuglobal.edu/">CSU-Global Campus</a></li>
+
+             			<li><a href="https://csuspur.org">CSU Spur</a></li>
+  						<li><a href="https://www.csusystem.edu/">CSU System</a></li>
+  				</ul>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+			<div class="sub-footer">
+		<div class="top">
+			<a href="https://www.colostate.edu/">
+				<img src='https://www.colostate.edu/wp-content/themes/hello-csu/assets/img/csu-full-stacked.svg' alt='Colorado State University' />			</a>
+			<div class="splitlinks">
+				<ul>
+					<li><a href="/contact/">Contact CSU</a></li>
+					<li><a href="https://jobs.colostate.edu/">Careers</a></li>
+					<li><a href="https://directory.colostate.edu//">Directory</a></li>
+					<li><a href="/equal-opportunity">Equal Opportunity</a></li>
+				</ul>
+				<ul>
+					<li><a href="/privacy">Privacy Statement</a></li>
+					<li><a href="/accessibility-statement">Accessibility Statement</a></li>
+					<li><a href="/disclaimer">Disclaimer</a></li>
+					<li><a href="https://financialaid.colostate.edu/cares-act-emergency-aid/">CARES Act</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="bottom">
+
+		</div>
+	</div>
+	<div class="bottom-footer">
+        <p class="copyright">© 2024 Colorado State University, Fort Collins, Colorado 80523 USA</p>
+	</div>
+		<!-- <div class="col col-lg-4 col-md-6">
+            <div class="bottomlogo"><a href="https://www.colostate.edu/"><img src="https://www.colostate.edu/wp-content/themes/csuhome-theme-landing/assets/img/csu-logo-oneline.svg" alt="CSU Home"></a></div>
+		</div> -->
+</footer>
+<!-- end content wrap -->
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/hello-csu\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+			<script src="https://www.colostate.edu/wp-content/themes/hello-csu/adminpanel/nuxy/metaboxes/assets/vendors/trumbowyg/strumbowyg.js?ver=6.8.1" id="strumbowyg-js"></script>
+<script src="https://www.colostate.edu/wp-content/themes/hello-csu/adminpanel/nuxy/metaboxes/assets/vendors/trumbowyg/vtrumbowyg.js?ver=6.8.1" id="vtrumbowyg-js"></script>
+<script src="https://www.colostate.edu/wp-content/themes/hello-csu/adminpanel/nuxy/metaboxes/assets/vendors/trumbowyg/color-trumbowyg.js?ver=6.8.1" id="color-trumbowyg-js"></script>
+<script src="https://www.colostate.edu/wp-content/themes/hello-csu/assets/js/script.min.js?ver=1.1.2" id="theme_scripts-js"></script>
+<script src="https://www.colostate.edu/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.30.0" id="elementor-webpack-runtime-js"></script>
+<script src="https://www.colostate.edu/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.30.0" id="elementor-frontend-modules-js"></script>
+<script src="https://www.colostate.edu/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":992,"lg":992,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":991,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":991,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"3.30.0","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"cloud-library":true,"e_opt_in_v4_page":true},"urls":{"assets":"https:\/\/www.colostate.edu\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/www.colostate.edu\/wp-admin\/admin-ajax.php","uploadUrl":"http:\/\/www.colostate.edu\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"eec8cb7131"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"viewport_mobile":991,"viewport_tablet":991,"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":2040,"title":"Colorado%20State%20University","excerpt":"","featuredImage":false}};
+</script>
+<script src="https://www.colostate.edu/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.30.0" id="elementor-frontend-js"></script>
+<script src="https://www.colostate.edu/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5" id="swiper-js"></script>
+<script src="https://www.colostate.edu/wp-includes/js/imagesloaded.min.js?ver=5.0.0" id="imagesloaded-js"></script>
+<script src="https://www.colostate.edu/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.30.0" id="elementor-pro-webpack-runtime-js"></script>
+<script src="https://www.colostate.edu/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script src="https://www.colostate.edu/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/www.colostate.edu\/wp-admin\/admin-ajax.php","nonce":"b0126b347b","urls":{"assets":"https:\/\/www.colostate.edu\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/www.colostate.edu\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/www.colostate.edu\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+</script>
+<script src="https://www.colostate.edu/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.30.0" id="elementor-pro-frontend-js"></script>
+<script src="https://www.colostate.edu/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.30.0" id="pro-elements-handlers-js"></script>
+
+</body>
+</html>

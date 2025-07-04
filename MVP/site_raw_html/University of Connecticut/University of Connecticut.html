@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="en-US" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="profile" href="http://gmpg.org/xfn/11" />
+    <link rel="pingback" href="https://uconn.edu/xmlrpc.php" />
+    <title>University of Connecticut</title>
+        <script type="application/ld+json">
+        {
+            "@context": "http://schema.org",
+            "@type": "EducationalOrganization",
+            "name": "University of Connecticut",
+            "address": {
+                "@type": "PostalAddress",
+                "addressRegion": "Connecticut",
+                "telephone": "860-486-2000"
+            },
+            "url": "https://uconn.edu"
+        }
+    </script>
+    <meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="University of Connecticut &raquo; University of Connecticut Comments Feed" href="https://uconn.edu/sample-page/feed/" />
+<link rel='stylesheet' id='wp-block-library-css' href='https://uconn.edu/wp-content/plugins/gutenberg/build/block-library/style.css?ver=20.8.0' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-svg-styles-css' href='https://uconn.edu/wp-content/uploads/font-awesome/v6.4.2/css/svg-with-js.css' type='text/css' media='all' />
+<style id='font-awesome-svg-styles-inline-css' type='text/css'>
+   .wp-block-font-awesome-icon svg::before,
+   .wp-rich-text-font-awesome-icon svg::before {content: unset;}
+</style>
+<style id='uctoday-plugin-inline-css' type='text/css'>
+/**
+ * All of the CSS for your public-facing functionality should be
+ * included in this file.
+ */
+
+/**
+* Main container for the whole plugin
+*/
+.uctoday-plugin{
+	-webkit-box-sizing: border-box;
+ 	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+	font-size: inherit;
+	max-width: 100%;
+}
+
+/**
+* Styling the individual plugin post cell
+*/
+ .uctoday-list-item{
+ 	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+ 	box-sizing: border-box;
+	display: inline-block;
+	list-style: none;
+ 	position: relative;
+	vertical-align: top;
+	width: 18em;
+ }
+
+ .uctoday-pictures{
+	margin: 0;
+ 	padding: 0 6px 30px 6px;	
+ }
+
+ .uctoday-no-pictures + .uctoday-no-pictures {
+	 padding-top: 0.5em;
+ }
+
+/**
+* div container for the plugin post image
+*/
+.uctoday-img-container{
+	width: 100%;
+	padding-bottom: 66.66%;
+	position: relative;
+}
+
+.uctoday-plugin .uctoday-img-container a {
+	display: block;
+	height: 100%;
+	width: 100%;
+	position: initial;
+}
+
+/**
+* The plugin post picture itself
+*/
+.uctoday-img-container .uctoday-cell-image{
+	height: 100%;
+	width: 100%;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+}
+
+/**
+* The container for the article title underneath the image
+*/
+.uctoday-title-container{
+	font-weight: 700;
+	font-size: .9em;
+	margin: 1em 0;
+}
+
+/**
+* Used for styling the article title link for each post
+*/
+.uctoday-list-item .uctoday-cell-title{
+	border-bottom: 0;
+ 	box-shadow: 0 0 0 0;
+ 	color: #000;
+ 	font-size: 16px;
+	font-weight: inherit;
+ 	line-height: 1.3em;
+ 	max-width: 100%;
+ }
+
+.screen-reader {
+	position: absolute;
+	left: -99999px;
+}
+
+/* 
+ Override rules for all browsers that support css grid.
+*/
+
+@supports (display: grid) {
+	.uctoday-plugin {
+		display: grid;
+		font-size: initial;
+		grid-gap: 1em;
+		grid-template-rows: auto;
+	}
+
+	div.uctoday-plugin-cols-2 {
+		grid-template-columns: repeat(auto-fit, minmax(calc(100% / 2 - 1.5rem), 1fr));
+	}
+
+	div.uctoday-plugin-cols-3 {
+		grid-template-columns: repeat(auto-fit, minmax(calc(100% / 3 - 1.5rem), 1fr));
+
+	}
+
+	div.uctoday-plugin-cols-4 {
+		grid-template-columns: repeat(auto-fit, minmax(calc(100% / 4 - 1.5rem), 1fr));
+	}
+
+	.uctoday-pictures {
+		margin: 0;
+		padding: 0;
+	}
+	.uctoday-list-item {
+		display: unset;
+		vertical-align: unset;
+		width: auto;
+	}
+	.uctoday-list-item.uctoday-no-pictures {
+		display: block;
+		width: auto;
+	}
+}
+
+@media screen and (max-width: 992px) {
+	.uctoday-plugin {
+		margin: 0 0.8em 0 2em;
+	}
+
+	div[class*="uctoday-plugin-cols"] {
+		grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	}
+}
+
+.uctoday-plugin-cards {
+	gap: 1rem;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.uctoday-story-card-wrapper {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-link {
+	display: flex;
+	box-shadow: 10px 11px 17px rgba(0, 0, 0, 0.25);
+	color: #013ECD;
+	flex-direction: column;
+	height: 100%;
+	padding: 1.5rem;
+	text-decoration: none;
+	transition: box-shadow 0.15s ease-in;
+	will-change: box-shadow;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-link:hover,
+.uctoday-story-card-wrapper .uctoday-story-link:focus {
+	box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.25);
+	transition: box-shadow 0.15s ease-in;
+	will-change: box-shadow;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-link:hover .uctoday-image-container:before,
+.uctoday-story-card-wrapper .uctoday-story-link:focus .uctoday-image-container:before {
+	opacity: 0%;
+	transition: opacity 0.15s ease-in;
+	will-change: opacity;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-link:hover .read-more-text,
+.uctoday-story-card-wrapper .uctoday-story-link:focus .read-more-text {
+	font-weight: 700;
+	transition: font-weight 0.15s ease-in;
+	will-change: font-weight;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-link:hover .read-more-text svg,
+.uctoday-story-card-wrapper .uctoday-story-link:focus .read-more-text svg {
+	transform: rotate(45deg);
+	transition: transform 0.15s ease-in;
+	will-change: transform;
+}
+
+.uctoday-story-card-wrapper .uctoday-image-container {
+	position: relative;
+}
+
+.uctoday-story-card-wrapper .uctoday-image-container:before {
+	content: '';
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background-color: #013ECD;
+	border-radius: 15px;
+	opacity: 50%;
+	transition: opacity 0.15s ease-in;
+	will-change: opacity;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-category {
+	font-family: Roboto, sans-serif;
+	font-size: 1.25rem;
+	font-weight: 500;
+	margin-block-end: 0;
+	text-transform: uppercase;
+}
+
+.uctoday-story-card-wrapper .uctoday-image-container {
+	display: flex;
+	height: 14.5rem;
+	margin-block: 1rem;
+}
+
+.uctoday-story-card-wrapper img.uctoday-story-image {
+	border-radius: 15px;
+	display: block;
+	object-fit: cover;
+	width: 100%;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-info-container {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+.uctoday-story-card-wrapper .uctoday-title-container {
+	flex-grow: 1;
+}
+
+.uctoday-story-card-wrapper .uctoday-story-title {
+	color: #000000;
+	font-family: Roboto, sans-serif;
+	font-size: 1.75rem;
+	font-weight: 700;
+	line-height: 1.4;
+	margin-block-start: 0;
+}
+
+.uctoday-story-card-wrapper .read-more-text {
+	align-items: center;
+	display: flex;
+	font-family: Roboto, sans-serif;
+	font-size: 1.25rem;
+	font-weight: 400;
+	gap: 1rem;
+	transition: font-weight 0.15s ease-in;
+	will-change: font-weight;
+}
+
+.uctoday-story-card-wrapper .read-more-text svg {
+	height: 24px;
+	fill: #013ECD;
+	transform: rotate(0);
+	transition: transform 0.15s ease-in;
+	will-change: transform;
+}
+
+.uctoday-plugin.uctoday-side-by-side {
+	display: flex;
+	flex-wrap: wrap;
+	column-gap: 4rem;
+	row-gap: 0;	
+}
+
+.uctoday-side-by-side .uctoday-story-item-container {
+	flex: 1 1 500px;
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.uctoday-side-by-side .uctoday-story-item-container {
+	padding-block: 2rem;
+}
+
+.uctoday-side-by-side .uctoday-story-item-container + .uctoday-story-item-container {
+	border-top-color: #000;
+	border-top-style: solid;
+	border-top-width: 1px;
+}
+
+.uctoday-side-by-side .uctoday-image-container {
+	max-width: 200px;
+}
+
+.uctoday-side-by-side img.uctoday-story-image {
+	aspect-ratio: 9 / 6;
+	display: block;
+	width: 100%;
+}
+
+.uctoday-side-by-side .uctoday-title-container {
+	flex: 1;
+	font-size: 1.25rem;
+}
+
+.uctoday-side-by-side .uctoday-story-link {
+	font-family: 'PT Serif', serif;
+	text-decoration: none;
+}
+
+.uctoday-side-by-side .uctoday-story-link:hover,
+.uctoday-side-by-side .uctoday-story-link:focus {
+	text-decoration: underline;
+}
+
+@media screen and (min-width: 992px) {
+	.uctoday-side-by-side .uctoday-story-item-container + .uctoday-story-item-container{
+		border-top-color: transparent;
+	}
+}
+</style>
+<style id='uconn-azindex-inline-css' type='text/css'>
+#az-index-container{padding-inline:20px}#az-index-container ul{list-style-type:none;margin:0;padding:0}#az-index-container li{margin-block:unset}#az-index-container input{border:1px solid #000e2f;border-radius:0;font-size:1rem;padding:.5rem;width:100%}#az-index-container .az-container{padding-block:50px}#az-index-container .az-container+.az-container{border-top:1px solid #ccc;margin-top:50px}#az-index-container .az-index-letter{font-family:"PT Serif",serif;font-size:30px;font-weight:500}#az-index-container .az-index-letter:before{content:"";display:block;height:3rem;margin-top:-4rem;pointer-events:none;visibility:hidden}#az-index-container .az-link-list{column-count:1;padding-inline:20px}#az-index-container .az-link-list li{margin-block:1rem}#az-index-container .az-link-list li:first-of-type{margin-block-start:unset}@media screen and (min-width:768px){#az-index-container .az-link-list{column-count:2}}#az-index-container .social-item-title{font-size:1.5rem;font-weight:500;padding-inline:unset}#az-index-container .social-item-details{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}#az-index-container .social-item-details>.social-item-content-container{grid-column:1/4}#az-index-container .social-item-details>.social-item-links-container{align-items:flex-start;display:flex;justify-content:flex-start}#az-index-container .social-item-details>.social-item-links-container ul{display:grid;gap:1rem;grid-template-columns:repeat(3,48px)}@media screen and (min-width:992px){#az-index-container .social-item-details>.social-item-links-container{justify-content:flex-end}}#az-index-container .social-item-details p{margin:0;padding:unset}#az-index-container .social-item-details a{display:inline-block;height:48px;text-decoration:none;width:48px}#az-index-container .social-item-details a span{align-items:center;background-color:#000e2f;border-radius:100%;display:inline-block;display:flex;height:100%;justify-content:center;width:100%}#az-index-container .social-item-details a:focus span,#az-index-container .social-item-details a:hover span{background-color:#013ecd}#az-index-container .social-item-details a .social-icon{color:#fff;font-size:24px}#az-index-container .hidden{display:none}#results-text{visibility:hidden}#link-list{list-style-type:none;margin-left:-.4rem;padding:0}#link-list li{display:inline-block;margin:.4rem}
+</style>
+<link rel='stylesheet' id='fl-builder-layout-2-css' href='https://uconn.edu/wp-content/uploads/bb-plugin/cache/2-layout.css?ver=440e824918bf6560793505356a2ead76' type='text/css' media='all' />
+<link rel='stylesheet' id='castor-css' href='https://uconn.edu/wp-content/plugins/castor/public/css/castor-public.css?ver=1.0.38' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--background-1: #ffffff;--wp--preset--color--background-2: #efefef;--wp--preset--color--contrast-1: #000000;--wp--preset--color--contrast-2: #000e2f;--wp--preset--color--highlight-1: #b61311;--wp--preset--color--highlight-2: #013ECD;--wp--preset--color--lowlight-1: #666666;--wp--preset--color--lowlight-2: #7c878e;--wp--preset--color--uc-blue-100: #e9f2f9;--wp--preset--color--uc-blue-200: #a4cbe1;--wp--preset--color--uc-blue-300: #4fabf6;--wp--preset--color--uc-blue-500: #015999;--wp--preset--color--uc-blue-600: #1540a2;--wp--preset--color--uc-blue-700: #03357a;--wp--preset--color--uc-cool-grey-100: #f0f3f7;--wp--preset--color--uc-cool-grey-200: #a2aaad;--wp--preset--color--uc-cool-grey-300: #7c878e;--wp--preset--color--uc-cool-grey-500: #6b7880;--wp--preset--color--uc-grey-100: #eeeeee;--wp--preset--color--uc-grey-200: #ebebeb;--wp--preset--color--uc-grey-300: #cccccc;--wp--preset--color--uc-grey-400: #999999;--wp--preset--color--uc-grey-500: #808080;--wp--preset--color--uc-grey-600: #777777;--wp--preset--color--uc-grey-700: #555555;--wp--preset--color--uc-grey-800: #333333;--wp--preset--color--uc-grey-900: #1a1a1a;--wp--preset--color--uc-red-200: #f05b4f;--wp--preset--color--uc-red-300: #e4002b;--wp--preset--color--uc-red-400: #c42b29;--wp--preset--color--uc-red-500: #a61c1b;--wp--preset--color--uc-red-600: #b10200;--wp--preset--color--uc-red-800: #6e0015;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--gradient--gradient-1: linear-gradient(90deg, rgba(0,14,47,1) 20%, rgba(1,62,205,1) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--normal: 16px;--wp--preset--font-family--body-alt: Raleway, sans-serif;--wp--preset--font-family--body: Roboto, sans-serif;--wp--preset--font-family--heading: PT Serif, serif;--wp--preset--font-family--heading-alt: PT Serif Caption, serif;--wp--preset--font-family--proxima-nova: Proxima Nova, sans-serif;--wp--preset--font-family--uconn: UConn;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);--wp--custom--screens--xs: 480px;--wp--custom--screens--sm: 768px;--wp--custom--screens--md: 992px;--wp--custom--screens--lg: 1240px;--wp--custom--screens--xl: 1600px;--wp--custom--typography--header--size-large: 55px;--wp--custom--typography--header--size-medium: 40px;--wp--custom--typography--header--size-small: 30px;--wp--custom--typography--header--size-x-small: 20px;}:root { --wp--style--global--content-size: 992px;--wp--style--global--wide-size: 1240px; }:where(body) { margin: 0; }.wp-site-blocks { padding-top: var(--wp--style--root--padding-top); padding-bottom: var(--wp--style--root--padding-bottom); }.has-global-padding { padding-right: var(--wp--style--root--padding-right); padding-left: var(--wp--style--root--padding-left); }.has-global-padding > .alignfull { margin-right: calc(var(--wp--style--root--padding-right) * -1); margin-left: calc(var(--wp--style--root--padding-left) * -1); }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) { padding-right: 0; padding-left: 0; }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) > .alignfull { margin-left: 0; margin-right: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{--wp--style--root--padding-top: 0px;--wp--style--root--padding-right: 0px;--wp--style--root--padding-bottom: 0px;--wp--style--root--padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}h1, h2, h3, h4, h5, h6{color: var(--wp--preset--color--contrast-2);font-family: var(--wp--preset--fontFamily--heading);font-weight: 500;line-height: 1.3;}h1{font-size: var(--wp--custom--typography--header--size-medium);}h2{font-size: var(--wp--custom--typography--header--size-large);}h3{font-size: var(--wp--custom--typography--header--size-small);}h4{font-size: var(--wp--custom--typography--header--size-x-small);}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-radius: 0px;border-color: var(--wp--preset--color--highlight-2);border-width: 1px;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: uppercase;}:root :where(.wp-element-button, .wp-block-button__link){background-color: var(--wp--preset--color--highlight-2);}:root :where(.wp-element-button:hover, .wp-block-button__link:hover){border-color: var(--wp--preset--color--background-1);}:root :where(.wp-element-button:hover, .wp-block-button__link:hover){background-color: var(--wp--preset--color--highlight-2);}:root :where(.wp-element-button:focus, .wp-block-button__link:focus){border-color: var(--wp--preset--color--background-1);}:root :where(.wp-element-button:focus, .wp-block-button__link:focus){background-color: var(--wp--preset--color--highlight-2);}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-background-1-color{color: var(--wp--preset--color--background-1) !important;}.has-background-2-color{color: var(--wp--preset--color--background-2) !important;}.has-contrast-1-color{color: var(--wp--preset--color--contrast-1) !important;}.has-contrast-2-color{color: var(--wp--preset--color--contrast-2) !important;}.has-highlight-1-color{color: var(--wp--preset--color--highlight-1) !important;}.has-highlight-2-color{color: var(--wp--preset--color--highlight-2) !important;}.has-lowlight-1-color{color: var(--wp--preset--color--lowlight-1) !important;}.has-lowlight-2-color{color: var(--wp--preset--color--lowlight-2) !important;}.has-uc-blue-100-color{color: var(--wp--preset--color--uc-blue-100) !important;}.has-uc-blue-200-color{color: var(--wp--preset--color--uc-blue-200) !important;}.has-uc-blue-300-color{color: var(--wp--preset--color--uc-blue-300) !important;}.has-uc-blue-500-color{color: var(--wp--preset--color--uc-blue-500) !important;}.has-uc-blue-600-color{color: var(--wp--preset--color--uc-blue-600) !important;}.has-uc-blue-700-color{color: var(--wp--preset--color--uc-blue-700) !important;}.has-uc-cool-grey-100-color{color: var(--wp--preset--color--uc-cool-grey-100) !important;}.has-uc-cool-grey-200-color{color: var(--wp--preset--color--uc-cool-grey-200) !important;}.has-uc-cool-grey-300-color{color: var(--wp--preset--color--uc-cool-grey-300) !important;}.has-uc-cool-grey-500-color{color: var(--wp--preset--color--uc-cool-grey-500) !important;}.has-uc-grey-100-color{color: var(--wp--preset--color--uc-grey-100) !important;}.has-uc-grey-200-color{color: var(--wp--preset--color--uc-grey-200) !important;}.has-uc-grey-300-color{color: var(--wp--preset--color--uc-grey-300) !important;}.has-uc-grey-400-color{color: var(--wp--preset--color--uc-grey-400) !important;}.has-uc-grey-500-color{color: var(--wp--preset--color--uc-grey-500) !important;}.has-uc-grey-600-color{color: var(--wp--preset--color--uc-grey-600) !important;}.has-uc-grey-700-color{color: var(--wp--preset--color--uc-grey-700) !important;}.has-uc-grey-800-color{color: var(--wp--preset--color--uc-grey-800) !important;}.has-uc-grey-900-color{color: var(--wp--preset--color--uc-grey-900) !important;}.has-uc-red-200-color{color: var(--wp--preset--color--uc-red-200) !important;}.has-uc-red-300-color{color: var(--wp--preset--color--uc-red-300) !important;}.has-uc-red-400-color{color: var(--wp--preset--color--uc-red-400) !important;}.has-uc-red-500-color{color: var(--wp--preset--color--uc-red-500) !important;}.has-uc-red-600-color{color: var(--wp--preset--color--uc-red-600) !important;}.has-uc-red-800-color{color: var(--wp--preset--color--uc-red-800) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-background-1-background-color{background-color: var(--wp--preset--color--background-1) !important;}.has-background-2-background-color{background-color: var(--wp--preset--color--background-2) !important;}.has-contrast-1-background-color{background-color: var(--wp--preset--color--contrast-1) !important;}.has-contrast-2-background-color{background-color: var(--wp--preset--color--contrast-2) !important;}.has-highlight-1-background-color{background-color: var(--wp--preset--color--highlight-1) !important;}.has-highlight-2-background-color{background-color: var(--wp--preset--color--highlight-2) !important;}.has-lowlight-1-background-color{background-color: var(--wp--preset--color--lowlight-1) !important;}.has-lowlight-2-background-color{background-color: var(--wp--preset--color--lowlight-2) !important;}.has-uc-blue-100-background-color{background-color: var(--wp--preset--color--uc-blue-100) !important;}.has-uc-blue-200-background-color{background-color: var(--wp--preset--color--uc-blue-200) !important;}.has-uc-blue-300-background-color{background-color: var(--wp--preset--color--uc-blue-300) !important;}.has-uc-blue-500-background-color{background-color: var(--wp--preset--color--uc-blue-500) !important;}.has-uc-blue-600-background-color{background-color: var(--wp--preset--color--uc-blue-600) !important;}.has-uc-blue-700-background-color{background-color: var(--wp--preset--color--uc-blue-700) !important;}.has-uc-cool-grey-100-background-color{background-color: var(--wp--preset--color--uc-cool-grey-100) !important;}.has-uc-cool-grey-200-background-color{background-color: var(--wp--preset--color--uc-cool-grey-200) !important;}.has-uc-cool-grey-300-background-color{background-color: var(--wp--preset--color--uc-cool-grey-300) !important;}.has-uc-cool-grey-500-background-color{background-color: var(--wp--preset--color--uc-cool-grey-500) !important;}.has-uc-grey-100-background-color{background-color: var(--wp--preset--color--uc-grey-100) !important;}.has-uc-grey-200-background-color{background-color: var(--wp--preset--color--uc-grey-200) !important;}.has-uc-grey-300-background-color{background-color: var(--wp--preset--color--uc-grey-300) !important;}.has-uc-grey-400-background-color{background-color: var(--wp--preset--color--uc-grey-400) !important;}.has-uc-grey-500-background-color{background-color: var(--wp--preset--color--uc-grey-500) !important;}.has-uc-grey-600-background-color{background-color: var(--wp--preset--color--uc-grey-600) !important;}.has-uc-grey-700-background-color{background-color: var(--wp--preset--color--uc-grey-700) !important;}.has-uc-grey-800-background-color{background-color: var(--wp--preset--color--uc-grey-800) !important;}.has-uc-grey-900-background-color{background-color: var(--wp--preset--color--uc-grey-900) !important;}.has-uc-red-200-background-color{background-color: var(--wp--preset--color--uc-red-200) !important;}.has-uc-red-300-background-color{background-color: var(--wp--preset--color--uc-red-300) !important;}.has-uc-red-400-background-color{background-color: var(--wp--preset--color--uc-red-400) !important;}.has-uc-red-500-background-color{background-color: var(--wp--preset--color--uc-red-500) !important;}.has-uc-red-600-background-color{background-color: var(--wp--preset--color--uc-red-600) !important;}.has-uc-red-800-background-color{background-color: var(--wp--preset--color--uc-red-800) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-background-1-border-color{border-color: var(--wp--preset--color--background-1) !important;}.has-background-2-border-color{border-color: var(--wp--preset--color--background-2) !important;}.has-contrast-1-border-color{border-color: var(--wp--preset--color--contrast-1) !important;}.has-contrast-2-border-color{border-color: var(--wp--preset--color--contrast-2) !important;}.has-highlight-1-border-color{border-color: var(--wp--preset--color--highlight-1) !important;}.has-highlight-2-border-color{border-color: var(--wp--preset--color--highlight-2) !important;}.has-lowlight-1-border-color{border-color: var(--wp--preset--color--lowlight-1) !important;}.has-lowlight-2-border-color{border-color: var(--wp--preset--color--lowlight-2) !important;}.has-uc-blue-100-border-color{border-color: var(--wp--preset--color--uc-blue-100) !important;}.has-uc-blue-200-border-color{border-color: var(--wp--preset--color--uc-blue-200) !important;}.has-uc-blue-300-border-color{border-color: var(--wp--preset--color--uc-blue-300) !important;}.has-uc-blue-500-border-color{border-color: var(--wp--preset--color--uc-blue-500) !important;}.has-uc-blue-600-border-color{border-color: var(--wp--preset--color--uc-blue-600) !important;}.has-uc-blue-700-border-color{border-color: var(--wp--preset--color--uc-blue-700) !important;}.has-uc-cool-grey-100-border-color{border-color: var(--wp--preset--color--uc-cool-grey-100) !important;}.has-uc-cool-grey-200-border-color{border-color: var(--wp--preset--color--uc-cool-grey-200) !important;}.has-uc-cool-grey-300-border-color{border-color: var(--wp--preset--color--uc-cool-grey-300) !important;}.has-uc-cool-grey-500-border-color{border-color: var(--wp--preset--color--uc-cool-grey-500) !important;}.has-uc-grey-100-border-color{border-color: var(--wp--preset--color--uc-grey-100) !important;}.has-uc-grey-200-border-color{border-color: var(--wp--preset--color--uc-grey-200) !important;}.has-uc-grey-300-border-color{border-color: var(--wp--preset--color--uc-grey-300) !important;}.has-uc-grey-400-border-color{border-color: var(--wp--preset--color--uc-grey-400) !important;}.has-uc-grey-500-border-color{border-color: var(--wp--preset--color--uc-grey-500) !important;}.has-uc-grey-600-border-color{border-color: var(--wp--preset--color--uc-grey-600) !important;}.has-uc-grey-700-border-color{border-color: var(--wp--preset--color--uc-grey-700) !important;}.has-uc-grey-800-border-color{border-color: var(--wp--preset--color--uc-grey-800) !important;}.has-uc-grey-900-border-color{border-color: var(--wp--preset--color--uc-grey-900) !important;}.has-uc-red-200-border-color{border-color: var(--wp--preset--color--uc-red-200) !important;}.has-uc-red-300-border-color{border-color: var(--wp--preset--color--uc-red-300) !important;}.has-uc-red-400-border-color{border-color: var(--wp--preset--color--uc-red-400) !important;}.has-uc-red-500-border-color{border-color: var(--wp--preset--color--uc-red-500) !important;}.has-uc-red-600-border-color{border-color: var(--wp--preset--color--uc-red-600) !important;}.has-uc-red-800-border-color{border-color: var(--wp--preset--color--uc-red-800) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-gradient-1-gradient-background{background: var(--wp--preset--gradient--gradient-1) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-normal-font-size{font-size: var(--wp--preset--font-size--normal) !important;}.has-body-alt-font-family{font-family: var(--wp--preset--font-family--body-alt) !important;}.has-body-font-family{font-family: var(--wp--preset--font-family--body) !important;}.has-heading-font-family{font-family: var(--wp--preset--font-family--heading) !important;}.has-heading-alt-font-family{font-family: var(--wp--preset--font-family--heading-alt) !important;}.has-proxima-nova-font-family{font-family: var(--wp--preset--font-family--proxima-nova) !important;}.has-uconn-font-family{font-family: var(--wp--preset--font-family--uconn) !important;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='uc_people-css-css' href='https://uconn.edu/wp-content/plugins/uc-people/uc-people.css?ver=6.8.1' type='text/css' media='all' />
+<link rel='stylesheet' id='ucomm-events-v2-css' href='https://uconn.edu/wp-content/plugins/ucomm-events-calendar-v2/build/main.css?ver=6.8.1' type='text/css' media='all' />
+<link rel='stylesheet' id='uconn-multisite-utilities-blackboard-ally-css' href='https://uconn.edu/wp-content/plugins/uconn-multisite-utilities/build/blackboard-ally.css?ver=fde0b9755b81c895d502' type='text/css' media='all' />
+<link rel='stylesheet' id='fetched-uctoday-theme-vars-css' href='https://uconn.edu/wp-content/plugins/uconn-today-plugin/build/uconn-today-theme-vars.css' type='text/css' media='all' />
+<link rel='stylesheet' id='uconn-2019-styles-css' href='https://uconn.edu/wp-content/themes/uconn-2019/dist/index.css?ver=0663d42792b7d2b9fe82' type='text/css' media='all' />
+<link rel='stylesheet' id='a11y-menu-styles-css' href='https://uconn.edu/wp-content/themes/uconn-2019/vendor/ucomm/a11y-menu/dist/main.css?ver=6.8.1' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-official-css' href='https://use.fontawesome.com/releases/v6.4.2/css/all.css' type='text/css' media='all' integrity="sha384-blOohCVdhjmtROpu8+CfTnUWham9nkX7P7OZQMst+RUnhtoY/9qemFAkIKOYxDI3" crossorigin="anonymous" />
+<link rel='stylesheet' id='fl-builder-google-fonts-abce5773d14fd2c071b72b08daaa090d-css' href='//fonts.googleapis.com/css?family=Roboto%3A700&#038;ver=6.8.1' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v6.4.2/css/v4-shims.css' type='text/css' media='all' integrity="sha384-IqMDcR2qh8kGcGdRrxwop5R2GiUY5h8aDR/LhYxPYiXh3sAAGGDkFvFqWgFvTsTd" crossorigin="anonymous" />
+<script type="text/javascript" src="https://uconn.edu/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://uconn.edu/wp-content/plugins/castor/public/js/video-row.js?ver=1.0.38" id="castor-js"></script>
+<script type="text/javascript" id="beehive-gtm-frontend-header-js-after">
+/* <![CDATA[ */
+var dataLayer = [];
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+			new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-W4RC57Z');
+/* ]]> */
+</script>
+<link rel="https://api.w.org/" href="https://uconn.edu/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://uconn.edu/wp-json/wp/v2/pages/2" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://uconn.edu/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://uconn.edu/' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://uconn.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fuconn.edu%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://uconn.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fuconn.edu%2F&#038;format=xml" />
+<!-- Stream WordPress user activity plugin v4.1.1 -->
+<!-- SEO meta tags powered by SmartCrawl https://wpmudev.com/project/smartcrawl-wordpress-seo/ -->
+<link rel="canonical" href="https://uconn.edu/" />
+<meta name="description" content="It&#039;s simple enough, UConn is a great university. But it&#039;s more than that. A top-ranked research institution, campuses across Connecticut built to inspire, the global community that is UConn Nation." />
+<meta name="google-site-verification" content="J311DcHo8oeJfayzWuH0uljspOeCKcTmv3e1E2TU-Xk" />
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WPHeader","url":"https:\/\/uconn.edu\/","headline":"University of Connecticut","description":"It's simple enough, UConn is a great university. But it's more than that. A top-ranked research institution, campuses across Connecticut built to inspire, the global community that is UConn Nation."},{"@type":"WPFooter","url":"https:\/\/uconn.edu\/","headline":"University of Connecticut","description":"It's simple enough, UConn is a great university. But it's more than that. A top-ranked research institution, campuses across Connecticut built to inspire, the global community that is UConn Nation.","copyrightYear":"2025"},{"@type":"EducationalOrganization","@id":"https:\/\/uconn.edu\/#schema-publishing-organization","url":"https:\/\/uconn.edu","name":"University of Connecticut","description":"It's simple enough, UConn is a great university. But it's more than that. A top-ranked research institution, with campuses and staff across Connecticut, built to inspire the global community that is UConn Nation. UConn's talented students exceed expectations. Our expert researchers, faculty, and alumni drive Creativity, Innovation, and Entrepreneurship (CIE) for a better tomorrow. We fuel the state's economy and are committed to benefiting the greater good. This is UConn. Students first, UConn always.","contactPoint":{"@type":"ContactPoint","url":"https:\/\/uconn.edu\/az-index\/"},"sameAs":["https:\/\/www.facebook.com\/UConn","https:\/\/www.instagram.com\/uconn","https:\/\/www.linkedin.com\/school\/university-of-connecticut\/","https:\/\/www.youtube.com\/UnivofConnecticut","https:\/\/twitter.com\/uconn"]},{"@type":"WebSite","@id":"https:\/\/uconn.edu\/#schema-website","url":"https:\/\/uconn.edu","name":"University of Connecticut","encoding":"UTF-8","potentialAction":{"@type":"SearchAction","target":"https:\/\/uconn.edu\/search\/{search_term_string}\/","query-input":"required name=search_term_string"},"image":{"@type":"ImageObject","@id":"https:\/\/uconn.edu\/#schema-site-logo","url":"https:\/\/uconn.edu\/wp-content\/uploads\/2019\/09\/cropped-uconn-white-favicon.jpg","height":512,"width":512}},{"@type":"Person","@id":"https:\/\/uconn.edu\/author\/bak11004\/#schema-author","name":"bak11004"},{"@type":"WebPage","@id":"https:\/\/uconn.edu\/#schema-webpage","isPartOf":{"@id":"https:\/\/uconn.edu\/#schema-website"},"publisher":{"@id":"https:\/\/uconn.edu\/#schema-publishing-organization"},"url":"https:\/\/uconn.edu\/","hasPart":[{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-102","name":"","url":"https:\/\/uconn.edu\/admissions\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-106","name":"","url":"https:\/\/uconn.edu\/admissions\/prospective-students\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-104","name":"","url":"https:\/\/uconn.edu\/admissions\/tuition-and-costs\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-105","name":"","url":"https:\/\/uconn.edu\/admissions\/visit-campus\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-7432","name":"","url":"https:\/\/uconn.edu\/about-us\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-108","name":"","url":"https:\/\/uconn.edu\/about-us\/administration\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-107","name":"","url":"https:\/\/uconn.edu\/about-us\/facts\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-109","name":"","url":"https:\/\/uconn.edu\/about-us\/history\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-110","name":"","url":"https:\/\/uconn.edu\/academics\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-113","name":"","url":"https:\/\/uconn.edu\/academics\/schools-and-colleges\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-111","name":"","url":"https:\/\/uconn.edu\/academics\/academic-resources\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-112","name":"","url":"https:\/\/uconn.edu\/academics\/enrichment-opportunities\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-114","name":"","url":"https:\/\/uconn.edu\/campus-life\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-118","name":"","url":"https:\/\/uconn.edu\/campus-life\/living-on-campus\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-117","name":"","url":"https:\/\/uconn.edu\/campus-life\/campus-health-safety\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-116","name":"","url":"https:\/\/uconn.edu\/campus-life\/arts-culture\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-115","name":"","url":"https:\/\/uconn.edu\/campus-life\/activities-recreation\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-119","name":"","url":"https:\/\/uconn.edu\/research\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-120","name":"","url":"https:\/\/uconn.edu\/athletics\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-121","name":"","url":"https:\/\/uconn.edu\/uconn-health\/"},{"@type":"SiteNavigationElement","@id":"https:\/\/uconn.edu\/#schema-nav-element-122","name":"","url":"https:\/\/uconn.edu\/about-us\/facts\/campuses\/"}]},{"@type":"Article","mainEntityOfPage":{"@id":"https:\/\/uconn.edu\/#schema-webpage"},"author":{"@id":"https:\/\/uconn.edu\/author\/bak11004\/#schema-author"},"publisher":{"@id":"https:\/\/uconn.edu\/#schema-publishing-organization"},"dateModified":"2025-06-19T13:10:35","datePublished":"2018-10-15T14:42:17","headline":"University of Connecticut","description":"It's simple enough, UConn is a great university. But it's more than that. A top-ranked research institution, campuses across Connecticut built to inspire, the global community that is UConn Nation.","name":"University of Connecticut"}]}</script>
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://uconn.edu/" />
+<meta property="og:title" content="University of Connecticut" />
+<meta property="og:description" content="It&#039;s simple enough, UConn is a great university. But it&#039;s more than that. A top-ranked research institution, campuses across Connecticut built to inspire, the global community that is UConn Nation." />
+<meta property="og:image" content="https://uconn.edu/wp-content/uploads/2022/08/Spring_fog_20220520_0009-crop.jpg" />
+<meta property="og:image:width" content="2500" />
+<meta property="og:image:height" content="1200" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="uconn" />
+<meta name="twitter:title" content="University of Connecticut" />
+<meta name="twitter:description" content="It&#039;s simple enough, UConn is a great university. But it&#039;s more than that. A top-ranked research institution, campuses across Connecticut built to inspire, the global community that is UConn Nation." />
+<meta name="twitter:image" content="https://uconn.edu/wp-content/uploads/2022/08/Spring_fog_20220520_0009-crop.jpg" />
+<!-- /SEO -->
+		<script>
+			document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+		</script>
+				<style>
+			.no-js img.lazyload {
+				display: none;
+			}
+
+			figure.wp-block-image img.lazyloading {
+				min-width: 150px;
+			}
+
+						.lazyload {
+				opacity: 0;
+			}
+
+			.lazyloading {
+				border: 0 !important;
+				opacity: 1;
+				background: #F3F3F3 url('https://uconn.edu/wp-content/plugins/wp-smush-pro/app/assets/images/smush-placeholder.png') no-repeat center !important;
+				background-size: 16px auto !important;
+				min-width: 16px;
+			}
+
+			.lazyload,
+			.lazyloading {
+				--smush-placeholder-width: 100px;
+				--smush-placeholder-aspect-ratio: 1/1;
+				width: var(--smush-placeholder-width) !important;
+				aspect-ratio: var(--smush-placeholder-aspect-ratio) !important;
+			}
+
+					</style>
+		<style class='wp-fonts-local' type='text/css'>
+@font-face{font-family:Raleway;font-style:normal;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Bold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Bold.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-BoldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-BoldItalic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:900;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraBold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraBold.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:900;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraBoldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraBoldItalic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraLight.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraLight.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraLightItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ExtraLightItalic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Italic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Italic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Light.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Light.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-LightItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-LightItalic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:500;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Medium.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Medium.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:500;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-MediumItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-MediumItalic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Regular.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Regular.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Thin.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Thin.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ThinItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ThinItalic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Regular.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Regular.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-SemiBold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-SemiBold.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-SemiBoldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-SemiBoldItalic.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:normal;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Thin.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-Thin.ttf') format('truetype');}
+@font-face{font-family:Raleway;font-style:italic;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ThinItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Raleway/static/Raleway-ThinItalic.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:normal;font-weight:900;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Black.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Black.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:italic;font-weight:900;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-BlackItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-BlackItalic.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:normal;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Bold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Bold.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:italic;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-BoldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-BoldItalic.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:italic;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Italic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Italic.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:normal;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Light.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Light.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:italic;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-LightItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-LightItalic.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:normal;font-weight:500;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Medium.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Medium.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:italic;font-weight:500;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-MediumItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-MediumItalic.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:normal;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Regular.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Regular.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:normal;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Thin.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-Thin.ttf') format('truetype');}
+@font-face{font-family:Roboto;font-style:italic;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-ThinItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Roboto/Roboto-ThinItalic.ttf') format('truetype');}
+@font-face{font-family:"PT Serif";font-style:normal;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-Bold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-Bold.ttf') format('truetype');}
+@font-face{font-family:"PT Serif";font-style:italic;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-BoldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-BoldItalic.ttf') format('truetype');}
+@font-face{font-family:"PT Serif";font-style:italic;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-Italic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-Italic.ttf') format('truetype');}
+@font-face{font-family:"PT Serif";font-style:normal;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-Regular.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif/PTSerif-Regular.ttf') format('truetype');}
+@font-face{font-family:"PT Serif Caption";font-style:italic;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif_Caption/PTSerifCaption-Italic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif_Caption/PTSerifCaption-Italic.ttf') format('truetype');}
+@font-face{font-family:"PT Serif Caption";font-style:normal;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif_Caption/PTSerifCaption-Regular.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/PT_Serif_Caption/PTSerifCaption-Regular.ttf') format('truetype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:900;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Black.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Black.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Black.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Black.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:italic;font-weight:900;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BlackItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BlackItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BlackItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BlackItalic.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Bold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Bold.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Bold.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Bold.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BoldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BoldItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BoldItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-BoldItalic.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:700;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Extrabold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Extrabold.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Extrabold.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Extrabold.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:italic;font-weight:700;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ExtraboldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ExtraboldItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ExtraboldItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ExtraboldItalic.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Light.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Light.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Light.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Light.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:italic;font-weight:200;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-LightItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-LightItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-LightItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-LightItalic.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:500;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Medium.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Medium.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Medium.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Medium.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:italic;font-weight:500;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-MediumItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-MediumItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-MediumItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-MediumItalic.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Regular.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Regular.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Regular.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Regular.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:italic;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-RegularItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-RegularItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-RegularItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-RegularItalic.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Semibold.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Semibold.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Semibold.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Semibold.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:italic;font-weight:600;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-SemiboldItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-SemiboldItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-SemiboldItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-SemiboldItalic.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:normal;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Thin.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Thin.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Thin.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-Thin.eot') format('embedded-opentype');}
+@font-face{font-family:"Proxima Nova";font-style:italic;font-weight:100;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ThinItalic.woff2') format('woff2'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ThinItalic.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ThinItalic.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/Proxima_Nova/ProximaNova-ThinItalic.eot') format('embedded-opentype');}
+@font-face{font-family:UConn;font-style:normal;font-weight:400;font-display:fallback;src:url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/uconn/uconn.woff') format('woff'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/uconn/uconn.ttf') format('truetype'), url('https://uconn.edu/wp-content/themes/uconn-2019/assets/fonts/uconn/uconn.eot') format('embedded-opentype');}
+</style>
+<link rel="icon" href="https://uconn.edu/wp-content/uploads/2019/09/cropped-uconn-white-favicon-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="https://uconn.edu/wp-content/uploads/2019/09/cropped-uconn-white-favicon-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://uconn.edu/wp-content/uploads/2019/09/cropped-uconn-white-favicon-180x180.jpg" />
+<meta name="msapplication-TileImage" content="https://uconn.edu/wp-content/uploads/2019/09/cropped-uconn-white-favicon-270x270.jpg" />
+		<style type="text/css" id="wp-custom-css">
+			.grecaptcha-badge {
+	display: none;
+	opacity: 0;
+}
+
+.page-id-57 .grecaptcha-badge {
+	display: block;
+	opacity: 1;
+}		</style>
+		<style id="sccss"></style></head>
+<body class="home wp-singular page-template-default page page-id-2 wp-embed-responsive wp-theme-uconn-2019 uc-2019 fl-builder fl-builder-2-8-5-3">
+    
+    <script type='text/javascript' src='https://ucommobjectstorage.blob.core.windows.net/cookie-jar/cookie-notification.js'></script>
+<noscript>
+  <p>Our websites may use cookies to personalize and enhance your experience. By continuing without changing your cookie settings, you agree to this collection. For more information, please see our <a href="https://privacy.uconn.edu/university-website-notice/" target="_blank">University Websites Privacy Notice</a>.</p>
+</noscript>
+    <a href="#main-content" class="skip-content-link skip-link">Skip to Content</a>
+
+    
+    <div class="wrapper">
+        <div id="uconn-banner">
+    <div id="home-link-container">
+        <a id="home-link" href="https://uconn.edu/">
+            <span id="wordmark" aria-label="University of Connecticut">UConn</span>
+        </a>
+    </div>
+    <div id="button-container">
+        <div class="icon-container" id="icon-container-search">
+            <a class="btn" id="uconn-search" href="https://uconn.edu/search">
+                <span class="no-css">Search University of Connecticut</span>
+                <i class="icon-search" aria-hidden="true"></i>
+            </a>
+            <!-- Content provided by css -->
+            <div id="uconn-search-tooltip"></div>
+        </div>
+        <div class="icon-container" id="icon-container-az">
+            <a class="btn" id="uconn-az" href="https://uconn.edu/az">
+                <span class="no-css">A to Z Index</span>
+                <i class="icon-a-z" aria-hidden="true"></i>
+            </a>
+            <!-- Content provided by css -->
+            <div id="uconn-az-tooltip"></div>
+        </div>
+        <div class="navigation-mobile">
+            <button class="mobile-trigger">Menu</button>
+            <div class="mobile-navigation-container">
+                <div class="mobile-navigation-popup">
+                    <button class="mobile-navigation-close">
+                        <span class="screen-reader">Close mobile nav menu</span>
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <div class="mobile-navigation-menu-wrap">
+                        <div class="menu-main-navigation-container"><ul id="menu-main-navigation" class="menu">
+            <li>
+                <a href='/az'>A-Z Index</a>
+            </li>
+            <li>
+                <a href='/search'>Search</a>
+            </li>
+            <li id="menu-item-102" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-102"><a href="https://uconn.edu/admissions/">Admissions</a>
+<ul class="sub-menu">
+	<li id="menu-item-106" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-106"><a href="https://uconn.edu/admissions/prospective-students/">Prospective Students</a></li>
+	<li id="menu-item-104" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-104"><a href="https://uconn.edu/admissions/tuition-and-costs/">Tuition and Costs</a></li>
+	<li id="menu-item-105" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-105"><a href="https://uconn.edu/admissions/visit-campus/">Visit Campus</a></li>
+</ul>
+</li>
+<li id="menu-item-7432" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-7432"><a href="https://uconn.edu/about-us/">About Us</a>
+<ul class="sub-menu">
+	<li id="menu-item-108" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-108"><a href="https://uconn.edu/about-us/administration/">Administration</a></li>
+	<li id="menu-item-107" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-107"><a href="https://uconn.edu/about-us/facts/">University Facts</a></li>
+	<li id="menu-item-109" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-109"><a href="https://uconn.edu/about-us/history/">History</a></li>
+</ul>
+</li>
+<li id="menu-item-110" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-110"><a href="https://uconn.edu/academics/">Academics</a>
+<ul class="sub-menu">
+	<li id="menu-item-113" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-113"><a href="https://uconn.edu/academics/schools-and-colleges/">Schools and Colleges</a></li>
+	<li id="menu-item-111" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-111"><a href="https://uconn.edu/academics/academic-resources/">Academic Resources</a></li>
+	<li id="menu-item-112" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-112"><a href="https://uconn.edu/academics/enrichment-opportunities/">Enrichment Opportunities</a></li>
+</ul>
+</li>
+<li id="menu-item-114" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-114"><a href="https://uconn.edu/campus-life/">Campus Life</a>
+<ul class="sub-menu">
+	<li id="menu-item-118" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-118"><a href="https://uconn.edu/campus-life/living-on-campus/">Living on Campus</a></li>
+	<li id="menu-item-117" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-117"><a href="https://uconn.edu/campus-life/campus-health-safety/">Campus Health &amp; Safety</a></li>
+	<li id="menu-item-116" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-116"><a href="https://uconn.edu/campus-life/arts-culture/">Arts &amp; Culture</a></li>
+	<li id="menu-item-115" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-115"><a href="https://uconn.edu/campus-life/activities-recreation/">Activities &amp; Recreation</a></li>
+</ul>
+</li>
+<li id="menu-item-119" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-119"><a href="https://uconn.edu/research/">Research</a></li>
+<li id="menu-item-120" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-120"><a href="https://uconn.edu/athletics/">Athletics</a></li>
+<li id="menu-item-121" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-121"><a href="https://uconn.edu/uconn-health/">UConn Health</a></li>
+<li id="menu-item-122" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-122"><a href="https://uconn.edu/about-us/facts/campuses/">Campuses</a></li>
+</ul></div>                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        <div id="main-navigation" class="navigation-desktop">
+            <nav id="am-main-nav" class="menu-main-navigation-container"><ul id="am-main-menu" class="am-click-menu menu"><li data-count='0' data-has-children='true'  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children'><a class='am-submenu-link' aria-label='Admissions, tab to the next button to expand the sub-menu' href='https://uconn.edu/admissions/'>Admissions</a>
+        <button class='am-submenu-button am-submenu-toggle' aria-haspopup='true' aria-expanded='false' aria-label='show submenu' aria-owns='list-0'>
+        <span aria-hidden='true' class='am-submenu-icon' data-before='∨'></span>
+        </button><ul id='list-0' class='am-submenu-list submenu-list'><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/admissions/prospective-students/'>Prospective Students</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/admissions/tuition-and-costs/'>Tuition and Costs</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/admissions/visit-campus/'>Visit Campus</a></li></ul></li><li data-count='1' data-has-children='true'  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children'><a class='am-submenu-link' aria-label='About Us, tab to the next button to expand the sub-menu' href='https://uconn.edu/about-us/'>About Us</a>
+        <button class='am-submenu-button am-submenu-toggle' aria-haspopup='true' aria-expanded='false' aria-label='show submenu' aria-owns='list-1'>
+        <span aria-hidden='true' class='am-submenu-icon' data-before='∨'></span>
+        </button><ul id='list-1' class='am-submenu-list submenu-list'><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/about-us/administration/'>Administration</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/about-us/facts/'>University Facts</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/about-us/history/'>History</a></li></ul></li><li data-count='2' data-has-children='true'  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children'><a class='am-submenu-link' aria-label='Academics, tab to the next button to expand the sub-menu' href='https://uconn.edu/academics/'>Academics</a>
+        <button class='am-submenu-button am-submenu-toggle' aria-haspopup='true' aria-expanded='false' aria-label='show submenu' aria-owns='list-2'>
+        <span aria-hidden='true' class='am-submenu-icon' data-before='∨'></span>
+        </button><ul id='list-2' class='am-submenu-list submenu-list'><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/academics/schools-and-colleges/'>Schools and Colleges</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/academics/academic-resources/'>Academic Resources</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/academics/enrichment-opportunities/'>Enrichment Opportunities</a></li></ul></li><li data-count='3' data-has-children='true'  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children'><a class='am-submenu-link' aria-label='Campus Life, tab to the next button to expand the sub-menu' href='https://uconn.edu/campus-life/'>Campus Life</a>
+        <button class='am-submenu-button am-submenu-toggle' aria-haspopup='true' aria-expanded='false' aria-label='show submenu' aria-owns='list-3'>
+        <span aria-hidden='true' class='am-submenu-icon' data-before='∨'></span>
+        </button><ul id='list-3' class='am-submenu-list submenu-list'><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/campus-life/living-on-campus/'>Living on Campus</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/campus-life/campus-health-safety/'>Campus Health &amp; Safety</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/campus-life/arts-culture/'>Arts &amp; Culture</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/campus-life/activities-recreation/'>Activities &amp; Recreation</a></li></ul></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/research/'>Research</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/athletics/'>Athletics</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/uconn-health/'>UConn Health</a></li><li  class='no-js am-list-item menu-item menu-item-type-post_type menu-item-object-page'><a class='am-link' href='https://uconn.edu/about-us/facts/campuses/'>Campuses</a></li></ul></nav>        </div>
+
+        
+    <main role="main" aria-label="Content" id="main-content">
+        <section>
+                            <article id="post-2" class="post-2 page type-page status-publish hentry">
+                    <div class="fl-builder-content fl-builder-content-2 fl-builder-content-primary fl-builder-global-templates-locked" data-post-id="2"><div class="fl-row fl-row-full-width fl-row-bg-photo fl-node-5y3sqe942bdf fl-row-default-height fl-row-align-center fl-visible-desktop fl-visible-large fl-visible-medium" data-node="5y3sqe942bdf">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-9pdkahvu57gy" data-node="9pdkahvu57gy">
+			<div class="fl-col fl-node-3o7h10uc8jzt fl-col-bg-color" data-node="3o7h10uc8jzt">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-separator fl-node-7tzqprjkwacd" data-node="7tzqprjkwacd">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-separator"></div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-sx3pua5h02qn" data-node="sx3pua5h02qn">
+			<div class="fl-col fl-node-ctha5gmskn67 fl-col-bg-color fl-col-small" data-node="ctha5gmskn67">
+	<div class="fl-col-content fl-node-content"></div>
+</div>
+			<div class="fl-col fl-node-voy2xl6qm9ef fl-col-bg-color fl-col-small" data-node="voy2xl6qm9ef">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-gxewo0bfqcku default" data-node="gxewo0bfqcku">
+	<div class="fl-module-content fl-node-content">
+		<h1 class="fl-heading">
+		<span class="fl-heading-text">Nearly every aspect of life in Connecticut benefits from UConn research.</span>
+	</h1>
+	</div>
+</div>
+<div class="fl-module fl-module-button fl-node-mwe914arfb7k default" data-node="mwe914arfb7k">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left">
+			<a href="/research/impact" target="_self" class="fl-button">
+							<span class="fl-button-text">Why UConn Research Matters</span>
+					</a>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-fixed-width fl-row-bg-none fl-node-lt6z9bcnjrki fl-row-default-height fl-row-align-center fl-visible-mobile" data-node="lt6z9bcnjrki">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-yq4cn3gdjbh9" data-node="yq4cn3gdjbh9">
+			<div class="fl-col fl-node-0geuc28dhb1y fl-col-bg-color" data-node="0geuc28dhb1y">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-photo fl-node-ubydfg5v1c83" data-node="ubydfg5v1c83">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-photo fl-photo-align-center" itemscope itemtype="https://schema.org/ImageObject">
+	<div class="fl-photo-content fl-photo-img-jpg">
+				<img fetchpriority="high" decoding="async" class="fl-photo-img wp-image-8530 size-large" src="https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-1024x544.jpg" alt="A male and female scientist working in a laboratory." itemprop="image" height="544" width="1024" title="conover_lab_230208b0122-crop" srcset="https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-1024x544.jpg 1024w, https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-300x159.jpg 300w, https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-768x408.jpg 768w, https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-1536x816.jpg 1536w, https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-2048x1088.jpg 2048w, https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-1186x630.jpg 1186w, https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-1080x574.jpg 1080w, https://uconn.edu/wp-content/uploads/2025/05/conover_lab_230208b0122-crop-1200x637.jpg 1200w" sizes="(max-width: 1024px) 100vw, 1024px" />
+					</div>
+	</div>
+	</div>
+</div>
+<div class="fl-module fl-module-heading fl-node-b07l31kiaqhv default" data-node="b07l31kiaqhv">
+	<div class="fl-module-content fl-node-content">
+		<h1 class="fl-heading">
+		<span class="fl-heading-text">Nearly every aspect of life in Connecticut benefits from UConn research.</span>
+	</h1>
+	</div>
+</div>
+<div class="fl-module fl-module-button fl-node-x3p71ywb0ln5 default" data-node="x3p71ywb0ln5">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left">
+			<a href="/research/impact" target="_self" class="fl-button">
+							<span class="fl-button-text">Why UConn research matters</span>
+					</a>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-gradient fl-node-eqog65hdsr2p fl-row-default-height fl-row-align-top fl-visible-desktop fl-visible-large fl-visible-medium" data-node="eqog65hdsr2p">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-u91izj2okxya" data-node="u91izj2okxya">
+			<div class="fl-col fl-node-d3gpf2rksjxa fl-col-bg-color fl-col-has-cols" data-node="d3gpf2rksjxa">
+	<div class="fl-col-content fl-node-content">
+<div class="fl-col-group fl-node-7g2k9eiyxro3 fl-col-group-nested" data-node="7g2k9eiyxro3">
+			<div class="fl-col fl-node-1hziwv0cedkx fl-col-bg-color" data-node="1hziwv0cedkx">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-osbhpfujndy8 default" data-node="osbhpfujndy8">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">Big ideas come from</span>
+	</h2>
+	</div>
+</div>
+<div class="fl-module fl-module-heading fl-node-ehtyna1ocdq0 background-white-text default" data-node="ehtyna1ocdq0">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">out of the blue</span>
+	</h2>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-cz2jsdn54kl8 fl-col-group-equal-height fl-col-group-align-center" data-node="cz2jsdn54kl8">
+			<div class="fl-col fl-node-vyg6ku4c73o0 fl-col-bg-color" data-node="vyg6ku4c73o0">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-uabb-video fl-node-nkto2ci7u8sy" data-node="nkto2ci7u8sy">
+	<div class="fl-module-content fl-node-content">
+				<div class="uabb-video uabb-aspect-ratio-16_9  uabb-subscribe-responsive-none uabb-video-sticky-top_left" >
+												<div class="uabb-video__outer-wrap  " data-autoplay="0" data-device="true" >
+								<div class="uabb-video-inner-wrap">
+					<div class="uabb-video__play" data-src="https://www.youtube.com/embed/NM451okEWaU?rel=0&#038;start&#038;end&#038;controls=1&#038;mute=0&#038;modestbranding=0&#038;autoplay=1">
+					<img decoding="async" data-src="https://i.ytimg.com/vi/NM451okEWaU/maxresdefault.jpg" alt="youtube-video-thumbnail" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></img>
+						<div class="uabb-video__play-icon  uabb-animation-">
+							<svg height="100%" version="1.1" viewBox="0 0 68 48" width="100%"><path class="uabb-youtube-icon-bg" d="m .66,37.62 c 0,0 .66,4.70 2.70,6.77 2.58,2.71 5.98,2.63 7.49,2.91 5.43,.52 23.10,.68 23.12,.68 .00,-1.3e-5 14.29,-0.02 23.81,-0.71 1.32,-0.15 4.22,-0.17 6.81,-2.89 2.03,-2.07 2.70,-6.77 2.70,-6.77 0,0 .67,-5.52 .67,-11.04 l 0,-5.17 c 0,-5.52 -0.67,-11.04 -0.67,-11.04 0,0 -0.66,-4.70 -2.70,-6.77 C 62.03,.86 59.13,.84 57.80,.69 48.28,0 34.00,0 34.00,0 33.97,0 19.69,0 10.18,.69 8.85,.84 5.95,.86 3.36,3.58 1.32,5.65 .66,10.35 .66,10.35 c 0,0 -0.55,4.50 -0.66,9.45 l 0,8.36 c .10,4.94 .66,9.45 .66,9.45 z" fill="#1f1f1e"></path><path d="m 26.96,13.67 18.37,9.62 -18.37,9.55 -0.00,-19.17 z" fill="#fff"></path><path d="M 45.02,23.46 45.32,23.28 26.96,13.67 43.32,24.34 45.02,23.46 z" fill="#ccc"></path></svg>						</div>
+					</div>
+										
+				</div>
+			</div>
+						</div>
+			</div>
+</div>
+</div>
+</div>
+			<div class="fl-col fl-node-w4qy8z01ngrp fl-col-bg-color fl-col-small" data-node="w4qy8z01ngrp">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-rich-text fl-node-ckb9m5aigluh" data-node="ckb9m5aigluh">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>We are creating new plastics out of old clothes. Easing the mental health crisis with puppets. And healing injured veterans by studying basketball. Discover big, world-changing ideas at UConn.</p>
+</div>
+	</div>
+</div>
+<div class="fl-module fl-module-button fl-node-o8rhf6c2iz1g is-style-royal-blue-white-hover" data-node="o8rhf6c2iz1g">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left">
+			<a href="https://blue.uconn.edu/" target="_self" class="fl-button">
+							<span class="fl-button-text">Discover the Campaign</span>
+					</a>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-gradient fl-node-51v4p7uck2md fl-row-default-height fl-row-align-top fl-visible-mobile" data-node="51v4p7uck2md">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-zxd2m8n6147b" data-node="zxd2m8n6147b">
+			<div class="fl-col fl-node-cfp042gm59nw fl-col-bg-color fl-col-has-cols" data-node="cfp042gm59nw">
+	<div class="fl-col-content fl-node-content">
+<div class="fl-col-group fl-node-uibamtlnh1v7 fl-col-group-nested" data-node="uibamtlnh1v7">
+			<div class="fl-col fl-node-rbe4gmps0uzn fl-col-bg-color" data-node="rbe4gmps0uzn">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-8zuxapkltnfv default" data-node="8zuxapkltnfv">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">Big ideas come from</span>
+	</h2>
+	</div>
+</div>
+<div class="fl-module fl-module-heading fl-node-pkr84m76dgsn background-white-text default" data-node="pkr84m76dgsn">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">out of the blue</span>
+	</h2>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-if5y2buwpk8c fl-col-group-equal-height fl-col-group-align-center" data-node="if5y2buwpk8c">
+			<div class="fl-col fl-node-may5pz7ldxw9 fl-col-bg-color" data-node="may5pz7ldxw9">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-uabb-video fl-node-70isrk8qhb1n" data-node="70isrk8qhb1n">
+	<div class="fl-module-content fl-node-content">
+				<div class="uabb-video uabb-aspect-ratio-16_9  uabb-subscribe-responsive-none uabb-video-sticky-top_left" >
+												<div class="uabb-video__outer-wrap  " data-autoplay="0" data-device="true" >
+								<div class="uabb-video-inner-wrap">
+					<div class="uabb-video__play" data-src="https://www.youtube.com/embed/NM451okEWaU?rel=0&#038;start&#038;end&#038;controls=1&#038;mute=0&#038;modestbranding=0&#038;autoplay=1">
+					<img decoding="async" data-src="https://i.ytimg.com/vi/NM451okEWaU/maxresdefault.jpg" alt="youtube-video-thumbnail" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></img>
+						<div class="uabb-video__play-icon  uabb-animation-">
+							<svg height="100%" version="1.1" viewBox="0 0 68 48" width="100%"><path class="uabb-youtube-icon-bg" d="m .66,37.62 c 0,0 .66,4.70 2.70,6.77 2.58,2.71 5.98,2.63 7.49,2.91 5.43,.52 23.10,.68 23.12,.68 .00,-1.3e-5 14.29,-0.02 23.81,-0.71 1.32,-0.15 4.22,-0.17 6.81,-2.89 2.03,-2.07 2.70,-6.77 2.70,-6.77 0,0 .67,-5.52 .67,-11.04 l 0,-5.17 c 0,-5.52 -0.67,-11.04 -0.67,-11.04 0,0 -0.66,-4.70 -2.70,-6.77 C 62.03,.86 59.13,.84 57.80,.69 48.28,0 34.00,0 34.00,0 33.97,0 19.69,0 10.18,.69 8.85,.84 5.95,.86 3.36,3.58 1.32,5.65 .66,10.35 .66,10.35 c 0,0 -0.55,4.50 -0.66,9.45 l 0,8.36 c .10,4.94 .66,9.45 .66,9.45 z" fill="#1f1f1e"></path><path d="m 26.96,13.67 18.37,9.62 -18.37,9.55 -0.00,-19.17 z" fill="#fff"></path><path d="M 45.02,23.46 45.32,23.28 26.96,13.67 43.32,24.34 45.02,23.46 z" fill="#ccc"></path></svg>						</div>
+					</div>
+										
+				</div>
+			</div>
+						</div>
+			</div>
+</div>
+<div class="fl-module fl-module-rich-text fl-node-xd8t0p6si5vh" data-node="xd8t0p6si5vh">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>We are creating new plastics out of old clothes. Easing the mental health crisis with puppets. And healing injured veterans by studying basketball. Discover big, world-changing ideas at UConn.</p>
+</div>
+	</div>
+</div>
+<div class="fl-module fl-module-button fl-node-mycf5rnu06e4 is-style-royal-blue-white-hover" data-node="mycf5rnu06e4">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left">
+			<a href="https://blue.uconn.edu/" target="_self" class="fl-button">
+							<span class="fl-button-text">Discover the Campaign</span>
+					</a>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-5edfc8667bffe fl-row-default-height fl-row-align-center" data-node="5edfc8667bffe">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-full-width fl-node-content">
+		
+<div class="fl-col-group fl-node-5edfc8667c0fe" data-node="5edfc8667c0fe">
+			<div class="fl-col fl-node-5edfc8667c0ff fl-col-bg-color" data-node="5edfc8667c0ff">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-separator fl-node-5edfc8667c100" data-node="5edfc8667c100">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-separator"></div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-color fl-node-5cb0a10eea411 fl-row-default-height fl-row-align-center" data-node="5cb0a10eea411">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-5cb0a11667ba8" data-node="5cb0a11667ba8">
+			<div class="fl-col fl-node-5cb0a11667c64 fl-col-bg-color" data-node="5cb0a11667c64">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-5cb0a10eea404 default" data-node="5cb0a10eea404">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">Features</span>
+	</h2>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-5d35c925e55bd" data-node="5d35c925e55bd">
+			<div class="fl-col fl-node-5d35c925e56a6 fl-col-bg-color" data-node="5d35c925e56a6">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-rich-text fl-node-n8py0krxl614" data-node="n8py0krxl614">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>
+<div class="uctoday-plugin uctoday-plugin-cards">
+      <div class="uctoday-story-card-wrapper">
+      <a href="https://today.uconn.edu/2025/06/six-recent-graduates-earn-spots-in-fulbright-u-s-student-program/" class="uctoday-story-link">
+        <div class="uctoday-category-wrapper" aria-hidden="true">
+          <p class="uctoday-story-category">Alumni</p>
+        </div>
+        <div class="uctoday-image-container">
+          <img decoding="async" class="uctoday-story-image lazyload" data-src="https://today.uconn.edu/wp-content/uploads/2025/05/wilbur_250430a0005-768x512.jpg" alt="Wilbur cross with a tree in the foreground" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 768px; --smush-placeholder-aspect-ratio: 768/512;" />
+        </div>
+        <div class="uctoday-story-info-container">
+          <div class="uctoday-title-container">
+            <p class="uctoday-story-title">Six Recent Graduates Earn Spots in Fulbright U.S. Student Program</p>
+          </div>
+          <div class="read-more-container" aria-hidden="true">
+            <p class="read-more-text">Read More <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Pro 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2024 Fonticons, Inc.-->
+                <path d="M256 480a224 224 0 1 0 0-448 224 224 0 1 0 0 448zM256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM200 160l136 0c8.8 0 16 7.2 16 16l0 144c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-105.4L187.3 347.3c-6.2 6.2-16.4 6.2-22.6 0s-6.2-16.4 0-22.6L297.4 192 200 192c-8.8 0-16-7.2-16-16s7.2-16 16-16z" />
+              </svg></p>
+          </div>
+        </div>
+      </a>
+    </div>
+      <div class="uctoday-story-card-wrapper">
+      <a href="https://today.uconn.edu/2025/05/rudd-center-celebrates-10th-anniversary-at-uconn/" class="uctoday-story-link">
+        <div class="uctoday-category-wrapper" aria-hidden="true">
+          <p class="uctoday-story-category">Out of the Blue</p>
+        </div>
+        <div class="uctoday-image-container">
+          <img decoding="async" class="uctoday-story-image lazyload" data-src="https://today.uconn.edu/wp-content/uploads/2025/05/DSC00175-768x512.jpg" alt="A sign displaying the UConn Rudd Center for Food Policy and Health logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 768px; --smush-placeholder-aspect-ratio: 768/512;" />
+        </div>
+        <div class="uctoday-story-info-container">
+          <div class="uctoday-title-container">
+            <p class="uctoday-story-title">Rudd Center Celebrates 10th Anniversary at UConn</p>
+          </div>
+          <div class="read-more-container" aria-hidden="true">
+            <p class="read-more-text">Read More <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Pro 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2024 Fonticons, Inc.-->
+                <path d="M256 480a224 224 0 1 0 0-448 224 224 0 1 0 0 448zM256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM200 160l136 0c8.8 0 16 7.2 16 16l0 144c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-105.4L187.3 347.3c-6.2 6.2-16.4 6.2-22.6 0s-6.2-16.4 0-22.6L297.4 192 200 192c-8.8 0-16-7.2-16-16s7.2-16 16-16z" />
+              </svg></p>
+          </div>
+        </div>
+      </a>
+    </div>
+      <div class="uctoday-story-card-wrapper">
+      <a href="https://today.uconn.edu/2025/04/bailey-student-athlete-success-center-will-transform-college-experience-for-huskies/" class="uctoday-story-link">
+        <div class="uctoday-category-wrapper" aria-hidden="true">
+          <p class="uctoday-story-category">Alumni</p>
+        </div>
+        <div class="uctoday-image-container">
+          <img decoding="async" class="uctoday-story-image lazyload" data-src="https://today.uconn.edu/wp-content/uploads/2025/04/2025-04-23_BaileyStudentAthleteCenterGroundbreaking-38-768x512.jpg" alt="Four people with hard hats and ceremonial sledgehammers stand in front of a white wall." src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 768px; --smush-placeholder-aspect-ratio: 768/512;" />
+        </div>
+        <div class="uctoday-story-info-container">
+          <div class="uctoday-title-container">
+            <p class="uctoday-story-title">Bailey Student-Athlete Success Center Will Transform College Experience for Huskies</p>
+          </div>
+          <div class="read-more-container" aria-hidden="true">
+            <p class="read-more-text">Read More <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Pro 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2024 Fonticons, Inc.-->
+                <path d="M256 480a224 224 0 1 0 0-448 224 224 0 1 0 0 448zM256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM200 160l136 0c8.8 0 16 7.2 16 16l0 144c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-105.4L187.3 347.3c-6.2 6.2-16.4 6.2-22.6 0s-6.2-16.4 0-22.6L297.4 192 200 192c-8.8 0-16-7.2-16-16s7.2-16 16-16z" />
+              </svg></p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div><div class='shortcode-atts' style='display: none;'><ul><li class='shortcode-att'>columns: 4</li><li class='shortcode-att'>pictures: true</li><li class='shortcode-att'>number-of-posts: 4</li><li class='shortcode-att'>post-slugs: rudd-center-celebrates-10th-anniversary-at-uconn,bailey-student-athlete-success-center-will-transform-college-experience-for-huskies,six-recent-graduates-earn-spots-in-fulbright-u-s-student-program</li><li class='shortcode-att'>safe-fetch: 1</li><li class='shortcode-att'>style: cards</li></ul></div></p>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-photo fl-node-n9pw6df401va fl-row-default-height fl-row-align-center fl-visible-desktop fl-visible-large" data-node="n9pw6df401va">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-3yughcw8iqd6" data-node="3yughcw8iqd6">
+			<div class="fl-col fl-node-9sdkvifqleco fl-col-bg-color fl-col-small" data-node="9sdkvifqleco">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-yg2isdupcwxj default" data-node="yg2isdupcwxj">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">Big Ideas</span>
+	</h2>
+	</div>
+</div>
+<div class="fl-module fl-module-heading fl-node-gxo70teyh3dv background-dkblue-text default" data-node="gxo70teyh3dv">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">with Dr. Fumiko Hoeft</span>
+	</h2>
+	</div>
+</div>
+<div class="fl-module fl-module-rich-text fl-node-kpjg0tl52aqw" data-node="kpjg0tl52aqw">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>Creating a learning environment that plays to students' strengths</p>
+</div>
+	</div>
+</div>
+<div class="fl-module fl-module-rich-text fl-node-4acuk690fezw" data-node="4acuk690fezw">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>As a psychiatrist and cognitive neuroscientist who has spent decades decoding how the brain works, UConn Waterbury campus dean Fumiko Hoeft is uniquely situated to co-lead the new Neurovariability Initiative, a pilot program that will leverage research to improve educational systems to better serve all learners. </p>
+</div>
+	</div>
+</div>
+<div class="fl-module fl-module-button fl-node-e0u4m7ib9os1 is-style-royal-blue-white-hover" data-node="e0u4m7ib9os1">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left">
+			<a href="https://today.uconn.edu/2025/04/all-kinds-of-smart/" target="_self" class="fl-button">
+							<span class="fl-button-text">Discover More</span>
+					</a>
+</div>
+	</div>
+</div>
+</div>
+</div>
+			<div class="fl-col fl-node-gecyxlp5bihn fl-col-bg-color fl-col-small" data-node="gecyxlp5bihn">
+	<div class="fl-col-content fl-node-content"></div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-gradient fl-node-ng90h32qtcyd fl-row-default-height fl-row-align-center fl-visible-medium fl-visible-mobile" data-node="ng90h32qtcyd">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-qgwsxy7l39c8" data-node="qgwsxy7l39c8">
+			<div class="fl-col fl-node-t06oui2wbmax fl-col-bg-color" data-node="t06oui2wbmax">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-3o1lzce8kgi2 default" data-node="3o1lzce8kgi2">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">Big Ideas</span>
+	</h2>
+	</div>
+</div>
+<div class="fl-module fl-module-heading fl-node-s345on1pkrwm background-dkblue-text default" data-node="s345on1pkrwm">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">with Dr. Fumiko Hoeft</span>
+	</h2>
+	</div>
+</div>
+<div class="fl-module fl-module-photo fl-node-fq4ia8g093o7" data-node="fq4ia8g093o7">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-photo fl-photo-align-center" itemscope itemtype="https://schema.org/ImageObject">
+	<div class="fl-photo-content fl-photo-img-png">
+				<img decoding="async" class="fl-photo-img wp-image-8473 size-large lazyload" data-src="https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile-1024x713.png" alt="Fumiko Hoelf portrait on a colorful background for neurodiversity" itemprop="image" height="713" width="1024" title="fumiko-homepage-mobile" data-srcset="https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile-1024x713.png 1024w, https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile-300x209.png 300w, https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile-768x535.png 768w, https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile-904x630.png 904w, https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile-1080x752.png 1080w, https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile-1200x836.png 1200w, https://uconn.edu/wp-content/uploads/2025/04/fumiko-homepage-mobile.png 1332w" data-sizes="(max-width: 1024px) 100vw, 1024px" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 1024px; --smush-placeholder-aspect-ratio: 1024/713;" />
+					</div>
+	</div>
+	</div>
+</div>
+<div class="fl-module fl-module-rich-text fl-node-x6ia13mwg92v" data-node="x6ia13mwg92v">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>Creating a learning environment that plays to students' strengths</p>
+</div>
+	</div>
+</div>
+<div class="fl-module fl-module-rich-text fl-node-76xayusoe5ph" data-node="76xayusoe5ph">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>As a psychiatrist and cognitive neuroscientist who has spent decades decoding how the brain works, UConn Waterbury campus dean Fumiko Hoeft is uniquely situated to co-lead the new Neurovariability Initiative, a pilot program that will leverage research to improve educational systems to better serve all learners. </p>
+</div>
+	</div>
+</div>
+<div class="fl-module fl-module-button fl-node-8l3zgxs1vir9 is-style-royal-blue-white-hover" data-node="8l3zgxs1vir9">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left">
+			<a href="https://today.uconn.edu/2025/04/all-kinds-of-smart/" target="_self" class="fl-button">
+							<span class="fl-button-text">Discover More</span>
+					</a>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-b9jo3di56uhe fl-row-default-height fl-row-align-center" data-node="b9jo3di56uhe">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-n9d2fr1lbiuj" data-node="n9d2fr1lbiuj">
+			<div class="fl-col fl-node-96jc5sore41i fl-col-bg-color" data-node="96jc5sore41i">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-9pr12jvz4sxm default" data-node="9pr12jvz4sxm">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">University News</span>
+	</h2>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-5m8e9jb1o2fd" data-node="5m8e9jb1o2fd">
+			<div class="fl-col fl-node-b95fdpzyo2tl fl-col-bg-color" data-node="b95fdpzyo2tl">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-rich-text fl-node-oxm08bdylptj has-leading-empty-p" data-node="oxm08bdylptj">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p>
+<div class="uctoday-plugin uctoday-plugin-cols-4">
+      <div class="uctoday-list-item uctoday-pictures uctoday-celled">
+      <div class="uctoday-img-container">
+        <a title="Read about UConn Magazine: The Good Neighbor" href='https://today.uconn.edu/2025/07/uconn-magazine-the-good-neighbor/?utm_source=uconn-today-plugin' target='_blank' rel="noopener">
+                      <img decoding="async" alt="illustration of elderly playing cards at a community table" class="uctoday-cell-image lazyload" data-src="https://today.uconn.edu/wp-content/uploads/2025/06/GoodNeighbor_UCTedit-768x512.jpg" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 768px; --smush-placeholder-aspect-ratio: 768/512;" />
+                  </a>
+      </div>
+      <div class="uctoday-title-container">
+                  <time class="uctoday-cell-date">07/03/25</time><br />
+                <a class="uctoday-cell-title" href='https://today.uconn.edu/2025/07/uconn-magazine-the-good-neighbor/?utm_source=uconn-today-plugin' target='_blank' rel="noopener">UConn Magazine: The Good Neighbor</a>
+      </div>
+          </div>
+      <div class="uctoday-list-item uctoday-pictures uctoday-celled">
+      <div class="uctoday-img-container">
+        <a title="Read about Beautiful Moments: SFA Alum Brings Smiles to Bridal Couples with Live Event Painting" href='https://today.uconn.edu/2025/06/beautiful-moments-sfa-alum-brings-smiles-to-bridal-couples-with-live-event-painting/?utm_source=uconn-today-plugin' target='_blank' rel="noopener">
+                      <img decoding="async" alt="A woman is seated in an art gallery." class="uctoday-cell-image lazyload" data-src="https://today.uconn.edu/wp-content/uploads/2025/06/molly-mia-photography-27-768x512.jpg" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 768px; --smush-placeholder-aspect-ratio: 768/512;" />
+                  </a>
+      </div>
+      <div class="uctoday-title-container">
+                  <time class="uctoday-cell-date">06/30/25</time><br />
+                <a class="uctoday-cell-title" href='https://today.uconn.edu/2025/06/beautiful-moments-sfa-alum-brings-smiles-to-bridal-couples-with-live-event-painting/?utm_source=uconn-today-plugin' target='_blank' rel="noopener">Beautiful Moments: SFA Alum Brings Smiles to Bridal Couples with Live Event Painting</a>
+      </div>
+          </div>
+  </div><div class='shortcode-atts' style='display: none;'><ul><li class='shortcode-att'>category: uconn-edu-homepage</li><li class='shortcode-att'>columns: 4</li><li class='shortcode-att'>pictures: true</li><li class='shortcode-att'>number-of-posts: 2</li><li class='shortcode-att'>show-date: false</li><li class='shortcode-att'>safe-fetch: 1</li></ul></div></p>
+</div>
+	</div>
+</div>
+</div>
+</div>
+			<div class="fl-col fl-node-d1c3qevhogiw fl-col-bg-color fl-col-small" data-node="d1c3qevhogiw">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-uabb-video fl-node-qp5vlce8gf2i" data-node="qp5vlce8gf2i">
+	<div class="fl-module-content fl-node-content">
+				<div class="uabb-video uabb-aspect-ratio-16_9  uabb-subscribe-responsive-none uabb-video-sticky-top_left" >
+												<div class="uabb-video__outer-wrap  " data-autoplay="0" data-device="true" >
+								<div class="uabb-video-inner-wrap">
+					<div class="uabb-video__play" data-src="https://www.youtube.com/embed/ezMFm4j3llE?rel=0&#038;start&#038;end&#038;controls=1&#038;mute=0&#038;modestbranding=0&#038;autoplay=1">
+					<img decoding="async" data-src="https://i.ytimg.com/vi/ezMFm4j3llE/maxresdefault.jpg" alt="youtube-video-thumbnail" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload"></img>
+						<div class="uabb-video__play-icon  uabb-animation-">
+							<svg height="100%" version="1.1" viewBox="0 0 68 48" width="100%"><path class="uabb-youtube-icon-bg" d="m .66,37.62 c 0,0 .66,4.70 2.70,6.77 2.58,2.71 5.98,2.63 7.49,2.91 5.43,.52 23.10,.68 23.12,.68 .00,-1.3e-5 14.29,-0.02 23.81,-0.71 1.32,-0.15 4.22,-0.17 6.81,-2.89 2.03,-2.07 2.70,-6.77 2.70,-6.77 0,0 .67,-5.52 .67,-11.04 l 0,-5.17 c 0,-5.52 -0.67,-11.04 -0.67,-11.04 0,0 -0.66,-4.70 -2.70,-6.77 C 62.03,.86 59.13,.84 57.80,.69 48.28,0 34.00,0 34.00,0 33.97,0 19.69,0 10.18,.69 8.85,.84 5.95,.86 3.36,3.58 1.32,5.65 .66,10.35 .66,10.35 c 0,0 -0.55,4.50 -0.66,9.45 l 0,8.36 c .10,4.94 .66,9.45 .66,9.45 z" fill="#1f1f1e"></path><path d="m 26.96,13.67 18.37,9.62 -18.37,9.55 -0.00,-19.17 z" fill="#fff"></path><path d="M 45.02,23.46 45.32,23.28 26.96,13.67 43.32,24.34 45.02,23.46 z" fill="#ccc"></path></svg>						</div>
+					</div>
+										
+				</div>
+			</div>
+						</div>
+			</div>
+</div>
+<div class="fl-module fl-module-custom-text fl-node-bdyxa7ke5gol" data-node="bdyxa7ke5gol">
+	<div class="fl-module-content fl-node-content">
+		<div id='uc-custom-text-container-bdyxa7ke5gol' class='uc-custom-text'>
+  <p id="custom_text-bdyxa7ke5gol-0" class="custom-text">
+  Featured Video</p></div>	</div>
+</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-zb04to1rjnld fl-col-group-custom-width" data-node="zb04to1rjnld">
+			<div class="fl-col fl-node-tyc0fr67321q fl-col-bg-color fl-col-small-custom-width" data-node="tyc0fr67321q">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-button fl-node-84fwau20cipx default" data-node="84fwau20cipx">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left fl-button-has-icon">
+			<a href="https://today.uconn.edu/" target="_self" class="fl-button">
+							<span class="fl-button-text">More News</span>
+						<i class="fl-button-icon fl-button-icon-after far fa-arrow-alt-circle-right" aria-hidden="true"></i>
+			</a>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-5dcc5400b71d1 fl-row-default-height fl-row-align-center" data-node="5dcc5400b71d1">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-full-width fl-node-content">
+		
+<div class="fl-col-group fl-node-5dcc5400b72be" data-node="5dcc5400b72be">
+			<div class="fl-col fl-node-5dcc5400b72c0 fl-col-bg-color" data-node="5dcc5400b72c0">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-separator fl-node-5dcc5400b72c1" data-node="5dcc5400b72c1">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-separator"></div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-photo fl-node-uowfli1krxq3 fl-row-default-height fl-row-align-top" data-node="uowfli1krxq3">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-oan5bz2qcyi4" data-node="oan5bz2qcyi4">
+			<div class="fl-col fl-node-y0r5oqb3livc fl-col-bg-color fl-col-has-cols" data-node="y0r5oqb3livc">
+	<div class="fl-col-content fl-node-content">
+<div class="fl-col-group fl-node-3srk8c1juxa7 fl-col-group-nested" data-node="3srk8c1juxa7">
+			<div class="fl-col fl-node-d5k4wzla1bn8 fl-col-bg-color" data-node="d5k4wzla1bn8">
+	<div class="fl-col-content fl-node-content"></div>
+</div>
+	</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-color fl-node-dluvq5ygf3i4 fl-row-default-height fl-row-align-center" data-node="dluvq5ygf3i4">
+	<div class="fl-row-content-wrap">
+								<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-20aejqpix3of" data-node="20aejqpix3of">
+			<div class="fl-col fl-node-j67cpr0mzyls fl-col-bg-color" data-node="j67cpr0mzyls">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-amc0l2xdqfn1 background-white-text default" data-node="amc0l2xdqfn1">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+		<span class="fl-heading-text">UConn Across Connecticut</span>
+	</h2>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-dmubwvoifgjh fl-col-group-custom-width" data-node="dmubwvoifgjh">
+			<div class="fl-col fl-node-6mpnszyd1gfl fl-col-bg-photo fl-col-small-custom-width" data-node="6mpnszyd1gfl">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-photo fl-node-g2fosyim0qe4" data-node="g2fosyim0qe4">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-photo fl-photo-align-center" itemscope itemtype="https://schema.org/ImageObject">
+	<div class="fl-photo-content fl-photo-img-png">
+				<img decoding="async" class="fl-photo-img wp-image-8076 size-full lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map.png" alt="US map, and CT map with UConn locations" itemprop="image" height="1329" width="1425" title="UConn-CT-US-Map" data-srcset="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map.png 1425w, https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map-300x280.png 300w, https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map-1024x955.png 1024w, https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map-768x716.png 768w, https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map-676x630.png 676w, https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map-1080x1007.png 1080w, https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map-919x857.png 919w" data-sizes="(max-width: 1425px) 100vw, 1425px" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 1425px; --smush-placeholder-aspect-ratio: 1425/1329;" />
+					</div>
+	</div>
+	</div>
+</div>
+</div>
+</div>
+			<div class="fl-col fl-node-vc3i1y49zqfa fl-col-bg-color fl-col-small fl-col-small-custom-width" data-node="vc3i1y49zqfa">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-rich-text fl-node-7k50hcr6xnqy map-markers" data-node="7k50hcr6xnqy">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p><span id="pin-number-1" style="font-size: 18px;"><strong><img decoding="async" class="alignnone size-full wp-image-8077 lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map_pin01.png" alt="number 1" width="32" height="32" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 32px; --smush-placeholder-aspect-ratio: 32/32;" /><a href="/admissions/visit-campus/">UConn Main Campus - Storrs</a></strong></span></p>
+<p><span style="font-size: 18px;"><strong><img decoding="async" class="alignnone size-full wp-image-8078 lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map_pin02.png" alt="number 2" width="32" height="32" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 32px; --smush-placeholder-aspect-ratio: 32/32;" /><a href="https://health.uconn.edu/">UConn Health - Farmington</a></strong></span></p>
+<p><span style="font-size: 18px;"><strong><img decoding="async" class="alignnone size-full wp-image-8079 lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map_pin03.png" alt="number 3" width="32" height="32" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 32px; --smush-placeholder-aspect-ratio: 32/32;" /><a href="https://averypoint.uconn.edu/">UConn Avery Point</a></strong></span></p>
+<p><span style="font-size: 18px;"><strong><img decoding="async" class="alignnone size-full wp-image-8080 lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map_pin04.png" alt="number 4" width="32" height="32" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 32px; --smush-placeholder-aspect-ratio: 32/32;" /><a href="https://hartford.uconn.edu/">UConn Hartford</a></strong></span></p>
+<p><span style="font-size: 18px;"><strong><img decoding="async" class="alignnone size-full wp-image-8081 lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map_pin05.png" alt="number 5" width="32" height="32" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 32px; --smush-placeholder-aspect-ratio: 32/32;" /><a href="https://www.law.uconn.edu/">UConn Law</a></strong></span></p>
+<p><span style="font-size: 18px;"><strong><img decoding="async" class="alignnone size-full wp-image-8082 lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map_pin06.png" alt="number 6" width="32" height="32" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 32px; --smush-placeholder-aspect-ratio: 32/32;" /><a href="https://stamford.uconn.edu/">UConn Stamford</a></strong></span></p>
+<p><span style="font-size: 18px;"><strong><img decoding="async" class="alignnone size-full wp-image-8083 lazyload" data-src="https://uconn.edu/wp-content/uploads/2024/08/UConn-CT-US-Map_pin07.png" alt="number 7" width="32" height="32" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" style="--smush-placeholder-width: 32px; --smush-placeholder-aspect-ratio: 32/32;" /><a href="https://waterbury.uconn.edu/">UConn Waterbury</a></strong></span></p>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-m1lr2jnwfok3" data-node="m1lr2jnwfok3">
+			<div class="fl-col fl-node-utoyb4f617me fl-col-bg-color" data-node="utoyb4f617me">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-separator fl-node-2lnwhtdjb8ck" data-node="2lnwhtdjb8ck">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-separator"></div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+</div><div class="uabb-js-breakpoint" style="display: none;"></div>                                    </article>
+            
+                    </section>
+    </main>
+
+
+        </div><!-- /wrapper -->
+
+        
+<footer id="footer-main">
+    <div class="footer-main-wrap contain">
+
+        <!-- Social Row -->
+        <div class="footer-main-row social-row">
+                            <a href="https://www.tiktok.com/@uconn?lang=en" target="_blank" rel="noreferrer"><i class="fab fa-tiktok" aria-hidden="true"></i><span class="screen-reader">Tiktok</span></a>
+                            <a href="https://www.facebook.com/UConn/" target="_blank" rel="noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i><span class="screen-reader">Facebook</span></a>
+                            <a href="https://twitter.com/uconn" target="_blank" rel="noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i><span class="screen-reader">Twitter</span></a>
+                            <a href="https://www.youtube.com/uconn" target="_blank" rel="noreferrer"><i class="fab fa-youtube" aria-hidden="true"></i><span class="screen-reader">YouTube</span></a>
+                            <a href="https://www.instagram.com/uconn" target="_blank" rel="noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i><span class="screen-reader">Instagram</span></a>
+                            <a href="https://www.linkedin.com/school/university-of-connecticut/" target="_blank" rel="noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i><span class="screen-reader">LinkedIn</span></a>
+                    </div>
+        <!-- /Social Row -->
+
+        <!-- Link Columns -->
+        <div class="footer-main-row">
+            <div class="uc_footer_sidebar uc_footer_left_sidebar">
+                                    <div><h2 class="widgettitle">Discover UConn</h2>
+<div class="menu-discover-uconn-navigation-container"><ul id="menu-discover-uconn-navigation" class="menu"><li id="menu-item-88" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-88"><a href="https://uconn.edu/admissions/">Admissions</a></li>
+<li id="menu-item-89" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-89"><a href="https://uconn.edu/about-us/facts/">University Facts</a></li>
+<li id="menu-item-90" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-90"><a href="https://uconn.edu/academics/">Academics</a></li>
+<li id="menu-item-91" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-91"><a href="https://uconn.edu/campus-life/">Campus Life</a></li>
+<li id="menu-item-92" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-92"><a href="https://uconn.edu/research/">Research</a></li>
+<li id="menu-item-93" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-93"><a href="https://uconn.edu/athletics/">Athletics</a></li>
+<li id="menu-item-94" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-94"><a href="https://uconn.edu/uconn-health/">UConn Health</a></li>
+</ul></div></div>                            </div>
+
+            <div class="uc_footer_sidebar uc_footer_middle_sidebar">
+                                    <div><h2 class="widgettitle">Quick Links</h2>
+<div class="menu-quick-links-container"><ul id="menu-quick-links" class="menu"><li id="menu-item-123" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-123"><a href="https://uconn.edu/az-index/">A-Z Index</a></li>
+<li id="menu-item-124" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-124"><a href="https://uconn.edu/careers/">Careers</a></li>
+<li id="menu-item-8234" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8234"><a href="https://uconn.edu/construction/">Construction</a></li>
+<li id="menu-item-127" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-127"><a href="https://uconn.edu/entrepreneurship/">Entrepreneurship</a></li>
+<li id="menu-item-128" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-128"><a href="https://www.foundation.uconn.edu/">Giving</a></li>
+<li id="menu-item-129" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-129"><a href="https://global.uconn.edu/">Global</a></li>
+<li id="menu-item-8483" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8483"><a href="https://uconn.edu/maps/">Maps</a></li>
+</ul></div></div>                            </div>
+
+            <div class="uc_footer_sidebar uc_footer_right_sidebar">
+                                    <div><h2 class="widgettitle">Information For</h2>
+<div class="menu-information-for-navigation-container"><ul id="menu-information-for-navigation" class="menu"><li id="menu-item-99" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-99"><a href="https://uconn.edu/admissions/prospective-students/">Prospective Students</a></li>
+<li id="menu-item-97" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-97"><a href="https://uconn.edu/audience-students/">Students</a></li>
+<li id="menu-item-95" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a href="https://uconn.edu/audience-alumni/">Alumni</a></li>
+<li id="menu-item-98" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-98"><a href="https://uconn.edu/audience-visitors/">Visitors</a></li>
+<li id="menu-item-96" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-96"><a href="https://uconn.edu/audience-business-partners/">Business Partners</a></li>
+<li id="menu-item-100" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-100"><a href="https://facultystaff.uconn.edu/">Faculty &#038; Staff</a></li>
+</ul></div></div>                            </div>
+        </div>
+        <!-- /Link Columns -->
+
+
+        <!-- Meta Footer -->
+        <div class="footer-main-row bottom-row">
+            <div class="uc_footer_sidebar uc_footer_bottom_left_sidebar">
+                                    <div>			<div class="textwidget"><p>
+<img decoding="async" data-src="https://uconn.edu/wp-content/uploads/2019/02/uconn-wordmark-stacked-white.svg" alt="University of Connecticut wordmark" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" /></p>
+</div>
+		</div>                            </div>
+
+            <div class="uc_footer_sidebar uc_footer_bottom_right_sidebar">
+                                    <div>			<div class="textwidget"><p>Storrs, Connecticut 06269<br />
+(860) 486-2000</p>
+</div>
+		</div><div><div class="menu-bottom-meta-navigation-container"><ul id="menu-bottom-meta-navigation" class="menu"><li id="menu-item-7975" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-7975"><a href="https://uconn.edu" aria-current="page">UConn Home</a></li>
+<li id="menu-item-86" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-86"><a href="https://uconn.edu/disclaimers-privacy-copyright/">Disclaimers, Privacy, &#038; Copyright</a></li>
+<li id="menu-item-4523" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4523"><a href="https://accessibility.uconn.edu/">Accessibility</a></li>
+<li id="menu-item-87" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-87"><a href="#">© 2025 University of Connecticut</a></li>
+</ul></div></div>                            </div>
+        </div>
+        <!-- /Meta Footer -->
+
+    </div>
+</footer>
+        <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/uconn-2019\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script data-ally-loader data-ally-platform-name="web" data-ally-client-id="7085" data-ally-af-style="flag_small" src="https://prod.ally.ac/integration/api/ally.ui.js">
+</script>		<noscript>
+			<iframe data-src="https://www.googletagmanager.com/ns.html?id=GTM-W4RC57Z" height="0" width="0" style="display:none;visibility:hidden" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-load-mode="1"></iframe>
+		</noscript>
+		<script type="text/javascript" src="https://uconn.edu/wp-content/uploads/bb-plugin/cache/2-layout.js?ver=e8afd158afb16733a30b82d6301d608f" id="fl-builder-layout-2-js"></script>
+<script type="text/javascript" src="https://uconn.edu/wp-content/plugins/ucomm-events-calendar-v2/build/main.js?ver=6.8.1" id="ucomm-events-v2-js"></script>
+<script type="text/javascript" src="https://uconn.edu/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" id="wp-polyfill-js"></script>
+<script type="text/javascript" src="https://uconn.edu/wp-content/themes/uconn-2019/vendor/ucomm/a11y-menu/dist/Navigation.min.js?ver=6.8.1" id="a11y-menu-js"></script>
+<script type="text/javascript" src="https://uconn.edu/wp-content/themes/uconn-2019/dist/index.js?ver=0663d42792b7d2b9fe82" id="uconn-2019-script-js"></script>
+<script type="text/javascript" src="https://uconn.edu/wp-content/plugins/wp-smush-pro/app/assets/js/smush-lazy-load.min.js?ver=3.19.0" id="smush-lazy-load-js"></script>
+
+    </body>
+</html>
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/
+
+Object Caching 327/388 objects using Redis
+Page Caching using Disk: Enhanced 
+
+Served from: uconn.edu @ 2025-07-04 04:28:21 by W3 Total Cache
+-->

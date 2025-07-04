@@ -1,0 +1,4325 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+    <meta charset="utf-8" /><script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"be757ebc50",applicationID:"1737010280"};;/*! For license information please see nr-loader-rum-1.292.0.min.js.LICENSE.txt */
+(()=>{var e,t,r={122:(e,t,r)=>{"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let o in a)if(void 0!==e[o])try{if(null===e[o]){r[o]=null;continue}Array.isArray(e[o])&&Array.isArray(t[o])?r[o]=Array.from(new Set([...e[o],...t[o]])):"object"==typeof e[o]&&"object"==typeof t[o]?r[o]=i(e[o],t[o]):r[o]=e[o]}catch(e){r[o]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},555:(e,t,r)=>{"use strict";r.d(t,{D:()=>s,f:()=>o});var n=r(384),i=r(122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function o(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}const s=e=>(0,i.a)(e,a)},324:(e,t,r)=>{"use strict";r.d(t,{F3:()=>i,Xs:()=>a,xv:()=>n});const n="1.292.0",i="PROD",a="CDN"},154:(e,t,r)=>{"use strict";r.d(t,{OF:()=>c,RI:()=>i,WN:()=>d,bv:()=>a,gm:()=>o,mw:()=>s,sb:()=>u});var n=r(863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),o=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),s=Boolean("hidden"===o?.document?.visibilityState),c=/iPad|iPhone|iPod/.test(o.navigator?.userAgent),u=c&&"undefined"==typeof SharedWorker,d=((()=>{const e=o.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)())},241:(e,t,r)=>{"use strict";r.d(t,{W:()=>a});var n=r(154);const i="newrelic";function a(e={}){try{n.gm.dispatchEvent(new CustomEvent(i,{detail:e}))}catch(e){}}},687:(e,t,r)=>{"use strict";r.d(t,{Ak:()=>u,Ze:()=>f,x3:()=>d});var n=r(241),i=r(836),a=r(606),o=r(860),s=r(646);const c={};function u(e,t){const r={staged:!1,priority:o.P3[t]||0};l(e),c[e].get(t)||c[e].set(t,r)}function d(e,t){e&&c[e]&&(c[e].get(t)&&c[e].delete(t),p(e,t,!1),c[e].size&&g(e))}function l(e){if(!e)throw new Error("agentIdentifier required");c[e]||(c[e]=new Map)}function f(e="",t="feature",r=!1){if(l(e),!e||!c[e].get(t)||r)return p(e,t);c[e].get(t).staged=!0,g(e)}function g(e){const t=Array.from(c[e]);t.every((([e,t])=>t.staged))&&(t.sort(((e,t)=>e[1].priority-t[1].priority)),t.forEach((([t])=>{c[e].delete(t),p(e,t)})))}function p(e,t,r=!0){const o=e?i.ee.get(e):i.ee,c=a.i.handlers;if(!o.aborted&&o.backlog&&c){if((0,n.W)({agentIdentifier:e,type:"lifecycle",name:"drain",feature:t}),r){const e=o.backlog[t],r=c[t];if(r){for(let t=0;e&&t<e.length;++t)m(e[t],r);Object.entries(r).forEach((([e,t])=>{Object.values(t||{}).forEach((t=>{t[0]?.on&&t[0]?.context()instanceof s.y&&t[0].on(e,t[1])}))}))}}o.isolatedBacklog||delete c[t],o.backlog[t]=null,o.emit("drain-"+t,[])}}function m(e,t){var r=e[1];Object.values(t[r]||{}).forEach((t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}}))}},836:(e,t,r)=>{"use strict";r.d(t,{P:()=>s,ee:()=>c});var n=r(384),i=r(990),a=r(646),o=r(607);const s="nr@context:".concat(o.W),c=function e(t,r){var n={},o={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);for(var s=g(n),u=m(e),d=u.length,l=0;l<d;l++)u[l].apply(s,r);var p=v()[o[e]];p&&p.push([f,e,r,s]);return s},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach((([e,n])=>{o[n]=t,t in r||(r[t]=[])}))},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach((e=>{delete f.backlog[e]}))},isBuffering:function(e){return!!v()[o[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,s,(()=>new a.y(s))):new a.y(s)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c)},646:(e,t,r)=>{"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},908:(e,t,r)=>{"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},606:(e,t,r)=>{"use strict";r.d(t,{i:()=>a});var n=r(908);a.on=o;var i=a.handlers={};function a(e,t,r,a){o(a||n.d,i,e,t,r)}function o(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var o=t[a]=t[a]||{};(o[r]=o[r]||[]).push([e,i])}},878:(e,t,r)=>{"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},607:(e,t,r)=>{"use strict";r.d(t,{W:()=>n});const n=(0,r(566).bz)()},566:(e,t,r)=>{"use strict";r.d(t,{LA:()=>s,bz:()=>o});var n=r(154);const i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx";function a(e,t){return e?15&e[t]:16*Math.random()|0}function o(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),i.split("").map((e=>"x"===e?a(t,r++).toString(16):"y"===e?(3&a()|8).toString(16):e)).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,i=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const o=[];for(var s=0;s<e;s++)o.push(a(r,i++).toString(16));return o.join("")}},614:(e,t,r)=>{"use strict";r.d(t,{BB:()=>o,H3:()=>n,g:()=>u,iL:()=>c,tS:()=>s,uh:()=>i,wk:()=>a});const n="NRBA",i="SESSION",a=144e5,o=18e5,s={STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},c={SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},u={OFF:0,FULL:1,ERROR:2}},863:(e,t,r)=>{"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944:(e,t,r)=>{"use strict";r.d(t,{R:()=>i});var n=r(241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({agentIdentifier:null,drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},701:(e,t,r)=>{"use strict";r.d(t,{B:()=>a,t:()=>o});var n=r(241);const i=new Set,a={};function o(e,t){const r=t.agentIdentifier;a[r]??={},e&&"object"==typeof e&&(i.has(r)||(t.ee.emit("rumresp",[e]),a[r]=e,i.add(r),(0,n.W)({agentIdentifier:r,loaded:!0,drained:!0,type:"lifecycle",name:"load",feature:void 0,data:e})))}},990:(e,t,r)=>{"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},389:(e,t,r)=>{"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout((()=>{i=clearTimeout(i)}),t)),n||(clearTimeout(i),i=setTimeout((()=>{e.apply(this,r)}),t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},289:(e,t,r)=>{"use strict";r.d(t,{GG:()=>a,Qr:()=>s,sB:()=>o});var n=r(878);function i(){return"undefined"==typeof document||"complete"===document.readyState}function a(e,t){if(i())return e();(0,n.sp)("load",e,t)}function o(e){if(i())return e();(0,n.DD)("DOMContentLoaded",e)}function s(e){if(i())return e();(0,n.sp)("popstate",e)}},384:(e,t,r)=>{"use strict";r.d(t,{NT:()=>a,US:()=>u,Zm:()=>o,bQ:()=>c,dV:()=>s,pV:()=>d});var n=r(154),i=r(863);const a={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function o(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function s(){let e=o();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket}),e}function c(e,t){let r=o();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t}function u(e,t){o()[e]=t}function d(){return function(){let e=o();const t=e.info||{};e.info={beacon:a.beacon,errorBeacon:a.errorBeacon,...t}}(),function(){let e=o();const t=e.init||{};e.init={...t}}(),s(),function(){let e=o();const t=e.loader_config||{};e.loader_config={...t}}(),o()}},843:(e,t,r)=>{"use strict";r.d(t,{u:()=>i});var n=r(878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",(function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)}),r,i)}},773:(e,t,r)=>{"use strict";r.d(t,{z_:()=>a,XG:()=>s,TZ:()=>n,rs:()=>i,xV:()=>o});r(154),r(566),r(384);const n=r(860).K7.metrics,i="sm",a="cm",o="storeSupportabilityMetrics",s="storeEventMetrics"},630:(e,t,r)=>{"use strict";r.d(t,{T:()=>n});const n=r(860).K7.pageViewEvent},782:(e,t,r)=>{"use strict";r.d(t,{T:()=>n});const n=r(860).K7.pageViewTiming},234:(e,t,r)=>{"use strict";r.d(t,{W:()=>a});var n=r(836),i=r(687);class a{constructor(e,t){this.agentIdentifier=e,this.ee=n.ee.get(e),this.featureName=t,this.blocked=!1}deregisterDrain(){(0,i.x3)(this.agentIdentifier,this.featureName)}}},741:(e,t,r)=>{"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e){return this.#e(i.Dl,e)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e(i.$9,e,t)}start(){return this.#e(i.d3)}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(){return this.#e(i.dT)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}}},261:(e,t,r)=>{"use strict";r.d(t,{$9:()=>u,BL:()=>s,CH:()=>g,Dl:()=>_,Fw:()=>y,PA:()=>h,Pl:()=>n,Tb:()=>l,U2:()=>a,V1:()=>k,Wb:()=>x,bt:()=>b,cD:()=>v,d3:()=>w,dT:()=>c,eY:()=>p,fF:()=>f,hG:()=>i,k6:()=>o,nb:()=>m,o5:()=>d});const n="api-",i="addPageAction",a="addToTrace",o="addRelease",s="finished",c="interaction",u="log",d="noticeError",l="pauseReplay",f="recordCustomEvent",g="recordReplay",p="register",m="setApplicationVersion",h="setCurrentRouteName",v="setCustomAttribute",b="setErrorHandler",y="setPageViewName",_="setUserId",w="start",x="wrapLogger",k="measure"},163:(e,t,r)=>{"use strict";r.d(t,{j:()=>E});var n=r(384),i=r(741);var a=r(555);r(860).K7.genericEvents;const o="experimental.marks",s="experimental.measures",c="experimental.resources",u=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var d=r(614),l=r(944),f=r(122);const g="[data-nr-mask]",p=e=>(0,f.a)(e,(()=>{const e={feature_flags:[],experimental:{marks:!1,measures:!1,resources:!1},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0},api:{allow_registered_children:!0,duplicate_registered_data:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{get capture_marks(){return e.feature_flags.includes(o)||e.experimental.marks},set capture_marks(t){e.experimental.marks=t},get capture_measures(){return e.feature_flags.includes(s)||e.experimental.measures},set capture_measures(t){e.experimental.measures=t},capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:d.wk,inactiveMs:d.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,sampling_rate:10,error_sampling_rate:100,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){u(t)?e.mask_selector="".concat(t,",").concat(g):""===t||null===t?e.mask_selector=g:(0,l.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){u(t)?e.block_selector+=",".concat(t):""!==t&&(0,l.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,l.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},spa:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]}}})());var m=r(154),h=r(324);let v=0;const b={buildEnv:h.F3,distMethod:h.Xs,version:h.xv,originTime:m.WN},y={appMetadata:{},customTransaction:void 0,denyList:void 0,disabled:!1,entityManager:void 0,harvester:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,get harvestCount(){return++v}},_=e=>{const t=(0,f.a)(e,y),r=Object.keys(b).reduce(((e,t)=>(e[t]={value:b[t],writable:!1,configurable:!0,enumerable:!0},e)),{});return Object.defineProperties(t,r)};var w=r(701);const x=e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e};var k=r(836),A=r(241);const S={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0},T=e=>(0,f.a)(e,S),R=new Set;function E(e,t={},r,o){let{init:s,info:c,loader_config:u,runtime:d={},exposed:l=!0}=t;if(!c){const e=(0,n.pV)();s=e.init,c=e.info,u=e.loader_config}e.init=p(s||{}),e.loader_config=T(u||{}),c.jsAttributes??={},m.bv&&(c.jsAttributes.isWorker=!0),e.info=(0,a.D)(c);const f=e.init,g=[c.beacon,c.errorBeacon];R.has(e.agentIdentifier)||(f.proxy.assets&&(x(f.proxy.assets),g.push(f.proxy.assets)),f.proxy.beacon&&g.push(f.proxy.beacon),function(e){const t=(0,n.pV)();Object.getOwnPropertyNames(i.W.prototype).forEach((r=>{const n=i.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let a=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return a?a(...t):n})}))}(e),(0,n.US)("activatedFeatures",w.B),e.runSoftNavOverSpa&&=!0===f.soft_navigations.enabled&&f.feature_flags.includes("soft_nav")),d.denyList=[...f.ajax.deny_list||[],...f.ajax.block_internal?g:[]],d.ptid=e.agentIdentifier,d.loaderType=r,e.runtime=_(d),R.has(e.agentIdentifier)||(e.ee=k.ee.get(e.agentIdentifier),e.exposed=l,(0,A.W)({agentIdentifier:e.agentIdentifier,drained:!!w.B?.[e.agentIdentifier],type:"lifecycle",name:"initialize",feature:void 0,data:e.config})),R.add(e.agentIdentifier)}},374:(e,t,r)=>{r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860:(e,t,r)=>{"use strict";r.d(t,{$J:()=>d,K7:()=>c,P3:()=>u,XX:()=>i,Yy:()=>s,df:()=>a,qY:()=>n,v4:()=>o});const n="events",i="jserrors",a="browser/blobs",o="rum",s="browser/logs",c={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations",spa:"spa"},u={[c.pageViewEvent]:1,[c.pageViewTiming]:2,[c.metrics]:3,[c.jserrors]:4,[c.spa]:5,[c.ajax]:6,[c.sessionTrace]:7,[c.softNav]:8,[c.sessionReplay]:9,[c.logging]:10,[c.genericEvents]:11},d={[c.pageViewEvent]:o,[c.pageViewTiming]:n,[c.ajax]:n,[c.spa]:n,[c.softNav]:n,[c.metrics]:i,[c.jserrors]:i,[c.sessionTrace]:a,[c.sessionReplay]:a,[c.logging]:s,[c.genericEvents]:"ins"}}},n={};function i(e){var t=n[e];if(void 0!==t)return t.exports;var a=n[e]={exports:{}};return r[e](a,a.exports,i),a.exports}i.m=r,i.d=(e,t)=>{for(var r in t)i.o(t,r)&&!i.o(e,r)&&Object.defineProperty(e,r,{enumerable:!0,get:t[r]})},i.f={},i.e=e=>Promise.all(Object.keys(i.f).reduce(((t,r)=>(i.f[r](e,t),t)),[])),i.u=e=>"nr-rum-1.292.0.min.js",i.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),e={},t="NRBA-1.292.0.PROD:",i.l=(r,n,a,o)=>{if(e[r])e[r].push(n);else{var s,c;if(void 0!==a)for(var u=document.getElementsByTagName("script"),d=0;d<u.length;d++){var l=u[d];if(l.getAttribute("src")==r||l.getAttribute("data-webpack")==t+a){s=l;break}}if(!s){c=!0;var f={296:"sha512-vV6XfBYRKdW1mnqFJICmxO127P1af8JBWoP0dBYfzpZBHBDM/opWrZh1SphTpUuf8Sw+aTcyEDjMvkVQA9lHgQ=="};(s=document.createElement("script")).charset="utf-8",s.timeout=120,i.nc&&s.setAttribute("nonce",i.nc),s.setAttribute("data-webpack",t+a),s.src=r,0!==s.src.indexOf(window.location.origin+"/")&&(s.crossOrigin="anonymous"),f[o]&&(s.integrity=f[o])}e[r]=[n];var g=(t,n)=>{s.onerror=s.onload=null,clearTimeout(p);var i=e[r];if(delete e[r],s.parentNode&&s.parentNode.removeChild(s),i&&i.forEach((e=>e(n))),t)return t(n)},p=setTimeout(g.bind(null,void 0,{type:"timeout",target:s}),12e4);s.onerror=g.bind(null,s.onerror),s.onload=g.bind(null,s.onload),c&&document.head.appendChild(s)}},i.r=e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.p="https://js-agent.newrelic.com/",(()=>{var e={374:0,840:0};i.f.j=(t,r)=>{var n=i.o(e,t)?e[t]:void 0;if(0!==n)if(n)r.push(n[2]);else{var a=new Promise(((r,i)=>n=e[t]=[r,i]));r.push(n[2]=a);var o=i.p+i.u(t),s=new Error;i.l(o,(r=>{if(i.o(e,t)&&(0!==(n=e[t])&&(e[t]=void 0),n)){var a=r&&("load"===r.type?"missing":r.type),o=r&&r.target&&r.target.src;s.message="Loading chunk "+t+" failed.\n("+a+": "+o+")",s.name="ChunkLoadError",s.type=a,s.request=o,n[1](s)}}),"chunk-"+t,t)}};var t=(t,r)=>{var n,a,[o,s,c]=r,u=0;if(o.some((t=>0!==e[t]))){for(n in s)i.o(s,n)&&(i.m[n]=s[n]);if(c)c(i)}for(t&&t(r);u<o.length;u++)a=o[u],i.o(e,a)&&e[a]&&e[a][0](),e[a]=0},r=self["webpackChunk:NRBA-1.292.0.PROD"]=self["webpackChunk:NRBA-1.292.0.PROD"]||[];r.forEach(t.bind(null,0)),r.push=t.bind(null,r.push.bind(r))})(),(()=>{"use strict";i(374);var e=i(566),t=i(741);class r extends t.W{agentIdentifier=(0,e.LA)(16)}var n=i(860);const a=Object.values(n.K7);var o=i(163);var s=i(908),c=i(863),u=i(261),d=i(241),l=i(944),f=i(701),g=i(773);function p(e,t,i,a){const o=a||i;!o||o[e]&&o[e]!==r.prototype[e]||(o[e]=function(){(0,s.p)(g.xV,["API/"+e+"/called"],void 0,n.K7.metrics,i.ee),(0,d.W)({agentIdentifier:i.agentIdentifier,drained:!!f.B?.[i.agentIdentifier],type:"data",name:"api",feature:u.Pl+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,l.R)(23,e)}})}function m(e,t,r,n,i){const a=e.info;null===r?delete a.jsAttributes[t]:a.jsAttributes[t]=r,(i||null===r)&&(0,s.p)(u.Pl+n,[(0,c.t)(),t,r],void 0,"session",e.ee)}var h=i(687),v=i(234),b=i(289),y=i(154),_=i(384);const w=e=>y.RI&&!0===e?.privacy.cookies_enabled;function x(e){return!!(0,_.dV)().o.MO&&w(e)&&!0===e?.session_trace.enabled}var k=i(389);class A extends v.W{constructor(e,t){super(e.agentIdentifier,t),this.abortHandler=void 0,this.featAggregate=void 0,this.onAggregateImported=void 0,this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise(((t,r)=>{this.ee.on("manual-start-all",(0,k.J)((()=>{(0,h.Ak)(e.agentIdentifier,this.featureName),t()})))})):(0,h.Ak)(e.agentIdentifier,t)}importAggregator(e,t,r={}){if(this.featAggregate)return;let a;this.onAggregateImported=new Promise((e=>{a=e}));const o=async()=>{let o;await this.deferred;try{if(w(e.init)){const{setupAgentSession:t}=await i.e(296).then(i.bind(i,663));o=t(e)}}catch(e){(0,l.R)(20,e),this.ee.emit("internal-error",[e]),this.featureName===n.K7.sessionReplay&&this.abortHandler?.()}try{if(!this.#t(this.featureName,o,e.init))return(0,h.Ze)(this.agentIdentifier,this.featureName),void a(!1);const{Aggregate:n}=await t();this.featAggregate=new n(e,r),e.runtime.harvester.initializedAggregates.push(this.featAggregate),a(!0)}catch(e){(0,l.R)(34,e),this.abortHandler?.(),(0,h.Ze)(this.agentIdentifier,this.featureName,!0),a(!1),this.ee&&this.ee.abort()}};y.RI?(0,b.GG)((()=>o()),!0):o()}#t(e,t,r){switch(e){case n.K7.sessionReplay:return x(r)&&!!t;case n.K7.sessionTrace:return!!t;default:return!0}}}var S=i(630),T=i(614);class R extends A{static featureName=S.T;constructor(e){var t;super(e,S.T),this.setupInspectionEvents(e.agentIdentifier),t=e,p(u.Fw,(function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,s.p)(u.Pl+u.Fw,[(0,c.t)()],void 0,void 0,t.ee))}),t),this.ee.on("api-send-rum",((e,t)=>(0,s.p)("send-rum",[e,t],void 0,this.featureName,this.ee))),this.importAggregator(e,(()=>i.e(296).then(i.bind(i,108))))}setupInspectionEvents(e){const t=(t,r)=>{t&&(0,d.W)({agentIdentifier:e,timeStamp:t.timeStamp,loaded:"complete"===t.target.readyState,type:"window",name:r,data:t.target.location+""})};(0,b.sB)((e=>{t(e,"DOMContentLoaded")})),(0,b.GG)((e=>{t(e,"load")})),(0,b.Qr)((e=>{t(e,"navigate")})),this.ee.on(T.tS.UPDATE,((t,r)=>{(0,d.W)({agentIdentifier:e,type:"lifecycle",name:"session",data:r})}))}}var E=i(843),N=i(878),j=i(782);class I extends A{static featureName=j.T;constructor(e){super(e,j.T),y.RI&&((0,E.u)((()=>(0,s.p)("docHidden",[(0,c.t)()],void 0,j.T,this.ee)),!0),(0,N.sp)("pagehide",(()=>(0,s.p)("winPagehide",[(0,c.t)()],void 0,j.T,this.ee))),this.importAggregator(e,(()=>i.e(296).then(i.bind(i,350)))))}}class O extends A{static featureName=g.TZ;constructor(e){super(e,g.TZ),y.RI&&document.addEventListener("securitypolicyviolation",(e=>{(0,s.p)(g.xV,["Generic/CSPViolation/Detected"],void 0,this.featureName,this.ee)})),this.importAggregator(e,(()=>i.e(296).then(i.bind(i,373))))}}new class extends r{constructor(e){var t;(super(),y.gm)?(this.features={},(0,_.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(R),this.runSoftNavOverSpa=[...this.desiredFeatures].some((e=>e.featureName===n.K7.softNav)),(0,o.j)(this,e,e.loaderType||"agent"),t=this,p(u.cD,(function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return m(t,e,r,u.cD,n);(0,l.R)(40,typeof r)}else(0,l.R)(39,typeof e)}),t),function(e){p(u.Dl,(function(t){if("string"==typeof t||null===t)return m(e,"enduser.id",t,u.Dl,!0);(0,l.R)(41,typeof t)}),e)}(this),function(e){p(u.nb,(function(t){if("string"==typeof t||null===t)return m(e,"application.version",t,u.nb,!1);(0,l.R)(42,typeof t)}),e)}(this),function(e){p(u.d3,(function(){e.ee.emit("manual-start-all")}),e)}(this),this.run()):(0,l.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return a.forEach((r=>{t[r]=!!e[r]?.enabled})),t}(this.init),t=[...this.desiredFeatures];t.sort(((e,t)=>n.P3[e.featureName]-n.P3[t.featureName])),t.forEach((t=>{if(!e[t.featureName]&&t.featureName!==n.K7.pageViewEvent)return;if(this.runSoftNavOverSpa&&t.featureName===n.K7.spa)return;if(!this.runSoftNavOverSpa&&t.featureName===n.K7.softNav)return;const r=function(e){switch(e){case n.K7.ajax:return[n.K7.jserrors];case n.K7.sessionTrace:return[n.K7.ajax,n.K7.pageViewEvent];case n.K7.sessionReplay:return[n.K7.sessionTrace];case n.K7.pageViewTiming:return[n.K7.pageViewEvent];default:return[]}}(t.featureName).filter((e=>!(e in this.features)));r.length>0&&(0,l.R)(36,{targetFeature:t.featureName,missingDependencies:r}),this.features[t.featureName]=new t(this)}))}catch(e){(0,l.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,_.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}({features:[R,I,O],loaderType:"lite"})})()})();</script>
+<style>/* @see https://github.com/aFarkas/lazysizes#broken-image-symbol */.js img.lazyload:not([src]) { visibility: hidden; }/* @see https://github.com/aFarkas/lazysizes#automatically-setting-the-sizes-attribute */.js img.lazyloaded[data-sizes=auto] { display: block; width: 100%; }/* Transition effect. */.js .lazyload, .js .lazyloading { opacity: 0; }.js .lazyloaded { opacity: 1; -webkit-transition: opacity 2000ms; transition: opacity 2000ms; }</style>
+<meta name="description" content="Rice University is a comprehensive research university in Houston, Texas. Rice produces Houston’s next generation of leaders and advances tomorrow’s thinking." />
+<link rel="canonical" href="https://www.rice.edu/" />
+<link rel="shortlink" href="https://www.rice.edu/" />
+<link rel="image_src" href="/sites/g/files/bxs2566/files/2025-01/welcome-back-2025.webp" />
+<meta property="og:site_name" content="Rice University" />
+<meta property="og:url" content="https://www.rice.edu/" />
+<meta property="og:title" content="Rice" />
+<meta property="og:description" content="Rice University is a comprehensive research university in Houston, Texas. Rice produces Houston’s next generation of leaders and advances tomorrow’s thinking." />
+<meta property="og:image" content="https://www.rice.edu/sites/g/files/bxs2566/files/2025-01/welcome-back-2025.webp" />
+<meta property="og:image:url" content="https://www.rice.edu/sites/g/files/bxs2566/files/2025-01/welcome-back-2025.webp" />
+<meta property="og:image:secure_url" content="https://www.rice.edu/sites/g/files/bxs2566/files/2025-01/welcome-back-2025.webp" />
+<meta name="google-site-verification" content="-5Kk0NsKqzujxs9iKveOdtUPqjKDx0X-lWe7daELsHg" />
+<meta name="Generator" content="Drupal 9 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script src="https://cdn-cookieyes.com/client_data/653b6f472a2586b0ebbb56c1/script.js" type="text/javascript" id="cookieyes"></script>
+<link rel="icon" href="/sites/g/files/bxs2566/files/favicon.ico" type="image/vnd.microsoft.icon" />
+<script>window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};</script>
+
+    <title>Rice University</title>
+      <link rel="preload" href="https://staticws.b-cdn.net/assets/fonts/TrajanPro/TrajanPro-Regular.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="preload" href="https://staticws.b-cdn.net/assets/fonts/Copernicus/Copernicus Book/Book.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="preload" href="https://staticws.b-cdn.net/assets/fonts/Mallory/Mallory Book/Book.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="preload" href="https://staticws.b-cdn.net/assets/fonts/Copernicus/Copernicus Bold/Bold.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="preload" href="https://staticws.b-cdn.net/assets/fonts/Mallory/Mallory Bold/Bold.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="stylesheet" media="all" href="/sites/g/files/bxs2566/files/css/css_IOFpMvXELdnTesrO-KGcY6zhRup0UVItTj9h3LNHXGE.css" />
+<link rel="stylesheet" media="all" href="https://kit.fontawesome.com/c22e70c3df.css" />
+<link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.css" />
+<link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/accessible-slick-theme.min.css" />
+<link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+<link rel="stylesheet" media="all" href="https://cdn.jsdelivr.net/npm/plyr@3.7.2/dist/plyr.css" />
+<link rel="stylesheet" media="all" href="https://staticws.b-cdn.net/assets2/css/app.css" />
+<link rel="stylesheet" media="all" href="https://staticws.b-cdn.net/assets2/css/extra.css" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","scriptPath":null,"pathPrefix":"","currentPath":"node","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"addtoany\/addtoany.front,adm_rice\/global,ckeditor_accordion\/accordion.frontend,google_tag\/gtag,google_tag\/gtag.ajax,google_tag\/gtm,lazy\/lazy,paragraphs\/drupal.paragraphs.unpublished,system\/base,views\/views.module","theme":"adm_rice","theme_token":null},"ajaxTrustedUrl":[],"gtm":{"tagId":null,"settings":{"data_layer":"dataLayer","include_classes":false,"allowlist_classes":"google\nnonGooglePixels\nnonGoogleScripts\nnonGoogleIframes","blocklist_classes":"customScripts\ncustomPixels","include_environment":false,"environment_id":"","environment_token":""},"tagIds":["GTM-PH9QMD3"]},"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"lazy":{"lazysizes":{"lazyClass":"lazyload","loadedClass":"lazyloaded","loadingClass":"lazyloading","preloadClass":"lazypreload","errorClass":"lazyerror","autosizesClass":"lazyautosizes","srcAttr":"data-src","srcsetAttr":"data-srcset","sizesAttr":"data-sizes","minSize":40,"customMedia":[],"init":true,"expFactor":1.5,"hFac":0.80000000000000004,"loadMode":2,"loadHidden":true,"ricTimeout":0,"throttleDelay":125,"plugins":[]},"placeholderSrc":"","preferNative":false,"minified":true,"libraryPath":"\/libraries\/lazysizes"},"ckeditorAccordion":{"accordionStyle":{"collapseAll":1,"keepRowsOpen":0,"animateAccordionOpenAndClose":1,"openTabsWithHash":1}},"user":{"uid":0,"permissionsHash":"62dfa34a6ad1d6d3731713f102c6ac6517b6492998ac308c53f03b7fcc8f3750"}}</script>
+<script src="/sites/g/files/bxs2566/files/js/js_oP1DwQ_bYRslzvLvGCeQjLKPjy5N3kl-dK7R201AyO0.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/focus-visible@5.2.0/dist/focus-visible.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/selectric@1.13.0/public/jquery.selectric.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/plyr@3.7.2/dist/plyr.polyfilled.min.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/app.js" async></script>
+<script src="https://staticws.b-cdn.net/assets2/js/calendar.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/events.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/facts.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/featured-articles.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/menus.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/news.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/profile-news.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/profiles.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/related-articles.js"></script>
+<script src="https://staticws.b-cdn.net/assets2/js/extras.js" defer></script>
+<script src="/modules/contrib/google_tag/js/gtm.js?sy2hro"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?sy2hro"></script>
+
+        </head>
+  <body class="path-frontpage">
+    <a href="#main-content" class="visually-hidden skip-to-content">
+      Skip to main content
+    </a>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PH9QMD3"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="alert bs-site-alert alert-warning" role="alert"><p><a href="https://www.rice.edu/travelguidance">Guidance and support for Rice international community and global travel</a></p>
+</div>
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+      <header class="header">
+  	<div class="header__content content-mobile">
+  		<div id="block-homecustomcss">
+  
+    
+      
+            <div><style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+/* Lists */
+    .list__item a {color: #3455DB; text-decoration: none; border-bottom: 2px #00205B dotted; line-height: 1.33333;}
+    .list__item a:hover {color: #697E2F; text-decoration: none !important; border-bottom: 2px #697E2F solid; line-height: 1.33333;}
+    .list__item a::after {display: none;}
+    
+    /* Clickable Cards */
+    .card--stacked a {
+        position: relative;
+        display: inline-block;
+        z-index: 2;
+        padding: 6em;
+        margin: -6em;
+        padding-top: 400px;
+        margin-top: -390px;
+    }
+    
+    nav.breadcrumbs { display: none; }
+    
+    .overlay__content h1 {
+        line-height: 1.15;
+        font-size: 2.75rem;
+    }
+    
+    .announcement p {
+    margin: 1em 0;
+        font-size: 1rem;
+        line-height: 1.2;
+        font-family: MalloryBook, sans-serif;
+    }
+    
+    .announcement p a { text-transform: none; }
+    
+    .announcement p a::after { display: none; }
+    
+    .pv-3 {
+        padding-top: 2%;
+        padding-bottom: 2%;
+    }
+
+    .slick-slider div { transition: none; }
+    
+    div.title h1 { line-height: 1.25; }
+    
+    div.title hr { margin: 20px 0; }
+    
+    div.title { padding: 60px 5%; }
+    
+    /* FACTS */
+    #block-ricefacts h1 { 
+      color: #fff; font-family: MalloryLight, sans-serif; 
+      letter-spacing: 2px; text-transform: uppercase; 
+      position: relative; left: 0;
+      font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1; 
+    }
+    #block-ricefacts h1 strong { font-family: MalloryBook, sans-serif; } 
+    #block-ricefacts .overlay--dark { background: rgba(0,0,0,0.5); }
+    #block-facts-2 .pagination { display: none; }
+    #block-facts-2 h4 { font-size: clamp(2.125rem, 5vw, 2.25rem); font-family: TrajanProRegular, serif; line-height: 1; text-transform: uppercase; }
+    #block-facts-2 h4 strong { color: #ff5225; }
+    #block-facts-2 p, #block-facts-2 p strong { font-family: Open Sans, sans-serif; font-weight: bolder; }
+    #block-facts-2 .overlay--extraDark { background: rgba(0,0,0,.575); }
+    
+    /* View More Pagination */
+    #block-feedfromricenews .container { display: flex; flex-direction: column; }
+    #block-feedfromricenews .grid-pv { order: 2; }
+    #block-feedfromricenews .pagination { 
+        order: 1; 
+        border-bottom: 2px solid #13133E;
+        width: 100%;
+        max-width: 1380px;
+        margin: 0 auto;
+        padding: 20px 5%;
+        text-align: center;
+        color: #13133E;
+        background: transparent;
+    }
+    #block-feedfromricenews .pagination__link { 
+        font-size: 2rem;
+        margin: 0;
+        line-height: 1.5;
+        font-family: 'MalloryBook', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: #13133E;
+    }
+    #block-feedfromricenews .pagination__link::after { content: none; }
+    #block-feedfromricenews .pagination--reverse .pagination__link strong {
+        font-family: 'MalloryBold', sans-serif; color: #012169;
+    }
+    #block-feedfromricenews .pagination__link:hover { color: #a5c155; }
+
+    /* Magazine Feed */
+    #block-magazinefeed .featured-container {
+        margin: 0 auto;
+        padding: 2rem 1rem;
+        gap: 1rem;
+        justify-content: center;
+    }
+    #block-magazinefeed .featured-container .featured-block {
+        width: auto;
+        flex: 1 0 23%;
+    }
+
+    /* Challenging Convention */
+    #block-homechallengingconvention {
+        background: #13133E;
+    }
+    #block-homechallengingconvention h2 {
+        line-height: 1;
+    }
+    #block-homechallengingconvention h2,
+    #block-homechallengingconvention p {
+        color: #fff;
+    }
+    #block-homechallengingconvention p {
+        line-height: 1.5;
+    }
+
+    /* Home: Page Link Cards */
+    #block-pagelinkcards > div.grid-5, #block-pagelinkcards-2 > div.grid-5 {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 1rem 0 2.5rem;
+    }
+    #block-pagelinkcards .link--inline, #block-pagelinkcards-2 .link--inline {
+        background: #fff;
+        border-right: 1px solid #ccc;
+        margin: 1rem 0.25rem;
+        width: calc(100vw / 5);
+        min-height: 1.5rem;
+        padding: 2rem 0;
+    }
+    #block-pagelinkcards .link--inline h5::after,
+    #block-pagelinkcards .link--inline h5.icon-arrow-right::after,
+    #block-pagelinkcards-2 .link--inline h5::after,
+    #block-pagelinkcards-2 .link--inline h5.icon-arrow-right::after {
+        content: none;
+        /* position: relative;
+        color: #13133E;
+        font-size: 1rem;
+        top: auto;
+        right: auto;
+        transform: none;
+        margin: 0;
+        margin-inline-start: 10px; */
+    }
+    #block-pagelinkcards .link__content, #block-pagelinkcards-2 .link__content {
+        padding: 0 1.5rem;
+    }
+    #block-pagelinkcards h5.icon-arrow-right, #block-pagelinkcards-2 h5.icon-arrow-right {
+        font-size: clamp(1.1rem, 5vw, 1.2rem);
+        line-height: 1.37;
+        width: 100%;
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+    }
+    #block-pagelinkcards h5.icon-arrow-right,
+    #block-pagelinkcards h5.icon-arrow-right strong,
+    #block-pagelinkcards .link--inline h5 strong,
+    #block-pagelinkcards .link--inline h5,
+    #block-pagelinkcards-2 h5.icon-arrow-right,
+    #block-pagelinkcards-2 h5.icon-arrow-right strong,
+    #block-pagelinkcards-2 .link--inline h5 strong,
+    #block-pagelinkcards-2 .link--inline h5 {
+        font-family: 'MalloryLight';
+        text-transform: uppercase;
+        color: #13133E;
+    }
+
+    
+/* MEDIA QUERY */
+@media (max-width: 64rem){
+    .overlay__content h1 { font-size: 2rem; }
+
+    /* FACTS */ 
+    #block-facts-2 h4 { line-height: 1.15; }
+
+    /* Home: Page Link Cards */
+    #block-pagelinkcards, #block-pagelinkcards-2 { display: none; }
+}
+
+@media (max-width: 48rem) {
+    /* Magazine Feed */
+    #block-magazinefeed .featured-container .featured-block {
+        width: 100%;
+    }
+    #block-magazinefeed .featured-container .featured-block .panel--featured {
+        min-height: 62px;
+    }
+    #block-magazinefeed .featured-container .featured-block .panel--featured.image-zoom {
+        overflow: visible;
+    }
+}
+
+/*--><!]]>*/
+</style><script>
+<!--//--><![CDATA[// ><!--
+
+      var $=jQuery; 
+      $(window).on('load', function(){ 
+    
+       function editNewsFeedTitle() {
+         $('#block-feedfromricenews .pagination__link').html('Latest <strong>News');   
+       }
+    
+       editNewsFeedTitle();
+      });
+    
+//--><!]]>
+</script></div>
+      
+  </div><div id="block-customheadercss">
+  
+    
+      
+            <div><style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+/*** GENERAL ***/
+
+/* General Focus Style */
+:focus-visible {
+    box-shadow: 0 0 0 .25rem white;
+    outline: .375rem double black !important;
+    border-radius: .125rem;
+}
+#user-login-form .js-form-item, #user-login-form #edit-actions{display: none;}
+
+/*** HEADER ***/
+.button--small {
+    background-color: #44474F !important;
+}
+
+.icon-menu::before {
+    color: #44474F !important;
+}
+
+/* Toolbar Admin */
+#toolbar-administration .toolbar-tab a { font-size: small; }
+.dialog-off-canvas-main-canvas {
+    overflow: hidden;
+}
+
+
+/*** MAIN CONTENT ***/
+main#main-content > div > div:last-child {
+	margin-bottom: 4rem;
+}
+
+
+/* Random Blocks */
+p.summary-tall {line-height: 1.5 !important;}
+.panel--two-columns .panel .panel__body p {line-height: 1.75; font-family: 'MalloryBook';}
+
+
+
+/* Article Images */
+.article .article__body figure img {width: auto !important; max-width: 100% !important; height: auto !important;}
+.article .article__body img {width: auto !important; max-width: 100% !important; height: auto !important;}
+
+/* Articles */
+h2.article__title.hover-break {
+    font-size: 3rem;
+}
+
+/* Twitter Embed */
+.twitter-tweet.twitter-tweet-rendered {
+    margin-top: 0px !important;
+}
+
+/* iFrame */
+iframe {max-width: 100%;}
+
+/* Header */
+.header {
+    position: relative; 
+    box-shadow: none;
+}
+.header .logo-container {
+	max-width: 420px;
+}
+.lockup__text {
+    max-width: 500px;
+}
+
+/* Padding */
+.pv-5 {
+	padding-top: 2%;
+	padding-bottom: 2%;
+}
+
+
+/* Video */
+.video {aspect-ratio: 16 / 9; width: 100%;}
+
+
+/* Announcement/Messages */
+.announcement p a {text-transform: none;}
+.article .article__news-list-summary span {color: #303B61; font-size: 16px;}
+
+/* Matrix */
+div.matrix p {font-size: 1.125rem; line-heigt: 1.5 !important; font-family: 'MalloryBook'; margin-left: .5rem;}
+
+/* 3-Column Text */
+.three-col-text a {text-transform: none;}
+
+/* Padding */
+.pv-5 {
+	padding-top: 2%;
+	padding-bottom: 2%;
+}
+/* Menu */
+.menu__sub-items>button {font-size: 18px; text-transform: none;}
+.menu__sub-items>a {font-size: 18px; text-transform: none;}
+.menu__bottom li>a {font-family: 'MalloryBook'; font-size: 18px;}
+.menu--main button {text-align: left;}
+
+/* Quick Links Menu */
+.menu--quick { 
+    background-color: #13133E;
+}
+#block-homeunderheronav .menu--quick,
+.menu--quick > div {
+    display: flex;
+    flex-wrap: wrap;
+	padding: 1.25rem 1rem !important;
+	margin: 0 auto;
+    justify-content: center;
+}
+#block-homeunderheronav .menu--quick,
+.menu--quick > div, .menu--quick
+#block-homeunderheronav .menu--quick .menu__item,
+.menu--quick .menu__item {
+	color: #fff;
+	font-size: .875rem;
+    line-height: 2;
+}
+.menu--list {
+	padding: 0 40px;
+	border-left: solid 1px #a4c055;
+}
+.menu--list .menu__item { 
+    font-size: 1.5rem; 
+}
+
+
+/* Video */
+.video-embed-field-responsive-video {
+	margin-bottom: 2rem !important;
+}
+
+
+/* Breadcrumbs Nav */
+nav.breadcrumbs {
+	padding: 10px 32px 8px 30px; 
+	background-color: #13133E; 
+	border-radius: 25px 0 0 0;
+}
+nav.breadcrumbs a { color: #fff; }
+nav.breadcrumbs a:hover { color: #a5c155 }
+nav.breadcrumbs span, 
+nav.breadcrumbs span:not(.separator):last-of-type {
+	color: #fff;
+}
+
+
+/* 4-Column Grid */
+/* .panel--featured {
+	min-height: 300px; */
+}
+/* Titles (Headers) */
+.page-body__content h1 {
+	font-size: 2.75rem;
+	margin-bottom: 1rem;
+	font-family: CopernicusMedium,serif;
+	color: #00205B;
+}
+.page-body__content h2 {
+	font-size: 2.25rem;
+	margin-bottom: 1rem;
+	font-family: CopernicusMedium,serif;
+	color: #0A509E;
+}
+.page-body__content h3 {
+	font-size: 2rem;
+	margin-bottom: .75rem;
+	font-family: CopernicusMedium,serif;
+	color: #00205B;
+}
+.page-body__content h4 {
+	font-size: 1.75rem;
+	margin-bottom: .75rem;
+	font-family: CopernicusMedium,serif;
+	color: #0A509E;
+}
+.page-body__content h5 {
+	font-size: 1.5rem;
+	margin-bottom: .5rem;
+	font-family: CopernicusMedium,serif;
+	color: #00205B;
+}
+.page-body__content h6 {
+	font-size: 1.25rem;
+	margin-bottom: .5rem;
+	font-family: CopernicusMedium,serif;
+	color: #0A509E;
+}
+.article__body h1 {
+	font-size: 2.75rem;
+	margin-bottom: 1rem;
+	font-family: CopernicusMedium,serif;
+	color: #00205B;
+}
+.article__body h2 {
+	font-size: 2.25rem;
+	margin-bottom: 1rem;
+	font-family: CopernicusMedium,serif;
+	color: #0A509E;
+}
+.article__body h3 {
+	font-size: 2rem;
+	margin-bottom: .75rem;
+	font-family: CopernicusMedium,serif;
+	color: #00205B;
+}
+.article__body h4 {
+	font-size: 1.75rem;
+	margin-bottom: .75rem;
+	font-family: CopernicusMedium,serif;
+	color: #0A509E;
+}
+.article__body h5 {
+	font-size: 1.5rem;
+	margin-bottom: .5rem;
+	font-family: CopernicusMedium,serif;
+	color: #00205B;
+}
+.article__body h6 {
+	font-size: 1.25rem;
+	margin-bottom: .5rem;
+	font-family: CopernicusMedium,serif;
+	color: #0A509E;
+}
+.panel .overlay__content h2 {
+	font-size: 32px;
+}
+/* Page Body */
+.page-body__content p {
+	font-size: 1.125rem;
+	padding-bottom: 1.5rem;
+}
+
+.page-body__content figure.align-left {
+	margin: 6px 30px 30px 0;
+}
+.page-body__content figure.align-right {
+	margin: 6px 0 30px 30px;
+}
+.page-body__content figure figcaption {
+	padding: 10px 20px;
+	background: #f3f3f3;
+	color: #000;
+}
+.page-body__content figure figcaption a {
+    text-decoration: underline dotted #00205B 0.1em;
+    text-decoration-skip-ink: auto;
+    text-underline-offset: 1.5px;
+    display: inline;
+}
+
+.page-body__content figure figcaption a:hover {
+    text-decoration: underline solid #697E2F 0.1em;
+    text-decoration-skip-ink: auto;
+    text-underline-offset: 1.5px;
+}
+.page-body__content blockquote p {
+	font-size: 1.5rem;
+}
+.page-body__content blockquote {
+	margin-bottom: 30px;
+}
+.page-body__content p a {
+	color: #3455DB;
+	line-height: normal !important;
+	text-decoration-style: dotted;
+	text-decoration-color: #00205B;
+	text-decoration-thickness: .1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+	display: inline;
+}
+.page-body__content p a:hover {
+	color: #697E2F;
+	text-decoration-style: solid;
+	text-decoration-color: #697E2F;
+	text-decoration-thickness: .1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+}
+.page-body__content ol a {
+	text-transform: none;
+}
+.page-body__content ol a::after {
+	display: none;
+}
+.article__main-image {
+	text-align: center;
+	padding: 2em;
+	display: none;
+}
+.article__main-image {
+	display: none;
+}
+.article--story .article__body p {
+	font-family: 'MalloryBook';
+}
+.article--story .article__body ol, .article--story .article__body ul {
+	font-family: 'MalloryBook';
+}
+.teaser-summary p a {
+	color: #3455DB;
+	line-height: normal !important;
+	text-decoration-style: dotted;
+	text-decoration-color: #00205B;
+	text-decoration-thickness: .1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+	display: inline;
+}
+.teaser-summary p a:hover {
+	color: #697E2F;
+	text-decoration-style: solid;
+	text-decoration-color: #697E2F;
+	text-decoration-thickness: 0.1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+}
+.article .article__body p a {
+	color: #3455DB;
+	line-height: normal !important;
+	text-decoration-style: dotted;
+	text-decoration-color: #00205B;
+	text-decoration-thickness: .1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+	display: inline;
+}
+.article .article__body p a:hover {
+	color: #697E2F;
+	text-decoration-style: solid;
+	text-decoration-color: #697E2F;
+	text-decoration-thickness: 0.1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+}
+.article--story h1.article__title {
+	font-size: 2.5rem;
+	line-height: 3rem;
+	margin-bottom: 1.5rem;
+}
+.article--story .article__body {
+	margin-top: 30px;
+}
+article.align-left {
+	margin: 0 30px 20px 0;
+}
+article.align-right {
+	margin: 0 0 20px 30px
+}
+article.align-center {
+	margin-right: auto;
+	margin-left: auto;
+	display: table;
+}
+.article .article__body figure.align-left {
+	margin: 0 30px 20px 0;
+}
+.article .article__body figure.align-right {
+	margin: 0 0 20px 30px
+}
+.article .article__share a.icon-share {
+	display: none;
+}
+.article .article__share-buttons {
+	display: none;
+}
+.article .article__breadcrumbs {
+	display: none;
+}
+.article .article__breadcrumbs span {
+	color: #44474F;
+}
+.article .article__breadcrumbs span:not(:first-of-type) {
+	color: #005B50;
+}
+.article .article__share a.icon-print::before {
+	font-size: 1em;
+}
+.article .date {
+	color: #44474F;
+}
+.icon-print::before {
+	color: #44474F;
+}
+div.body--two-columns h3 {
+	font-size: 2rem !important;
+	margin-bottom: 0 !important;
+}
+@media only screen and (max-width: 64rem){
+.title__content.grid-mw--1200 h2 {font-size: 3rem; line-height: 1.25;}
+
+	.article--story .article__title {
+		font-size: 1.75rem !important;
+	}
+	.article--story h4.article__title {
+		font-size: 1.25rem !important;
+	}
+	.header__content {
+		padding: 1rem;
+	}
+}
+/*.article .article__body p a {
+	color: #3455DB;
+	text-decoration: none;
+	border-bottom: 2px #00205B dotted;
+	line-height: normal !important;
+}
+.article .article__body p a:hover {
+	color: #697E2F;
+	text-decoration: none;
+	border-bottom: 2px #697E2F solid;
+}
+*/
+/* Captions */
+.article .article__body figure figcaption, .article .article__summary figure figcaption {
+	background: #E0E2E6;
+	padding: 15px 20px;
+}
+figure figcaption {
+	color: #44474F;
+	line-height: 1.5;
+}
+/* Alignment */
+.page-body__content .align-right {
+	padding: 0;
+}
+
+/* Hero Footer */
+.hero .color-bg-gray-ultraLight, 
+.hero .hero__footer { 
+	background-color: #13133E !important; 
+	color: #fff;
+}
+.hero .hero__footer { border-bottom: 1px solid #f3f3f3; }
+.hero .hero__footer p { 
+	color: #fff;
+	margin: 0;
+}
+.hero .hero__footer p, 
+.hero .hero__footer p a, 
+.hero .hero__footer p em a {
+	font-size: clamp(1rem, 5vw, 1.25rem);
+	line-height: 1.37;
+	font-family: 'CopernicusBookItalic', serif;
+	font-style: italic;
+}
+.hero .hero__footer p a { color: #9CAF60; }
+.hero .hero__footer p a:hover { color: #a5c155; }
+.hero .overlay__content h1 {
+	font-size: clamp(2rem, 5vw, 2.75rem);
+	line-height: 1.25;
+}
+.hero .hero__title.overlay__content > p {
+	margin: 0;
+	font-size: clamp(1.125rem, 5vw, 1.25rem);
+	line-height: 1;
+}
+.hero .hero__title.overlay__content p + h1 {
+	margin-top: 0.5rem;
+}
+.hero .overlay--extraDark {
+	background: rgba(0,0,25,.75);
+}
+
+
+/* Lists */
+.page-body__content ul li, .page-body__content ol li {
+	font-size: 1.125rem;
+}
+.page-body__content ul a {
+text-transform: none;
+    font-size: 1.125rem;
+	color: #3455DB;
+	line-height: normal !important;
+	text-decoration: underline dotted #3455DB 0.1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+	display: inline;
+}
+.page-body__content ul a:hover {
+	text-transform: none;
+    font-size: 1.125rem;
+	color: #697E2F;
+	text-decoration: underline solid #697E2F 0.1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+}
+.page-body__content ul a::after {
+	display: none;
+}
+/* Calendar */
+.calendar__title h3 {
+	font-size: 2rem;
+	line-height: 1.15;
+}
+.calendar h3 strong {
+	font-size: 2rem;
+	line-height: 1.15;
+}
+.calendar h3 {
+	font-size: 2rem;
+	line-height: 1.15;
+}
+.calendar:hover { background-color: unset; }
+.calendar__event:hover a > *:not(h3) { color: #a5c155; }
+.calendar__link:hover { color: #a5c155; }
+
+/* Helpful Links */
+div.title .menu--list {
+	padding: 0 20px 0px 20px;
+}
+div.title .menu--list .menu__item {
+	font-size: 1.5rem;
+}
+div.title--tall {
+	padding: 30px 5% 40px;
+}
+/* Accordion */
+.ckeditor-accordion-container > dl dd {
+	padding: 25px 25px 0px;
+}
+.ckeditor-accordion-container > dl dt > a:hover {
+	background-color: #44474F;
+}
+.ckeditor-accordion-container > dl dt > a {
+	padding: 20px 15px 20px 50px;
+	background-color: #0A509E;
+	border-bottom: 1px solid #303B61;
+	font-size: 1.15em;
+}
+.ckeditor ol, .ckeditor ul, .page-body__content ol, .page-body__content ul {padding-bottom: 0.5em;}
+
+/* NEW TABLE 2023 */
+table {
+  border: 1px solid #ccc;
+  border-collapse: collapse;
+  margin: 1rem 0 2rem;
+  padding: 0;
+  width: 100%;
+  table-layout: fixed;
+    font-family: 'MalloryBook';
+}
+
+table caption {
+  font-size: 1.5em;
+  margin: .5em 0 .75em;
+}
+
+table tr {
+  background-color: #f8f8f8;
+  border: 1px solid #ddd;
+  padding: .35em;
+}
+
+table th,
+table td {
+  padding: .625em;
+  text-align: left;
+font-size: 1.125rem;
+vertical-align: top;
+}
+
+table th {
+    font-size: .9rem;
+    letter-spacing: .25em;
+    padding: 1rem;
+    text-transform: uppercase;
+    color: #fff;
+    background-color: #44474F;
+}
+table tbody td {border-bottom: 1px solid #ccc;}
+table > tr:hover, tbody tr:hover {background: #cfeefc !important;}
+table tbody tr:nth-of-type(odd) {
+  background-color: #ffffff;
+}
+
+table tbody tr:nth-of-type(even) {
+  background-color: rgba(224, 226, 230, 0.3);
+}
+
+@media screen and (max-width: 600px) {
+  table {
+    border: 0;
+  }
+
+  table caption {
+    font-size: 1.3em;
+  }
+  
+  table thead {
+    border: none;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+  }
+  
+  table tr {
+    border-bottom: 3px solid #ddd;
+    display: block;
+    margin-bottom: .625em;
+  }
+  
+  table td {
+    border-bottom: 1px solid #ddd;
+    display: block;
+    font-size: .85rem;
+    text-align: right;
+  }
+
+  
+  table td::before {
+    /*
+    * aria-label has no advantage, it won't be read inside a table
+    content: attr(aria-label);
+    */
+    content: attr(data-label);
+    float: left;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 3px;
+margin-right: 10px;
+background-color: #44474F;
+color: #fff;
+  }
+  
+  table td:last-child {
+    border-bottom: 0;
+  }
+}
+
+
+/* Old Table */
+table.blueTable {
+	font-family: "MalloryBook",sans-serif;
+	background-color: #ffffff;
+	width: 100%;
+	text-align: left;
+	border-collapse: collapse;
+	margin-bottom: 2em;
+}
+table.blueTable td, table.blueTable th {
+	padding: 1em;
+}
+table.blueTable tbody td {
+	font-size: 1.15rem;
+}
+table.blueTable tr:nth-child(even) {
+	background: #f3f3f3;
+}
+table.blueTable thead {
+	background: #0A509E;
+}
+table.blueTable thead th {
+	font-size: 1.15rem;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-align: left;
+}
+table.blueTable tfoot td {
+	font-size: 1.15rem;
+}
+table.blueTable tfoot .links {
+	text-align: right;
+}
+table.blueTable tfoot .links a{
+	display: inline-block;
+	background: #1C6EA4;
+	color: #FFFFFF;
+	padding: 2px 8px;
+	border-radius: 5px;
+}
+.article__main-image {
+	display: none;
+}
+.button__text {
+	font-size: 1.25em;
+	font-weight: 600;
+}
+.alert {
+	padding: .35em;
+}
+form.webform-submission-form label {
+	margin-right: 1rem;
+}
+form.webform-submission-form {
+	padding-top: 0;
+}
+
+form.webform-submission-form .fieldset-legend {text-decoration: underline;}
+.webform-confirmation__message {
+	padding: 4rem 2rem;
+	font-size: 1.25rem;
+}
+.h1, h1 {
+	line-height: 1.5;
+}
+.h3, h3 {
+	margin-bottom: 1rem;
+}
+.resize500 img {
+	max-width:500px;
+}
+.resize300 img {
+	max-width:300px;
+}
+#block-views-block-news-rice-block-1, #block-views-block-news-releases-view-block-1,#block-views-block-featured-stories-rice-block-1 {
+	background: #001e6b;
+	padding: 2em 0;
+}
+.tableauPlaceholder {
+	margin-bottom: 2rem;
+}
+
+@media (max-width: 64rem){
+.alert.bs-site-alert.alert-success p a {
+    line-height: 1.35;
+}
+
+.alert.bs-site-alert.alert-info p a {
+    line-height: 1.35;
+}
+	.article--story h4.article__title {
+		font-size: 1.5rem;
+	}
+	.resize500 img {
+		width:auto;
+	}
+	.resize300 img {
+		width:auto;
+	}
+}
+
+/* --- Views: Exposed Form --- */
+.views-exposed-form {
+	display: flex;
+	flex-wrap: wrap;
+	/*flex: 0 0 30%;
+	*/
+	/*width: 30%;
+	*/
+	padding: 1rem 2rem;
+	margin: 1% 1%;
+	align-items: center;
+	justify-content: center;
+	border: 2px dotted #054EA1;
+}
+.js-form-item {
+	padding: .2rem .5rem;
+	flex: 0 0 50%;
+}
+.js-form-item label {
+	margin: auto;
+	font-family: 'MalloryBook';
+	font-size: 1.1rem;
+	color: #00205b;
+}
+.form-select, .selectric-form-select, .form-text {
+	width: 100%;
+	margin: 0 0 .5em 0;
+	border: none;
+	border-bottom: 1px solid #bbb;
+}
+.form-text {
+	min-height: 2.5em;
+}
+.selectric {
+	border: none;
+	padding: 2px;
+}
+.form-actions {
+	display: flex;
+}
+.js-form-submit {
+	width: 100%;
+    padding: 0.5rem 1.5rem;
+    margin: 0 0.2rem;
+    cursor: pointer;
+    font-weight: bold;
+    background: #A9C25C;
+    color: #fff;
+    border: 1px solid #A9C25C;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: all .3s ease;
+}
+.js-form-submit:hover {
+    background-color: #005b50;
+}
+
+/* Menu Footer */
+footer .footer__logo .image-responsive {
+	width: 100%;
+    max-width: 360px;
+}
+footer hr.hide { 
+    display: inline-flex;
+    visibility: hidden;
+    border-color: transparent !important; 
+    opacity: 0;
+    flex: 1;
+}
+footer .footer--content-box.footer__footer-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 1rem 0 0;
+}
+footer nav.menu--footer {
+    margin: 0;
+    flex: 4;
+    line-height: 1.5;
+}
+footer nav.menu--footer a.menu__item,
+footer .footer__address a,
+footer .footer__address p {
+    display: inline-block;
+    line-height: 1;
+    font-size: .875rem;
+    color: #636466;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+footer nav.menu--footer a.menu__item:hover,
+footer .footer__address a:hover {
+    display: inline;
+	color: #697E2F;
+	text-decoration: underline solid #697E2F 0.1em;
+	text-decoration-skip-ink: auto;
+	text-underline-offset: 1.5px;
+}
+footer .footer__address {
+    flex: 3;
+}
+
+/* Footer Back to Top Sticky Button */
+.menu--footer .menu__item:last-child {
+    position: fixed;
+	bottom: 0.5rem;
+	right: 0.5rem;
+    left: auto;
+    padding: 1rem;
+    margin: 10px;
+    width: 50px;
+    height: 50px;
+    color: #303b61;
+    background: #303b61;
+	border: 1px solid #303b61;
+    border-radius: 50%;
+    line-height: 1;
+    font-size: 8px;
+	text-align: center;
+	display: flex;
+    align-items: center;
+    justify-content: center;
+	flex-direction: column;
+	box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+.menu--footer .menu__item:last-child::after {
+	color: #fff;
+	top: 15%;
+    font-size: 2rem;
+}
+.menu--footer .menu__item:last-child:focus,
+.menu--footer .menu__item:last-child:active {
+	outline: none !important;
+	-webkit-tap-highlight-color: transparent;
+}
+.menu--footer .menu__item:last-child:hover {
+	color: #a5c151;
+	background: #a5c151;
+	border-color: #a5c151;
+	box-shadow: 0 10px 10px rgba(0,0,0,0.22);
+}
+.menu--footer .menu__item:last-child:hover::after {
+	color: #303B61;
+}
+
+.footer__content {
+    padding: 0px 80px 60px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.footer__content > .tal {
+    flex: 1 1 100%;
+}
+footer .footer--content-box,
+footer .footer__address {
+    flex: 4;
+}
+
+
+/* Dividers */
+.ckeditor hr, .page-body__content hr {
+    margin: 0.5rem 2.5rem 2.5rem;
+}
+
+/* Test: Get rid of all arrows after!!! */
+.announcement .p a::after, .announcement form.webform-submission-form .description a::after, .announcement p a::after, .article--event .article__title::after, .calendar__link::after, .card--stacked .a.card__title::after, .card--stacked .h5.a::after, .card--stacked a.card__title::after, .card--stacked a.h5::after, .card--stacked nav.breadcrumbs span.card__title:last-of-type:not(.separator)::after, .card--stacked nav.breadcrumbs span.h5:last-of-type:not(.separator)::after, .ckeditor ol .a::after, .ckeditor ol a::after, .ckeditor ol nav.breadcrumbs span:last-of-type:not(.separator)::after, .ckeditor ul .a::after, .ckeditor ul a::after, .ckeditor ul nav.breadcrumbs span:last-of-type:not(.separator)::after, .icon-arrow-right::after, .invert-link .link--inline-block .link__title::after, .link--block .link__title::after, .link--inline-block .link__title::after, .link::after, .list__item .a::after, .list__item a::after, .list__item nav.breadcrumbs span:last-of-type:not(.separator)::after, .list__link::after, .menu--article .menu__item::after, .menu--list .menu__item::after, .page-body__content ol .a::after, .page-body__content ol a::after, .page-body__content ol nav.breadcrumbs span:last-of-type:not(.separator)::after, .page-body__content ul .a::after, .page-body__content ul a::after, .page-body__content ul nav.breadcrumbs span:last-of-type:not(.separator)::after, form.webform-submission-form .announcement .description a::after, nav.breadcrumbs .card--stacked span.card__title:last-of-type:not(.separator)::after, nav.breadcrumbs .card--stacked span.h5:last-of-type:not(.separator)::after, nav.breadcrumbs .ckeditor ol span:last-of-type:not(.separator)::after, nav.breadcrumbs .ckeditor ul span:last-of-type:not(.separator)::after, nav.breadcrumbs .list__item span:last-of-type:not(.separator)::after, nav.breadcrumbs .page-body__content ol span:last-of-type:not(.separator)::after, nav.breadcrumbs .page-body__content ul span:last-of-type:not(.separator)::after {
+    content: none;
+}
+
+@media (max-width: 75rem) {
+    /* Menu Footer */
+    footer .footer--content-box.footer__footer-menu {
+        flex-direction: column;
+        margin: 0.5rem 0 0;
+    }
+    footer nav.menu--footer {
+        text-align: center !important;
+    }
+    footer .footer__address {
+        max-width: 65%;
+        margin: 0 auto;
+    }
+    footer .footer__address span.hide\@s {
+        display: none;
+    }
+    footer .footer__address a,
+    footer .footer__address p {
+        font-size: .75rem;
+    }
+    footer .footer__address p {
+        line-height: 1.5 !important;
+    }
+}
+
+@media (max-width: 64rem) {
+    /*** MAIN CONTENT ***/
+	main#main-content > div > div:last-child {
+		margin-bottom: 2.5rem;
+	}
+	.view-group {
+		margin: 0 1em;
+	}
+	.menu__search-btn, .menu__share-btn {
+		display: none;
+	}
+
+	/* Header */
+	.header { position: sticky; }
+	.header .logo-container {
+		width: 100%;
+		max-width: 320px;
+	}
+	.menu--mobile-icon {
+		padding: 0;
+	}
+	.icon-menu {
+		padding-top: 0.5rem;
+	}
+
+     /* Quick Links Menu */
+     #block-homeunderheronav .menu--quick,
+     .menu--quick > div {
+         background-color: #fff;
+         justify-content: center;
+         align-items: stretch;
+         gap: 0.5rem;
+     }
+     #block-homeunderheronav .menu--quick .menu__item,
+     .menu--quick .menu__item, 
+     .menu--quick .menu__item:first-child,
+     .menu--quick .menu__item:last-child {
+         margin: 0;
+         padding: 0;
+         flex: 1 0 48%;
+         display: inline-flex;
+         flex-direction: column;
+         align-items: center;
+         justify-content: center;
+         border: 2px solid #13133e;
+         border-radius: 4px;
+         padding: 1rem 0.5rem;
+         background: #13133e;
+         line-height: 1.75;
+         text-decoration: none;
+     }
+     .menu--quick > div > div {
+         margin: 0;
+         padding: 0;
+         flex: 1 0 48%;
+         display: inline-flex;
+         flex-direction: row;
+         align-items: stretch;
+         justify-content: center;
+     }
+    /* Dividers */
+	.ckeditor hr, .page-body__content hr, 
+    footer hr.hide {
+		margin: 0.5rem 0.5rem 1.5rem;
+	}
+
+}
+
+
+
+@media (max-width: 48rem) {
+	.views-exposed-form {
+		display: block;
+	}
+	.form-select, .selectric-form-select, .form-text {
+		margin: 0;
+	}
+	.js-form-submit {
+		width: 50%;
+		left: 25%;
+	}
+
+	/* Hero Footer */
+	.hero .hero__footer { padding: 2rem 2% !important; }
+
+    /* Menu Footer */
+    footer .footer__address {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+}
+
+
+/* CTA Green Buttons */
+.cta-button--wrapper { width: 100%; }
+.cta-button--wrapper.multi-btn { display: flex; flex-wrap: wrap; row-gap: 1rem; }
+.cta-button--wrapper .cta-button--green { 
+	display: block; text-align: center; padding: 1rem .5rem; font-size: 1.2rem; font-weight: bold; 
+	transition: all .3s ease; text-decoration: none; border: 1px solid #a4c055; border-radius: 4px; 
+	text-transform: uppercase; letter-spacing: 2px; background: #fff; color: #054ea1; }
+.cta-button--wrapper.multi-btn .cta-button--green { width: 100%; padding: 1rem 2rem; }
+.cta-button--wrapper .cta-button--green.btn-top { width: max-content; padding-left: 1rem; padding-right: 1rem; }
+	@media screen and (min-width: 64em) {
+		.cta-button--wrapper.multi-btn { display: flex; gap: 1rem; justify-content: center; }
+		.cta-button--wrapper.multi-btn .cta-button--green { width: auto; }
+		.cta-button--wrapper .cta-button--green:hover { background: #a4c055; color: #fff; }
+	}
+
+/*--><!]]>*/
+</style><script>
+<!--//--><![CDATA[// ><!--
+
+    var elements = document.getElementsByClassName('ckeditor-accordion-toggler');
+    for (var i = 0; i < elements.length; i++) {
+        elements[i].href = 'ckeditor-accordion-container';
+    }
+
+//--><!]]>
+</script><script>
+<!--//--><![CDATA[// ><!--
+
+ var $ = jQuery;
+  $(window).on('load', function() {
+	$('a.menu__item.fr').hide();
+  });
+  $(window).scroll(function() {
+    if (window.screen.width >= 768) {
+
+      if (window.screen.width < 1180) {
+
+        if ($(this).scrollTop() < 600 ) {
+          $('a.menu__item.fr').hide();
+        } else {
+          $('a.menu__item.fr').show();
+        }
+
+      } else {
+
+        if ($(this).scrollTop() < 900 ) {
+          $('a.menu__item.fr').hide();
+        } else {
+          $('a.menu__item.fr').show();
+        }
+
+      }
+
+    } else { 
+		$('a.menu__item.fr').show();
+    }
+  });
+
+
+//--><!]]>
+</script></div>
+      
+  </div>                      <div class="fl logo-container">
+                              <a class="header__logo" href="https://www.rice.edu"><img class="image-responsive" src="/sites/g/files/bxs2566/files/2019-08/Rice_University_Horizontal_Blue.svg" alt="Rice University Logo"></a>
+            </div>
+            
+<div class="fr menu-box">
+  <nav class="menu menu--header">
+    <button id="share-button" class="menu__share-btn menu__item button button--round button--small share-fade" title="Social Menu" >
+       <i class="button__icon button__icon--center icon icon-social"></i>
+    </button>
+    <div class="menu__share">
+      <a href="https://www.linkedin.com/school/riceuniversity/" class="button__icon-row icon icon-linkdin" tabindex="-1" title="Linked In"></a>      <a href="https://www.facebook.com/RiceUniversity/" class="button__icon-row icon icon-fb" tabindex="-1" title="Facebook"></a>      <a href="https://www.youtube.com/riceuniversity" class="button__icon-row icon icon-yt" tabindex="-1" title="YouTube"></a>      <a href="https://twitter.com/riceuniversity" class="button__icon-row icon icon-twitter" tabindex="-1" title="Twitter"></a>      <a href="https://www.instagram.com/riceuniversity/" class="button__icon-row icon icon-instagram" tabindex="-1" title="Instagram"></a>          </div>
+    <button id="search-button" class="menu__search-btn menu__item button button--round button--round button--small share-fade" title="Search">
+      <i class="button__icon button__icon--center icon icon-search"></i>
+    </button>
+    <!--a id="login-button" class="share-fade menu__item button button--inline" title="Login">
+      <span class="button__text hide@s">Login</span><i class="icon icon-login"></i>
+    </a-->
+    <button id="menu-button" class="hide@m menu__item button button--inline menu-button menu-end" title="Menu" aria-expanded="false" aria-label="Open Menu" aria-controls="site-nav">
+      <span class="button__text">Menu</span><i class="icon icon-menu" aria-hidden="true"></i>
+    </button>
+    <div class="inline@m hide menu--mobile-icon tar">
+      <button id="menu-button-mobile" class="menu__item button menu-button" title="Mobile Menu">
+        <i class="icon icon-menu"></i>
+      </button>
+      <button id="close-button-mobile" class="menu__item hideim button close-button menu__close-button-mobile" title="Close">
+        <i class="icon icon-close"></i>
+      </button>
+    </div>
+  </nav>
+</div>
+<div class="menu__search">
+  <div class="search hidden-sm">
+    <form action="https://search.rice.edu" name="gs" method="get">
+      <label class="hidden" for="p">Search Form</label>
+      <input class="search-box" name="q" type="text" id="p" title="search engine" aria-label="Search Terms" size="20" maxlength="255" placeholder="Search..." tabindex="-1">
+      <button title="Search" class="search-button" type="submit" name="tab" value="Search" tabindex="-1"></button>
+      <button id="search-close" class="search-close-button" type="button" tabindex="-1"></button>
+    </form>
+  </div>
+</div>
+
+<nav role="navigation" aria-labelledby="block-mainnav-menu" id="block-mainnav">
+            
+  <h2 class="visually-hidden" id="block-mainnav-menu">Main Nav</h2>
+  
+
+        
+
+<div class="menu--nav">
+  <script>
+   (function() {
+     var cx = '014332935913219502104:djq0abwo2eq';
+     var gcse = document.createElement('script');
+     gcse.type = 'text/javascript';
+     gcse.async = true;
+     gcse.src = 'https://cse.google.com/cse.js?cx=' + cx;
+     var s = document.getElementsByTagName('script')[0];
+     s.parentNode.insertBefore(gcse, s);
+   })();
+</script>
+<gcse:searchresults-only></gcse:searchresults-only>
+
+  <div class="menu--items" aria-hidden="false">
+    <button class="menu__back hide@m">&lt; back</button>
+                      <ul region="header" class="menu--main">
+                            <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">About Rice</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items"><button class="arrow" tabindex="-1">At a Glance</button>
+                      <ul class="menu__bottom" tabindex="-1">
+                  <li class="menu__bottom-items">
+                        <a href="/about" tabindex="-1" data-drupal-link-system-path="node/29">Overview of Rice</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="/nasa" tabindex="-1" data-drupal-link-system-path="node/401">Rice and NASA</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="/rice-traditions" tabindex="-1" data-drupal-link-system-path="node/111">Traditions</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="/earthcam" tabindex="-1" data-drupal-link-system-path="node/911">EarthCam</a>
+                    </li>
+              </ul>
+    
+          </li>
+                                      <li class="menu__sub-items">
+                                <a href="/mission-values" tabindex="-1" data-drupal-link-system-path="node/486">Mission and Values</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="/university-leadership" tabindex="-1" data-drupal-link-system-path="node/89">University Leadership</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="/rice-community" tabindex="-1" data-drupal-link-system-path="node/101">Rice in the Community</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://jobs.rice.edu" target="_blank" tabindex="-1">Employment Opportunities</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://global.rice.edu" target="_blank" tabindex="-1">Global Rice</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://online.rice.edu" target="_blank" tabindex="-1">Rice Online</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://news.rice.edu" target="_blank" tabindex="-1">Rice News</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="/care" tabindex="-1" data-drupal-link-system-path="node/1001">Mental Health Resources</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                  <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">Academics</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items">
+                                <a href="/academics" tabindex="-1" data-drupal-link-system-path="node/35">Academics Overview</a>
+                    </li>
+                                      <li class="menu__sub-items"><button class="arrow" tabindex="-1">Schools</button>
+                      <ul class="menu__bottom" tabindex="-1">
+                  <li class="menu__bottom-items">
+                        <a href="https://engineering.rice.edu/" target="_blank" tabindex="-1">George R. Brown School of Engineering and Computing</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://business.rice.edu/?utm_medium=cpc&amp;utm_source=website&amp;utm_campaign=july-web-track-academics" target="_blank" tabindex="-1">Jesse H. Jones Graduate School of Business</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://arch.rice.edu/" target="_blank" tabindex="-1">School of Architecture</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://humanities.rice.edu/" target="_blank" tabindex="-1">School of Humanities</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://socialsciences.rice.edu/" target="_blank" tabindex="-1">School of Social Sciences</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://glasscock.rice.edu/" target="_blank" tabindex="-1">Susanne M. Glasscock School of Continuing Studies</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://music.rice.edu/" target="_blank" tabindex="-1">The Shepherd School of Music</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://business.rice.edu/our-programs/virani-undergraduate-school-business/?utm_source=website&amp;utm_medium=cpc&amp;utm_campaign=july-web-track-academics-major-minor-programs" target="_blank" tabindex="-1">Virani Undergraduate School of Business</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://naturalsciences.rice.edu/" target="_blank" tabindex="-1">Wiess School of Natural Sciences</a>
+                    </li>
+              </ul>
+    
+          </li>
+                                      <li class="menu__sub-items">
+                                <a href="/majors-minors-and-programs" tabindex="-1" data-drupal-link-system-path="node/71">Majors, Minors, Departments and Programs</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://online.rice.edu/" target="_blank" tabindex="-1">Rice Online</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="/allied-administrative-and-support-departments" tabindex="-1" data-drupal-link-system-path="node/291">Allied, Administrative and Support Departments</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                  <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">Admission &amp; Aid</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items">
+                                <a href="/admission-aid" tabindex="-1" data-drupal-link-system-path="node/1061">Admission and Aid Overview</a>
+                    </li>
+                                      <li class="menu__sub-items"><button class="arrow" tabindex="-1">Undergraduate</button>
+                      <ul class="menu__bottom" tabindex="-1">
+                  <li class="menu__bottom-items">
+                        <a href="https://admission.rice.edu" target="_blank" tabindex="-1">Office of Admission</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://admission.rice.edu/visit" target="_blank" tabindex="-1">Visit</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://admission.rice.edu/apply" target="_blank" tabindex="-1">Undergraduate Application</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://financialaid.rice.edu" target="_blank" tabindex="-1">Office of Financial Aid</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="/undergraduate-resources" tabindex="-1" data-drupal-link-system-path="node/122">Undergraduate Resources</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="/parent-and-family-resources" tabindex="-1" data-drupal-link-system-path="node/136">Parent and Family Resources</a>
+                    </li>
+              </ul>
+    
+          </li>
+                                      <li class="menu__sub-items"><button class="arrow" tabindex="-1">Graduate</button>
+                      <ul class="menu__bottom" tabindex="-1">
+                  <li class="menu__bottom-items">
+                        <a href="https://graduate.rice.edu/programs-study" target="_blank" tabindex="-1">Graduate Programs of Study</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://graduate.rice.edu/admissions/how-to-apply" target="_blank" tabindex="-1">Graduate Application</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://graduate.rice.edu/admissions/costofstudy" target="_blank" tabindex="-1">Cost and Aid</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="/graduate-resources" tabindex="-1" data-drupal-link-system-path="node/145">Graduate Resources</a>
+                    </li>
+              </ul>
+    
+          </li>
+                                      <li class="menu__sub-items"><button class="arrow" tabindex="-1">Continuing Studies</button>
+                      <ul class="menu__bottom" tabindex="-1">
+                  <li class="menu__bottom-items">
+                        <a href="https://glasscock.rice.edu/community-learning-engagement" target="_blank" tabindex="-1">Community Learning and Engagement</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://glasscock.rice.edu/professionals" target="_blank" tabindex="-1">Professional and Executive Programs</a>
+                    </li>
+                  <li class="menu__bottom-items">
+                        <a href="https://glasscock.rice.edu/continuing-studies" target="_blank" tabindex="-1">About the School</a>
+                    </li>
+              </ul>
+    
+          </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://business.rice.edu/rice-business-executive-education?utm_medium=cpc&amp;utm_source=website&amp;utm_campaign=july-web-track-admissions" target="_blank" tabindex="-1">Executive Education</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://oie.rice.edu/IR-reporting" target="_blank" tabindex="-1">Admission Statistics</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://financialaid.rice.edu" target="_blank" tabindex="-1">Financial Aid</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                  <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">Alumni and Giving</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items">
+                                <a href="https://alumni.rice.edu" target="_blank" tabindex="-1">Association of Rice Alumni </a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://dar.rice.edu/" target="_blank" tabindex="-1">Careers in Development and Alumni Relations</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://giving.rice.edu" target="_blank" tabindex="-1">Give to Rice</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://thericeinvestment.rice.edu/" target="_blank" tabindex="-1">The Rice Investment</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://volunteer.rice.edu/" target="_blank" tabindex="-1">Volunteer Engagement</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                  <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">Athletics</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items">
+                                <a href="/athletics" tabindex="-1" data-drupal-link-system-path="node/157">Athletics Overview</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://riceowls.com/" target="_blank" tabindex="-1">RiceOwls.com</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://riceowls.com/calendar" target="_blank" tabindex="-1">Sport Schedules</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://riceowls.com/sports/2018/7/18/rice-athletics-tickets-office.aspx" target="_blank" tabindex="-1">Tickets</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://recreation.rice.edu/ims" target="_blank" tabindex="-1">Intramural Sports</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                  <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">Campus Life</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items">
+                                <a href="/campus-life" tabindex="-1" data-drupal-link-system-path="node/144">Campus Life Overview</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://dou.rice.edu/residential-colleges" target="_blank" tabindex="-1">Residential Colleges</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://dining.rice.edu/" target="_blank" tabindex="-1">Rice Dining</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://studentcenter.rice.edu/student-activities" target="_blank" tabindex="-1">Student Activities</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://library.rice.edu/" target="_blank" tabindex="-1">Fondren Library</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://recreation.rice.edu" target="_blank" tabindex="-1">Gibbs Recreation and Wellness Center</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://arts.rice.edu/" target="_blank" tabindex="-1">Arts and Events</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://moody.rice.edu" target="_blank" tabindex="-1">Moody Center for the Arts</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                  <li class="menu menu__sub-toggle">
+                          <button onclick="location.href='https://corporate.rice.edu/'" tabindex="-1">Corporate Partnerships</button>
+                                  </li>
+                  <li class="menu menu__sub-toggle">
+                          <button onclick="location.href='/faculty-staff-resources'" tabindex="-1">Faculty and Staff</button>
+                                  </li>
+                  <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">Research</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items">
+                                <a href="/discover" tabindex="-1" data-drupal-link-system-path="node/1031">Research &amp; Innovation at Rice</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://research.rice.edu" target="_blank" tabindex="-1">Office of Research</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="/research-centers-groups" tabindex="-1" data-drupal-link-system-path="node/194">Research Centers, Institutes and Groups</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://corporate.rice.edu/research" target="_blank" tabindex="-1">Corporate Research Opportunities</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://news.rice.edu/tag/research" target="_blank" tabindex="-1">Research News</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                  <li class="menu menu__sub-toggle">
+                          <button aria-expanded="false" tabindex="-1">Visit Rice</button>
+                                                  <ul class="menu--sub hide@m">
+                            <li class="menu__sub-items">
+                                <a href="/visit-rice" tabindex="-1" data-drupal-link-system-path="node/108">Visit Rice Overview</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="/get-to-rice" tabindex="-1" data-drupal-link-system-path="node/286">Get to Rice</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://campustravel.com/university/rice-university/" target="_blank" tabindex="-1">Where to Stay</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="/campus-maps" tabindex="-1" data-drupal-link-system-path="node/112">Campus Maps</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://parking.rice.edu" target="_blank" tabindex="-1">Parking</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://rice.ridesystems.net/routes" target="_blank" tabindex="-1">Campus Shuttle Service</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://admission.rice.edu/visit" target="_blank" tabindex="-1">Schedule My Visit to Rice (Admissions)</a>
+                    </li>
+                                      <li class="menu__sub-items">
+                                <a href="https://welcome.rice.edu/" target="_blank" tabindex="-1">Welcome Center</a>
+                    </li>
+                        </ul>
+    
+                      </li>
+                    </ul>
+  
+  </div>
+  <button id="close-button" class="hide@m menu__item hideim button button--inline close-button menu__close-button" title="Close">
+    <span class="button__text">Close</span><i class="icon icon-close"></i>
+  </button>
+</div>
+
+
+
+
+
+  </nav>
+<div class="menu--image" style="background-image: linear-gradient( rgba(0,0,0,.6), rgba(0,0,0,.6) ), url('/sites/g/files/bxs2566/files/styles/banner_extra_large_1600xauto/public/2023-10/rice-edu-menu-background-v0.webp.jpeg?itok=YTZ-1_Gw');"  id="block-menubackground">
+  </div>
+
+  	</div>
+	</header>
+
+
+<main id="main-content" role="main">
+
+  
+
+    <div>
+    <div data-drupal-messages-fallback class="hidden"></div><div id="block-adm-rice-content">
+  
+    
+      <div class="views-element-container"><div class="js-view-dom-id-adc5a07e68d37caae44b527968aa199037fa2931bd015d14cd360d25b0330ce4">
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div><div id="block-home">
+  
+    
+      <div id="block-hometitleh1">
+  
+    
+      
+            <div><style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+ 
+h1 {
+position: absolute;
+  left: -999px;}
+
+/*--><!]]>*/
+</style><h1>Rice University</h1>
+</div>
+      
+  </div><div id="block-testa11ycarousel">
+  
+    
+      
+            <div><section aria-label="Rice web banners" aria-roledescription="carousel" class="carousel-tablist" id="myCarousel"><div class="carousel-inner">
+<div class="controls"><button class="rotation" type="button"><svg class="svg-play" height="34" version="1.1" width="42" xmlns="http://www.w3.org/2000/svg"><rect class="background" height="24" rx="5" ry="5" width="38" x="2" y="2"></rect><rect class="border" height="20" rx="5" ry="5" width="34" x="4" y="4"></rect><polygon class="pause" points="17 8 17 20"></polygon><polygon class="pause" points="24 8 24 20"></polygon><polygon class="play" points="15 8 15 20 27 14"></polygon></svg></button>
+<div class="tab-wrapper">
+<div aria-label="Slides" role="tablist"><button aria-controls="carousel-item-1" aria-label="Slide 1" aria-selected="true" id="carousel-tab-1" role="tab" type="button"><svg height="34" version="1.1" width="34" xmlns="http://www.w3.org/2000/svg"><circle class="border" cx="16" cy="15" r="10"></circle><circle class="tab-background" cx="16" cy="15" r="8"></circle><circle class="tab" cx="16" cy="15" r="6"></circle></svg></button><button aria-controls="carousel-item-2" aria-label="Slide 2" aria-selected="false" id="carousel-tab-2" role="tab" tabindex="-1" type="button"><svg height="34" version="1.1" width="34" xmlns="http://www.w3.org/2000/svg"><circle class="border" cx="16" cy="15" r="10"></circle><circle class="tab-background" cx="16" cy="15" r="8"></circle><circle class="tab" cx="16" cy="15" r="6"></circle></svg></button><button aria-controls="carousel-item-3" aria-label="Slide 3" aria-selected="false" id="carousel-tab-3" role="tab" tabindex="-1" type="button"><svg height="34" version="1.1" width="34" xmlns="http://www.w3.org/2000/svg"><circle class="border" cx="16" cy="15" r="10"></circle><circle class="tab-background" cx="16" cy="15" r="8"></circle><circle class="tab" cx="16" cy="15" r="6"></circle></svg></button><button aria-controls="carousel-item-4" aria-label="Slide 4" aria-selected="false" id="carousel-tab-4" role="tab" tabindex="-1" type="button"><svg height="34" version="1.1" width="34" xmlns="http://www.w3.org/2000/svg"><circle class="border" cx="16" cy="15" r="10"></circle><circle class="tab-background" cx="16" cy="15" r="8"></circle><circle class="tab" cx="16" cy="15" r="6"></circle></svg></button><button aria-controls="carousel-item-5" aria-label="Slide 5" aria-selected="false" id="carousel-tab-5" role="tab" tabindex="-1" type="button"><svg height="34" version="1.1" width="34" xmlns="http://www.w3.org/2000/svg"><circle class="border" cx="16" cy="15" r="10"></circle><circle class="tab-background" cx="16" cy="15" r="8"></circle><circle class="tab" cx="16" cy="15" r="6"></circle></svg></button><!--
+                  <button id="carousel-tab-6" type="button" role="tab" tabindex="-1" aria-label="Slide 6" aria-selected="false" aria-controls="carousel-item-6">
+                    <svg width="34" height="34" version="1.1" xmlns="http://www.w3.org/2000/svg">
+                      <circle class="border" cx="16" cy="15" r="10"></circle>
+                      <circle class="tab-background" cx="16" cy="15" r="8"></circle>
+                      <circle class="tab" cx="16" cy="15" r="6"></circle>
+                    </svg>
+                  </button>--></div>
+</div>
+</div>
+
+<div aria-live="off" class="carousel-items playing" id="myCarousel-items"><!--Start 1st Slide-->
+<div aria-label="1 of 5" aria-roledescription="slide" class="carousel-item active" id="carousel-item-1" role="tabpanel">
+<div class="carousel-image"><a href="https://bit.ly/3ZBftLA" id="carousel-image-1" target="_blank"><img alt="Five distinguished alumni returned to campus June 13 for the university’s fifth annual Juneteenth celebration." class="no-lazy" src="/sites/g/files/bxs2566/files/2025-06/juneteenth-2025-hero-v2.webp" /></a></div>
+
+<div class="overlay-slider--extraDark">
+<div class="carousel-caption">
+<h2 tabindex="0">Owls return for Juneteenth: Alumni reflect on their experiences as student leaders during the era of Black Lives Matter</h2>
+
+<div class="hidden-xs hidden-sm"><!--<p tabindex="0"><span class="contrast descript-font-commencement">You did it, Owls!</span></p>--><!-- Here’s the description element --><!--<p class="sr-only" id="SliderDesc">Read the full story about Rice researchers mapping Yellowstone’s magma chamber. Opens in a new window.</p>-->
+<p class="mds_btn--wrapper"><a aria-describedby="SliderDesc" class="mds_btn-blue" href="https://bit.ly/3ZBftLA" target="_blank">Read full story<span class="sr-only">(opens in a new window)</span></a></p>
+</div>
+</div>
+</div>
+</div>
+<!-- End 1st Slide --><!-- Start 2nd Slide -->
+
+<div aria-label="2 of 5" aria-roledescription="slide" class="carousel-item active" id="carousel-item-2" role="tabpanel">
+<div class="carousel-image"><a href="https://bit.ly/4kyYAti" id="carousel-image-2" target="_blank"><img alt="Downtown Houston during the pride parade in 2024" class="no-lazy" src="/sites/g/files/bxs2566/files/2025-06/rice-pride-parade-2024-hero.webp" /></a></div>
+
+<div class="overlay-slider--extraDark">
+<div class="carousel-caption">
+<h2 tabindex="0">Rice celebrates Pride Month with host of events, participation in parade</h2>
+
+<div class="hidden-xs hidden-sm"><!--<p tabindex="0"><span class="contrast descript-font-commencement">You did it, Owls!</span></p>--><!-- Here’s the description element --><!--<p class="sr-only" id="SliderDesc">Read the full story about Rice researchers mapping Yellowstone’s magma chamber. Opens in a new window.</p>-->
+<p class="mds_btn--wrapper"><a aria-describedby="SliderDesc" class="mds_btn-blue" href="https://bit.ly/4kyYAti" target="_blank">Read full story<span class="sr-only">(opens in a new window)</span></a></p>
+</div>
+</div>
+</div>
+</div>
+<!-- End 2nd Slide --><!-- Start 3rd Slide -->
+
+<div aria-label="3 of 5" aria-roledescription="slide" class="carousel-item active" id="carousel-item-3" role="tabpanel">
+<div class="carousel-image"><a href="https://bit.ly/4iYw6rv" id="carousel-image-3" target="_blank"><img alt="Rice hosted a groundbreaking ceremony May 8 to celebrate the Moody Center Complex for Student Life." class="no-lazy" src="/sites/g/files/bxs2566/files/2025-05/moody-groundbreaking-2025.webp" /></a></div>
+
+<div class="overlay-slider--extraDark">
+<div class="carousel-caption">
+<h2 tabindex="0">’A new chapter’: Rice breaks ground on Moody Center Complex for Student Life</h2>
+
+<div class="hidden-xs hidden-sm"><!--<p tabindex="0"><span class="contrast descript-font">With a commitment to surpassing $1.5B in financial aid in next 5 years, strategic expansion focuses on opportunity, academic excellence</span></p>--><!-- Here’s the description element --><!--<p class="sr-only" id="SliderDesc">Read the full story about Rice researchers mapping Yellowstone’s magma chamber. Opens in a new window.</p>-->
+<p class="mds_btn--wrapper"><a aria-describedby="SliderDesc" class="mds_btn-blue" href="https://bit.ly/4iYw6rv" target="_blank">Read full story on news.rice.edu<span class="sr-only">(opens in a new window)</span></a></p>
+</div>
+</div>
+</div>
+</div>
+<!-- End 3rd Slide --><!-- Start 4th Slide -->
+
+<div aria-label="4 of 5" aria-roledescription="slide" class="carousel-item active" id="carousel-item-4" role="tabpanel">
+<div class="carousel-image"><a href="https://bit.ly/3Esltis" id="carousel-image-4" target="_blank"><img alt="historic enrollment growth, expanding access and free tuition" class="no-lazy" src="/sites/g/files/bxs2566/files/2025-01/rice-med-center-1600px.webp" /></a></div>
+
+<div class="overlay-slider--extraDark">
+<div class="carousel-caption">
+<h2 tabindex="0">Rice announces historic enrollment growth, expanding access and free tuition</h2>
+
+<div class="hidden-xs hidden-sm"><!-- Here’s the description element -->
+<p class="sr-only" id="SliderDesc">Read the full story about Rice's commitment to surpassing $1.5B in financial aid in next 5 years. Opens in a new window.</p>
+
+<p tabindex="0"><span class="contrast descript-font">With a commitment to surpassing $1.5B in financial aid in next 5 years, strategic expansion focuses on opportunity, academic excellence</span></p>
+
+<p class="mds_btn--wrapper"><a aria-describedby="SliderDesc" class="mds_btn-blue" href="https://bit.ly/3Esltis" target="_blank">Read full story on news.rice.edu<span class="sr-only">(opens in a new window)</span></a></p>
+</div>
+</div>
+</div>
+</div>
+<!-- End 4th Slide --><!-- Start 5th Slide -->
+
+<div aria-label="5 of 5" aria-roledescription="slide" class="carousel-item" id="carousel-item-5" role="tabpanel">
+<div class="carousel-image"><a href="https://bit.ly/3Bqfvgh" id="carousel-image-5" target="_blank"><img alt="Strategic Plan global backgrouns" class="no-lazy" src="/sites/g/files/bxs2566/files/2024-10/momentous-global-background.webp" /></a></div>
+
+<div class="overlay-slider--extraDark">
+<div class="carousel-caption">
+<h2 tabindex="0"><img alt="Lovett Hall at night with fireworks" class="no-lazy momentous" src="/sites/g/files/bxs2566/files/2024-10/momentous-logo-white-tagline-600px.webp" /></h2>
+
+<div class="hidden-xs hidden-sm">
+<p class="sr-only" id="SliderDesc">Visit Momentous - Rice's 10-Year Strategic Plan website. Opens in a new window.</p>
+
+<p tabindex="0"><span class="contrast descript-font">Our 10-year strategic plan</span></p>
+
+<p class="mds_btn--wrapper"><a aria-describedby="SliderDesc" class="mds_btn-blue" href="https://bit.ly/3Bqfvgh" target="_blank">momentous.rice.edu<span class="sr-only">(opens in a new window)</span></a></p>
+</div>
+</div>
+</div>
+</div>
+<!-- End 5th Slide --></div>
+</div>
+</section><!--<div class="col-sm-1">&nbsp;</div>--><style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+/* .mds_btn */
+        
+        #block-testa11ycarousel .mds_btn--wrapper .mds_btn-blue, #block-testa11ycarousel-2 .mds_btn--wrapper .mds_btn-blue {
+            background: #0A509E;
+            padding: 0.875rem 1.5rem;
+            margin: 2.25rem auto 4rem;
+            border-radius: 4px;
+            color: #fff !important;
+            font-size: 1rem;
+            line-height: 1;
+            text-decoration: none;
+            cursor: pointer;
+            font-family: 'MalloryBold', sans-serif;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.24);
+            transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+        }
+        
+        
+        #block-testa11ycarousel .mds_btn--wrapper .mds_btn-blue:hover, #block-testa11ycarousel-2 .mds_btn--wrapper .mds_btn-blue:hover {
+            background-color: #005B50;
+            color: #fff !important;
+            box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+        }
+        
+        #block-testa11ycarousel .mds_btn--wrapper .mds_btn-blue::after, #block-testa11ycarousel-2 .mds_btn--wrapper .mds_btn-blue::after {
+            content: url(/sites/g/files/bxs2566/files/2024-03/icon--external-link--white.svg);
+            display: inline-block;
+            width: 1rem;
+            height: auto;
+            margin-inline-start: 0.5rem;
+            position: relative;
+            vertical-align: middle;
+        }
+        
+        .descript-font-social {
+        font-size: 2rem;
+            color: #9FDDF9;
+            font-weight: 600;
+        }
+        
+        .descript-font-commencement {
+    font-size: 2.25rem;
+    padding: 0;
+    line-height: 1.25;
+    color: #9FDDF9;
+    font-family: 'MalloryBold';
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black, 2px 4px 6px rgba(0, 0, 0, 0.5);
+}
+        
+        /* .breadcrumbs */
+        nav.breadcrumbs { display: none; }
+        
+        
+        
+        /* .overlay-slider */
+        
+        .overlay-slider--extraDark {
+            background: linear-gradient(0deg, rgba(48, 59, 97, 0.5) 0%, rgba(34, 34, 34, 0.875) 100%);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            -webkit-transition: background .3s ease;
+            -o-transition: background .3s ease;
+            -moz-transition: background .3s ease;
+            transition: background .3s ease;
+        }
+        
+        .carousel-caption h2 {
+            font-size: clamp(2.027rem, 5vw, 2.5rem);
+            line-height: 1.15;
+            font-family: 'MalloryBold', sans-serif;
+        margin-bottom: 1rem;
+        }
+        
+        .carousel-caption h2 a:hover {
+            text-decoration: underline dotted #fff 4px;
+            text-decoration-skip-ink: auto;
+            text-underline-offset: 5px;
+        
+            display: inline;
+            font-family: 'MalloryBold', sans-serif;
+        }
+        
+        .alumni-med-blue {color: #4D9AD4;}
+        .alumni-warm-yellow {color: #E9A139; font-weight: 900;}
+        
+        .descript-font { font-size: 1.25rem; padding: 0; line-height: 1.25; }
+        
+        
+        
+        span.header-highlight-yellow {color: #E9A139;}
+        span.header-highlight-green {color: #A5C151;}
+        span.header-highlight-medium-blue {color: #4D9AD4;}
+        span.header-highlight-bright-blue {color: #9FDDF9;}
+        span.header-highlight-bright-green {color: #7fada7;}
+        span.header-highlight-luv-ya-blue {color: #418FDE; font-family: 'CopernicusBold';}
+        
+        
+        
+        /* .carousel-tablist */
+        
+        img.reload {
+          padding: 0.25em;
+          display: block-inline;
+          position: relative;
+          top: 6px;
+          height: 0.9em;
+        }
+        
+        .carousel-tablist {
+          background-color: #eee;
+         /* max-width: 900px; */
+        }
+        
+        .carousel-tablist .carousel-inner {
+          position: relative;
+        }
+        
+        .carousel-tablist .carousel-items {
+          /*padding: 5px;*/
+        }
+        
+        .carousel-tablist .carousel-items.focus {
+          padding: 2px;
+          border: solid 3px #005a9c;
+        }
+        
+        .carousel-tablist .carousel-item {
+          display: none;
+          max-height: 600px;
+         /* max-width: 900px; */
+          position: relative;
+          overflow: hidden;
+    
+          width: 100%;
+        }
+        
+        .carousel-tablist .carousel-item.active {
+          display: block;
+        }
+        
+        /* More like bootstrap, less accessible */
+        
+        .carousel-tablist .carousel-item .carousel-image a img {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+    
+        }
+        
+        .carousel-tablist .carousel-item .carousel-caption a {
+          cursor: pointer;
+         /* text-decoration: underline; */
+          color: #fff;
+            /* font-weight: 600; */
+        }
+        
+        h2.carousel-caption a {
+            font-size: 60px;
+            line-height: 1.25;
+        color: #fff;
+            text-align: center;
+            text-decoration: underline dotted #9FDDF9 4px;
+            text-decoration-skip-ink: auto;
+            text-underline-offset: 5px;
+            display: inline;
+            font-family: 'CopernicusBold';
+        }
+        
+        .carousel-tablist .carousel-item .carousel-caption a,
+        .carousel-tablist .carousel-item .carousel-caption span.contrast:not(.descript-font) {
+          margin: 0;
+          padding: 16px 6px 6px 6px;
+          display: inline-block;
+          border-radius: 4px;
+          border: 0 solid transparent;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-items .carousel-image a {
+          display: block;
+          margin: 0;
+          padding: 5px;
+          text-decoration: none;
+          border: none;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption a {
+          display: inline-block;
+          margin: 0;
+          padding: 6px 12px;
+          color: black;
+          background-color: transparent;
+          border: none;
+          border-radius: 5px;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption span.contrast,
+        .carousel-tablist-moreaccessible
+          .carousel-item
+          .carousel-caption
+          span.contrast:hover {
+          background-color: transparent;
+        }
+        
+        .carousel-tablist .carousel-item .carousel-caption a:hover,
+        .carousel-tablist .carousel-item .carousel-caption span.contrast:hover {
+             /* background-color: rgb(0 0 0 / 100%); */
+        }
+        
+        .carousel-tablist .carousel-item .carousel-caption h2 a:hover {
+            color: #E9A139;
+        }
+        
+        
+        .carousel-tablist .carousel-item .carousel-caption a:focus {
+          padding: 4px;
+          border: 2px solid #eee;
+          outline: none;
+          border-width: 2px solid #fff;
+          color: #fff;
+        }
+        
+        .carousel-tablist .carousel-item .carousel-caption p {
+          font-size: 1.266rem;
+          line-height: 1;
+          margin-bottom: 0;
+          font-family: 'MalloryBook', sans-serif; 
+        }
+        
+        
+        .carousel-tablist .carousel-item .carousel-caption {
+          position: absolute;
+          right: 20%;
+          top: 20%;
+          left: 20%;
+          padding-top: 20px;
+          padding-bottom: 20px;
+          color: #fff;
+          text-align: center;
+        }
+        
+        /* Shared CSS for Pause and Tab Controls */
+        
+        .carousel-tablist .controls {
+          box-sizing: border-box;
+          position: absolute;
+          top: 1em;
+          z-index: 10;
+          display: flex;
+          width: 100%;
+          padding: 0.25em 1.25em 0;
+        }
+        
+        
+        .carousel-tablist .tab-wrapper {
+          flex: 1 1 auto;
+          height: 30px;
+          text-align: center;
+        }
+        
+        /* SVG Controls */
+        
+        .carousel-tablist .rotation {
+          flex: 0 0 auto;
+          height: 30px;
+          padding: 0;
+          background-color: transparent;
+          border: none;
+          outline: none;
+          z-index: 10;
+        }
+        
+        .carousel-tablist .svg-play .background {
+          stroke: black;
+          fill: black;
+          stroke-width: 1px;
+          opacity: 0.6;
+        }
+        
+        .carousel-tablist .svg-play .border {
+          fill: transparent;
+          stroke: transparent;
+          stroke-width: 2px;
+        }
+        
+        .carousel-tablist .svg-play .pause {
+          stroke-width: 4;
+          fill: transparent;
+          stroke: transparent;
+        }
+        
+        .carousel-tablist .svg-play .play {
+          stroke-width: 1;
+          fill: transparent;
+          stroke: transparent;
+        }
+        
+        .carousel-tablist .pause .svg-play .pause,
+        .carousel-tablist .play .svg-play .play {
+          fill: white;
+          stroke: white;
+    
+        }
+        
+        .carousel-tablist .rotation:focus .svg-play .background,
+        .carousel-tablist .rotation:hover .svg-play .background,
+        .carousel-tablist .rotation:hover .svg-play .border {
+          fill: #005a9c;
+          stroke: #005a9c;
+          opacity: 1;
+        }
+        
+        .carousel-tablist .rotation:focus .svg-play .border {
+          stroke: white;
+        }
+        
+        /* Shared CSS for Tabs */
+        
+        .carousel-tablist [role="tablist"] {
+          box-sizing: border-box;
+          border: 0 transparent solid;
+          border-radius: 13px;
+          display: inline-block;
+        
+          padding-top: 2px;
+          height: 30px;
+          background-color: rgb(0 0 0 / 75%);
+        }
+        
+        .carousel-tablist [role="tablist"].focus {
+          border-width: 2px;
+          border-color: white;
+          padding-top: 0;
+          background-color: #005a9c;
+        }
+        
+        .carousel-tablist [role="tab"] {
+          position: relative;
+          top: -2px;
+          padding: 0;
+          margin: 0;
+          background-color: transparent;
+          border: none;
+          outline: none;
+          width: 34px;
+        }
+        
+        .carousel-tablist [role="tab"] circle.border {
+          display: none;
+          z-index: 12;
+        }
+        
+        .carousel-tablist [role="tab"] circle.tab {
+          z-index: 16;
+        }
+        
+        .carousel-tablist [role="tab"] circle.tab-background {
+          stroke: black;
+          fill: black;
+          stroke-width: 2px;
+          opacity: 0.6;
+          z-index: 14;
+        }
+        
+        .carousel-tablist [role="tab"] circle.tab,
+        .carousel-tablist [role="tab"] circle.border {
+          stroke: white;
+          fill: transparent;
+          stroke-width: 2px;
+        }
+        
+        .carousel-tablist-moreaccessible [role="tab"] circle.tab-background {
+          z-index: 16;
+        }
+        
+        .carousel-tablist-moreaccessible [role="tab"] circle.tab {
+          z-index: 18;
+        }
+        
+        .carousel-tablist [role="tab"][aria-selected="true"] circle.tab {
+          fill: white;
+        }
+        
+        .carousel-tablist-moreaccessible [role="tab"] circle.border {
+          z-index: 14;
+        }
+        
+        .carousel-tablist [role="tab"]:focus circle.border {
+          display: block;
+          fill: #005a9c;
+          stroke: #fff;
+        }
+        
+        .carousel-tablist [role="tablist"].focus circle.tab-background {
+          stroke: #005a9c;
+          fill: #005a9c;
+        }
+        
+
+        .carousel-tablist [role="tab"]:hover circle.tab-background {
+          fill: white;
+          stroke: white;
+          opacity: 1;
+        }
+        
+        .carousel-tablist [role="tab"]:hover circle.border,
+        .carousel-tablist [role="tab"]:hover circle.tab {
+          fill: #005a9c;
+          stroke: #005a9c;
+          opacity: 1;
+        }
+        
+        .carousel-tablist [role="tab"][aria-selected="true"]:hover circle.tab {
+          fill: white;
+        }
+        
+        
+        /* More accessible carousel styles, with caption and controls above/below image */
+        
+        .carousel-tablist-moreaccessible {
+          padding: 0;
+          margin: 0;
+          position: relative;
+          border: #eee solid 4px;
+          border-radius: 5px;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-items,
+        .carousel-tablist-moreaccessible .carousel-items.focus {
+          padding: 0;
+          border: none;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-items.focus .carousel-image a {
+          padding: 2px;
+          border: 3px solid #005a9c;
+        }
+        
+        .carousel-image a {width: 100%;}
+        /* More accessible caption styling */
+        
+        .carousel-tablist-moreaccessible .carousel-item {
+          padding: 0;
+          margin: 0;
+          max-height: none;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption {
+          position: static;
+          padding: 0;
+          margin: 0;
+          height: 60px;
+          color: black;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption p {
+          padding: 0;
+          margin: 0;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption h3 {
+          font-size: 1.1rem;
+          padding: 0;
+          margin: 0;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption h2 {
+            font-size: 2.75rem;
+            line-height: 1.25;
+            text-align: center;
+    
+        font-family: MalloryBook,sans-serif;
+          padding: 0;
+          margin: 0;
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption a:hover {
+          background-color: rgb(0 0 0 / 20%);
+        }
+        
+        .carousel-tablist-moreaccessible .carousel-item .carousel-caption a:focus {
+          padding: 4px;
+          border: 2px solid #005a9c;
+          background-color: transparent;
+          color: black;
+          outline: none;
+        }
+        
+        /* Shared CSS for Pause and Tab Controls */
+        
+        .carousel-tablist-moreaccessible .controls {
+          position: relative;
+          top: 0;
+          left: 0;
+          padding: 0.25em 0.25em 0;
+        }
+        
+        /* Shared CSS for Tabs */
+        
+        
+        .carousel-tablist-moreaccessible [role="tab"] {
+          z-index: 20;
+        }
+
+#block-pagelinkcards > div.grid-5, #block-pagelinkcards-2 > div.grid-5 {padding: 1rem 0;}
+        
+        /* Mobile CSS */
+        
+        @media (max-width: 64rem){ 
+        .carousel-image a {height: 100vh;}
+        .carousel-tablist .carousel-item .carousel-caption {top: 15%;}
+        .be-bold {max-width: 320px;}
+        img.no-lazy.momentous {max-width: 320px;}
+        .carousel-caption h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            line-height: 1;
+            font-family: 'MalloryBold', sans-serif;
+        margin-bottom: 1rem;
+        }
+        }
+
+/*--><!]]>*/
+</style><script>
+<!--//--><![CDATA[// ><!--
+
+        /*
+         *   File:   carousel-tablist.js
+        
+         *
+         *   Desc:   Carousel Tablist widget that implements ARIA Authoring Practices
+         *
+         */
+        
+        'use strict';
+        
+        // takes options object: { accessibleCaptions: boolean, autoplay: boolean, playButton: boolean }
+        // defaults are: { accessibleCaptions: true, autoplay: false, playButton: true }
+        
+        var CarouselTablist = function (node, options) {
+          // merge passed options with defaults
+          options = Object.assign(
+            { moreaccessible: false, paused: false, norotate: false },
+            options || {}
+          );
+        
+          // a prefers-reduced-motion user setting must always override autoplay
+          var hasReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+          if (hasReducedMotion.matches) {
+            options.paused = true;
+          }
+        
+          /* DOM properties */
+          this.domNode = node;
+        
+          this.tablistNode = node.querySelector('[role=tablist]');
+          this.containerNode = node.querySelector('.carousel-items');
+        
+          this.tabNodes = [];
+          this.tabpanelNodes = [];
+        
+          this.liveRegionNode = node.querySelector('.carousel-items');
+          this.pausePlayButtonNode = document.querySelector(
+            '.carousel-tablist .controls button.rotation'
+          );
+        
+        
+          this.playLabel = 'Start automatic slide show';
+          this.pauseLabel = 'Stop automatic slide show';
+        
+          /* State properties */
+          this.hasUserActivatedPlay = false; // set when the user activates the play/pause button
+          this.isAutoRotationDisabled = options.norotate; // This property for disabling auto rotation
+          this.isPlayingEnabled = !options.paused; // This property is also set in updatePlaying method
+          this.timeInterval = 7000; // length of slide rotation in ms
+          this.currentIndex = 4; // index of current slide
+          this.slideTimeout = null; // save reference to setTimeout
+        
+          // initialize tabs
+          this.tablistNode.addEventListener('focusin', this.handleTabFocus.bind(this));
+          this.tablistNode.addEventListener('focusout', this.handleTabBlur.bind(this));
+        
+          var nodes = node.querySelectorAll('[role="tab"]');
+        
+          for (var i = 0; i < nodes.length; i++) {
+            var n = nodes[i];
+        
+            this.tabNodes.push(n);
+        
+            n.addEventListener('keydown', this.handleTabKeydown.bind(this));
+            n.addEventListener('click', this.handleTabClick.bind(this));
+        
+            // initialize tabpanels
+        
+            var tabpanelNode = document.getElementById(n.getAttribute('aria-controls'));
+        
+    
+            if (tabpanelNode) {
+              this.tabpanelNodes.push(tabpanelNode);
+        
+              // support stopping rotation when any element receives focus in the tabpanel
+              tabpanelNode.addEventListener(
+                'focusin',
+                this.handleTabpanelFocusIn.bind(this)
+              );
+              tabpanelNode.addEventListener(
+                'focusout',
+                this.handleTabpanelFocusOut.bind(this)
+              );
+        
+              var imageLink = tabpanelNode.querySelector('.carousel-image a');
+        
+              if (imageLink) {
+                imageLink.addEventListener(
+                  'focus',
+                  this.handleImageLinkFocus.bind(this)
+                );
+                imageLink.addEventListener('blur', this.handleImageLinkBlur.bind(this));
+              }
+            } else {
+              this.tabpanelNodes.push(null);
+            }
+          }
+        
+          // Pause Button
+          if (this.pausePlayButtonNode) {
+            this.pausePlayButtonNode.addEventListener(
+              'click',
+              this.handlePausePlayButtonClick.bind(this)
+            );
+          }
+        
+          // Handle hover events
+          this.domNode.addEventListener('mouseover', this.handleMouseOver.bind(this));
+          this.domNode.addEventListener('mouseout', this.handleMouseOut.bind(this));
+        
+          // initialize behavior based on options
+        
+          this.enableOrDisableAutoRotation(options.norotate);
+          this.updatePlaying(!options.paused && !options.norotate);
+          this.setAccessibleStyling(options.moreaccessible);
+          this.rotateSlides();
+        };
+        
+        /* Public function to disable/enable rotation and if false, hide pause/play button*/
+        CarouselTablist.prototype.enableOrDisableAutoRotation = function (disable) {
+          this.isAutoRotationDisabled = disable;
+          this.pausePlayButtonNode.hidden = disable;
+        };
+        
+        /* Public function to update controls/caption styling */
+        CarouselTablist.prototype.setAccessibleStyling = function (accessible) {
+          if (accessible) {
+            this.domNode.classList.add('carousel-tablist-moreaccessible');
+          } else {
+            this.domNode.classList.remove('carousel-tablist-moreaccessible');
+          }
+        };
+        
+        CarouselTablist.prototype.hideTabpanel = function (index) {
+          var tabNode = this.tabNodes[index];
+          var panelNode = this.tabpanelNodes[index];
+        
+          tabNode.setAttribute('aria-selected', 'false');
+          tabNode.setAttribute('tabindex', '-1');
+        
+          if (panelNode) {
+            panelNode.classList.remove('active');
+          }
+        };
+        
+        CarouselTablist.prototype.showTabpanel = function (index, moveFocus) {
+          var tabNode = this.tabNodes[index];
+          var panelNode = this.tabpanelNodes[index];
+        
+          tabNode.setAttribute('aria-selected', 'true');
+          tabNode.removeAttribute('tabindex');
+        
+          if (panelNode) {
+            panelNode.classList.add('active');
+          }
+        
+          if (moveFocus) {
+            tabNode.focus();
+          }
+        };
+        
+        CarouselTablist.prototype.setSelectedTab = function (index, moveFocus) {
+          if (index === this.currentIndex) {
+            return;
+          }
+          this.currentIndex = index;
+        
+        
+          for (var i = 0; i < this.tabNodes.length; i++) {
+            this.hideTabpanel(i);
+          }
+        
+          this.showTabpanel(index, moveFocus);
+        };
+        
+        
+        CarouselTablist.prototype.setSelectedToPreviousTab = function (moveFocus) {
+          var nextIndex = this.currentIndex - 1;
+        
+          if (nextIndex < 0) {
+            nextIndex = this.tabNodes.length - 1;
+          }
+        
+          this.setSelectedTab(nextIndex, moveFocus);
+        };
+        
+        CarouselTablist.prototype.setSelectedToNextTab = function (moveFocus) {
+          var nextIndex = this.currentIndex + 1;
+        
+          if (nextIndex >= this.tabNodes.length) {
+            nextIndex = 0;
+          }
+        
+          this.setSelectedTab(nextIndex, moveFocus);
+        };
+        
+        CarouselTablist.prototype.rotateSlides = function () {
+          if (!this.isAutoRotationDisabled) {
+            if (
+              (!this.hasFocus && !this.hasHover && this.isPlayingEnabled) ||
+              this.hasUserActivatedPlay
+            ) {
+              this.setSelectedToNextTab(false);
+            }
+          }
+        
+          this.slideTimeout = setTimeout(
+            this.rotateSlides.bind(this),
+            this.timeInterval
+          );
+        };
+        
+        CarouselTablist.prototype.updatePlaying = function (play) {
+          this.isPlayingEnabled = play;
+        
+          if (play) {
+            this.pausePlayButtonNode.setAttribute('aria-label', this.pauseLabel);
+            this.pausePlayButtonNode.classList.remove('play');
+            this.pausePlayButtonNode.classList.add('pause');
+            this.liveRegionNode.setAttribute('aria-live', 'off');
+          } else {
+            this.pausePlayButtonNode.setAttribute('aria-label', this.playLabel);
+            this.pausePlayButtonNode.classList.remove('pause');
+
+            this.pausePlayButtonNode.classList.add('play');
+            this.liveRegionNode.setAttribute('aria-live', 'polite');
+          }
+        };
+        
+        /* Event Handlers */
+        
+        
+        CarouselTablist.prototype.handleImageLinkFocus = function () {
+          this.liveRegionNode.classList.add('focus');
+        };
+        
+        
+        CarouselTablist.prototype.handleImageLinkBlur = function () {
+          this.liveRegionNode.classList.remove('focus');
+        };
+        
+        CarouselTablist.prototype.handleMouseOver = function (event) {
+          if (!this.pausePlayButtonNode.contains(event.target)) {
+            this.hasHover = true;
+          }
+        };
+        
+        CarouselTablist.prototype.handleMouseOut = function () {
+          this.hasHover = false;
+        };
+        
+        /* EVENT HANDLERS */
+        
+        CarouselTablist.prototype.handlePausePlayButtonClick = function () {
+          this.hasUserActivatedPlay = !this.isPlayingEnabled;
+          this.updatePlaying(!this.isPlayingEnabled);
+        };
+        
+        /* Event Handlers for Tabs*/
+        
+        CarouselTablist.prototype.handleTabKeydown = function (event) {
+          var flag = false;
+        
+          switch (event.key) {
+            case 'ArrowRight':
+              this.setSelectedToNextTab(true);
+              flag = true;
+              break;
+        
+            case 'ArrowLeft':
+              this.setSelectedToPreviousTab(true);
+              flag = true;
+              break;
+        
+            case 'Home':
+              this.setSelectedTab(0, true);
+              flag = true;
+              break;
+        
+            case 'End':
+              this.setSelectedTab(this.tabNodes.length - 1, true);
+              flag = true;
+              break;
+        
+            default:
+              break;
+          }
+        
+          if (flag) {
+            event.stopPropagation();
+            event.preventDefault();
+          }
+        };
+        
+        CarouselTablist.prototype.handleTabClick = function (event) {
+          var index = this.tabNodes.indexOf(event.currentTarget);
+          this.setSelectedTab(index, true);
+        };
+        
+        CarouselTablist.prototype.handleTabFocus = function () {
+          this.tablistNode.classList.add('focus');
+          this.liveRegionNode.setAttribute('aria-live', 'polite');
+          this.hasFocus = true;
+        };
+        
+        CarouselTablist.prototype.handleTabBlur = function () {
+          this.tablistNode.classList.remove('focus');
+          if (this.playState) {
+            this.liveRegionNode.setAttribute('aria-live', 'off');
+          }
+        
+          this.hasFocus = false;
+        };
+        
+        /* Event Handlers for Tabpanels*/
+        
+        CarouselTablist.prototype.handleTabpanelFocusIn = function () {
+          this.hasFocus = true;
+        };
+        
+        CarouselTablist.prototype.handleTabpanelFocusOut = function () {
+          this.hasFocus = false;
+        };
+        
+        /* Initialize Carousel Tablists and options */
+        
+        window.addEventListener(
+          'load',
+          function () {
+            var carouselEls = document.querySelectorAll('.carousel-tablist');
+            var carousels = [];
+        
+            // set example behavior based on
+            // default setting of the checkboxes and the parameters in the URL
+            // update checkboxes based on any corresponding URL parameters
+            var checkboxes = document.querySelectorAll(
+              '.carousel-options input[type=checkbox]'
+            );
+            var urlParams = new URLSearchParams(location.search);
+            var carouselOptions = {};
+        
+            // initialize example features based on
+            // default setting of the checkboxes and the parameters in the URL
+            // update checkboxes based on any corresponding URL parameters
+            checkboxes.forEach(function (checkbox) {
+              var checked = checkbox.checked;
+        
+              if (urlParams.has(checkbox.value)) {
+                var urlParam = urlParams.get(checkbox.value);
+                if (typeof urlParam === 'string') {
+                  checked = urlParam === 'true';
+                  checkbox.checked = checked;
+                }
+              }
+        
+              carouselOptions[checkbox.value] = checkbox.checked;
+            });
+        
+            carouselEls.forEach(function (node) {
+              carousels.push(new CarouselTablist(node, carouselOptions));
+            });
+        
+            // add change event to checkboxes
+            checkboxes.forEach(function (checkbox) {
+              var updateEvent;
+              switch (checkbox.value) {
+                case 'moreaccessible':
+                  updateEvent = 'setAccessibleStyling';
+                  break;
+                case 'norotate':
+                  updateEvent = 'enableOrDisableAutoRotation';
+                  break;
+              }
+        
+              // update the carousel behavior and URL when a checkbox state changes
+              checkbox.addEventListener('change', function (event) {
+                urlParams.set(event.target.value, event.target.checked + '');
+                window.history.replaceState(
+                  null,
+                  '',
+                  window.location.pathname + '?' + urlParams
+                );
+        
+                if (updateEvent) {
+                  carousels.forEach(function (carousel) {
+                    carousel[updateEvent](event.target.checked);
+                  });
+                }
+              });
+            });
+          },
+          false
+        );
+        
+//--><!]]>
+</script></div>
+      
+  </div><div id="block-homeunderheronav">
+  
+    
+      
+            <div><nav class="menu menu--quick" role="navigation"><a class="menu__item" href="https://admission.rice.edu" target="_blank">ADMISSIONS</a>
+<a class="menu__item" href="https://financialaid.rice.edu" target="_blank">FINANCIAL AID</a>
+<a class="menu__item" href="https://registrar.rice.edu" target="_blank">REGISTRAR</a>
+<a class="menu__item" href="https://president.rice.edu" target="_blank">PRESIDENT</a>
+<a class="menu__item" href="https://provost.rice.edu" target="_blank">PROVOST</a>
+<a class="menu__item" href="https://research.rice.edu/" target="_blank">RESEARCH</a>
+</nav></div>
+      
+  </div><nav role="navigation" aria-labelledby="block-pagelinkcards-menu" id="block-pagelinkcards">
+            
+  <h2 class="visually-hidden" id="block-pagelinkcards-menu">Page Link Cards</h2>
+  
+
+        
+<div class="grid-5 grid@m">
+          			<a href="/academics" class="link-card link--inline col">
+        <div class="link__content">
+        	<h5 class="icon-arrow-right"><strong>Academics</strong></h5>
+        </div>
+    	</a>
+    			<a href="/research-centers-groups" class="link-card link--inline col">
+        <div class="link__content">
+        	<h5 class="icon-arrow-right"><strong>Centers and Institutes</strong></h5>
+        </div>
+    	</a>
+    			<a href="https://graduate.rice.edu/programsofstudy" class="link-card link--inline col">
+        <div class="link__content">
+        	<h5 class="icon-arrow-right"><strong>Graduate Programs</strong></h5>
+        </div>
+    	</a>
+    			<a href="/departments" class="link-card link--inline col">
+        <div class="link__content">
+        	<h5 class="icon-arrow-right"><strong>Majors, Minors and Programs</strong></h5>
+        </div>
+    	</a>
+    			<a href="https://dou.rice.edu/" class="link-card link--inline col">
+        <div class="link__content">
+        	<h5 class="icon-arrow-right"><strong>Dean of Undergraduates</strong></h5>
+        </div>
+    	</a>
+      
+</div>
+
+
+
+  </nav>
+<div id="block-homeresearchtakeover-4">
+  
+    
+      
+      <div>
+              <div>      
+      <div>
+              <div><style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+
+
+.menu--quick {
+    display: flex
+    flex-wrap: wrap;
+    padding: 1.25rem 1rem !important;
+    margin: 0 auto;
+    justify-content: center;
+    color: #fff;
+    font-size: .875rem;
+    line-height: 2;
+    background-color: #13133E;
+}
+
+#block-pagelinkcards-2 > div.grid-5 {
+    display: flex
+;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+
+.overlay.overlay--extraDark h1 {display: none;}
+.color-bg-gray-ultraLight {background-color: #13133E;}
+.hero__footer {padding: 40px 0 50px; text-align: center; color: #f3f3f3; background-color: #13133E;}
+.hero__footer h1 {font-family: 'MalloryBold'; font-size: clamp(3.5rem, 5vw, 2.75rem); color: #fff;}
+.hero__footer p {font-family: 'MalloryBook'; font-size: 1.35rem; line-height: 1.75rem;}
+.hero .overlay--extraDark {background: 0;}
+nav.breadcrumbs {display: none;}
+.hero .hero__footer p, .hero .hero__footer p a, .hero .hero__footer p em a {font-family: 'MalloryBook'; font-style: normal;}
+.hero__footer .p, .hero__footer form.webform-submission-form .description, .hero__footer p, .mh-10, form.webform-submission-form .hero__footer .description {margin-left: 0; margin-right: 0;}
+
+.reggie {font-family: 'MalloryBold';}
+
+.page-body__content img {margin-bottom: 2em;}
+p.research-quotes {font-size: 1.55rem; font-family: 'CopernicusMedium'; color: #0086ff; line-height: 1.25;}
+p.research-body {font-size: 1.25rem; line-height: 1.75rem;}
+p.research-body-blue-block {text-align: center; font-size: 1.5rem; padding-bottom: 0px; line-height: 1.2;}
+p.research-footer {
+    font-size: 1.5rem !important;
+    font-family: 'MalloryBook' !important;
+    color: #fff !important;
+    line-height: 1.75rem !important;
+}
+
+.page-body__content hr
+{display: block;
+    height: 1px;
+    border: 0;
+    border-top: 5px solid #000;
+margin: 0.5rem 2.5rem 2.5rem 0px;
+    padding: 0;
+    width: 30%;}
+
+
+.some-page-wrapper {
+  margin: 0;
+}
+
+.some-page-wrapper-blue-block {
+  margin: 0;
+ padding-bottom: 1rem;
+}
+
+.some-page-wrapper h2 {
+    font-family: 'MalloryBlack';
+    font-size: 2.35rem;
+    color: #13133E;
+}
+
+.some-page-wrapper-blue-block h2 {
+    font-family: 'MalloryBlack';
+    font-size: 3rem;
+    color: #0086ff;
+}
+
+
+.row-some-page-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.column-some-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 1;
+}
+
+.double-column-some-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 2;
+}
+
+.res2-some-page-wrapper {
+  margin: 0;
+}
+
+.res2-some-page-wrapper-blue-block {
+  margin: 0;
+ padding-bottom: 1rem;
+}
+
+.res2-some-page-wrapper h2 {
+    font-family: 'MalloryBlack';
+    font-size: 2.35rem;
+    color: #13133E;
+}
+
+.res2-some-page-wrapper-blue-block h2 {
+    font-family: 'MalloryBlack';
+    font-size: 3rem;
+    color: #0086ff;
+}
+
+
+.res2-row-some-page-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.res2-column-some-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 1;
+}
+
+.res2-double-column-some-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 2;
+}
+
+.res3-some-page-wrapper {
+  margin: 0;
+}
+
+.res3-some-page-wrapper-blue-block {
+  margin: 0;
+ padding-bottom: 1rem;
+}
+
+.res3-some-page-wrapper h2 {
+    font-family: 'MalloryBlack';
+    font-size: 2.35rem;
+    color: #13133E;
+}
+
+.res3-some-page-wrapper-blue-block h2 {
+    font-family: 'MalloryBlack';
+    font-size: 3rem;
+    color: #0086ff;
+}
+
+
+.res3-row-some-page-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.res3-column-some-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 1;
+}
+
+.res3-double-column-some-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 2;
+}
+
+.blue-column {border-right: 1px solid #000; padding-right: 40px;}
+.blue-column-blue-block {border-right: none; padding-right: 40px;}
+
+
+
+.green-column {padding-left: 40px;}
+
+.dkblue-column {border-radius: 20px; background-color: #13133E; color: #fff;}
+.dkblue-column-internal {padding: 40px;}
+.dkblue-column-internal a {
+    color: #4D9AD4 !important;
+    line-height: normal !important;
+    text-decoration: underline !important;
+    text-decoration-style: dotted !important;
+    text-decoration-color: #4D9AD4!important;
+    text-decoration-thickness: 0.1em !important;
+    text-decoration-skip-ink: auto !important;
+    text-underline-offset: 1.5px !important;
+    display: inline;
+}
+
+
+.dkblue-column-internal a:hover {
+    color: #697E2F !important;
+    text-decoration-style: solid !important;
+    text-decoration-color: #697E2F !important;
+    text-decoration-thickness: 0.1em !important;
+    text-decoration-skip-ink: auto !important;
+    text-underline-offset: 1.5px !important;
+}
+
+.grid-mw--1080 {max-width: 1200px; margin: 0 auto;}
+.page-body__content {padding: 40px 0 40px;}
+
+h2.blue-block-blue {
+    font-family: 'CopernicusBold';
+    text-align: center;
+}
+
+.blue-block-white {color: #fff;}
+p.blue-block-small {
+    font-family: 'MalloryBold';
+    font-size: 1.65rem;
+    text-align: center;
+color: #0086ff;
+ line-height: 1.25;
+}
+
+
+.rich-blue-column {
+    border-radius: 20px;
+    background-color: #0A509E;
+    color: #fff;
+    padding: 0px;
+ 
+  position: relative;
+  padding-bottom: 2rem;
+}
+
+
+
+.innovation-rich-blue-block-header {
+    font-family: CopernicusBold,serif !important;
+    font-size: 2rem !important;
+    color: #fff !important;
+    text-align: center !important;
+    padding: 2rem 2rem 1rem 2rem !important;
+}
+
+h2.news-title {
+    font-family: 'MalloryBlack';
+    font-size: 2.75rem;
+    color: #0086ff;
+text-align: center;
+}
+
+.research-border-top {border-top: 2px solid #000;}
+
+    .responsive-button {
+      background-color: #0A509E; /* Normal blue */
+      color: white;
+      padding: 12px 24px;
+      font-size: 1.25rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      width: 100%;
+      max-width: 200px;
+      display: block;
+      text-align: center;
+      margin: 0 0 20px 0; /* Remove horizontal centering */
+    font-family: MalloryBold, sans-serif;
+    }
+
+    .responsive-button:hover {
+      background-color: #44474F; /* Darker blue on hover */
+    }
+
+    .responsive-button:active {
+      background-color: #13133E; /* Even darker blue on press */
+    }
+
+@media (max-width: 64em) {
+.res2-row-some-page-wrapper {flex-direction: column;}
+.res3-row-some-page-wrapper {flex-direction: column;}
+.res3-column-some-page-wrapper img {
+    margin-top: 2rem !important;
+}
+.hero__footer h1 {
+    font-size: clamp(2.5rem, 5vw, 2.75rem);
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+line-height: 1;
+}
+
+.hero__footer .p, .hero__footer{
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+p.research-quotes {
+    font-size: 1.5rem;}
+
+.blue-column {
+    border-right: 0;
+    padding-right: 0;
+}
+
+.green-column {
+    padding-left: 0;
+}
+
+
+
+.blue-column-blue-block {
+    padding-right: 0px;
+margin-bottom: 1rem;
+}
+
+.page-body__content {
+    padding: 20px 0;
+}
+
+p.research-footer {
+    font-size: 1.75rem !important;
+    line-height: 2rem !important;
+}
+
+p.research-body-blue-block {
+    font-size: 1.25rem;
+}
+
+p.research-body {font-size: 1.125rem; line-height: 1.5rem;}
+
+.some-page-wrapper-blue-block h2 {
+    font-size: 2.25rem;
+}
+
+.some-page-wrapper h2 {
+    font-size: 2.5rem;
+}
+
+.hero__footer p {
+    font-size: 1.125rem;
+}
+
+.innovation-rich-blue-block-header {
+    font-size: 1.5rem !important;
+}
+
+.some-page-wrapper h2 {font-size: 2.25rem;}
+h2.news-title {font-size: 2.25rem; line-height: 1;}
+
+.research-border-top {border: none;}
+
+}
+
+
+iframe {margin-bottom: 2em;}
+
+
+    @media (max-width: 600px) {
+      .responsive-button {
+        font-size: 14px;
+        padding: 10px 20px;
+      }
+    }
+
+/*--><!]]>*/
+</style></div>
+              <div><div class="color-bg-gray-ultraLight">
+<div class="grid-mw--1200 hero__footer">
+<h2 class="rice-research-header">Rice Research</h2>
+
+<p class="rice-research-subhead"><strong>Advancing Discovery and Innovation</strong></p>
+
+<p>Climate change. Water pollution. Increasing economic and social disparities. Rising rates of cancer and other diseases. The world is facing unprecedented challenges when it comes to human health and prosperity. At Rice, we are at the forefront of research aimed at advancing solutions to these fundamental problems.</p>
+</div>
+</div>
+<style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+h2.rice-research-header {
+  font-family: 'MalloryBlack';
+    font-size: 3rem;
+    color: #fff;
+margin-bottom: 1rem;
+}
+
+p.rice-research-subhead {
+    color: #4D9AD4;
+    font-size: 1.65rem;
+    margin-bottom: 1rem;
+    font-family: MalloryBold;
+}
+
+/*--><!]]>*/
+</style></div>
+              <div><div class="grid-mw--1080 ph@m-5">
+<div class="page-body__content">
+<div class="res2-some-page-wrapper">
+<div class="res2-row-some-page-wrapper">
+<div class="res2-column-some-page-wrapper">
+<div class="blue-column"><img alt="Hand holding a small white pill with text reading 'Could this be the future of pancreatic cancer treatment?'" class="image-responsive lazyload" style="border: #000 1px solid;" data-src="/sites/g/files/bxs2566/files/2025-04/rice-mag-research-image.webp" /></div>
+</div>
+
+<div class="res2-column-some-page-wrapper">
+<div class="green-column">
+<h2 style="color: #13133E;">SPECIAL RESEARCH EDITION</h2>
+<!--<img alt="Research Image" class="image-responsive" src="https://magazine.rice.edu/sites/g/files/bxs4576/files/2022-04/rice-magazine-logo-65px.png" />-->
+
+<p class="research-body">Research isn’t just a key driver of our mission — it’s the heartbeat of our contribution to society’s progress. From groundbreaking medical discoveries to innovative engineering solutions, the research and scholarship performed by our talented faculty, postdoctoral fellows and students transforms lives, strengthens our nation’s competitiveness and addresses global challenges.</p>
+<a class="responsive-button" href="https://magazine.rice.edu/" target="_blank">Read Rice Magazine<span class="sr-only">(opens in a new window)</span></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+              <div><div class="res3-inst-container-blue">
+<section class="res3-container"><div class="res3-content"><!-- Left Column -->
+<div class="res3-left-column">
+<h2>Advancing Discovery Through Interdisciplinary Research</h2>
+
+<p>Rice University has focused on key areas of research, showcased through its interdisciplinary institutes and centers. These efforts drive progress in nanoscale science, computing, quantum studies, and collaborative research across biology, chemistry, and engineering. Together, they support excellent education, strengthen research facilities, foster collaboration, and help share scientific knowledge with students and the wider community.</p>
+</div>
+<!-- Right Column -->
+
+<div class="res3-right-column">
+
+  <a href="https://research.rice.edu" target="_blank" class="res3-button-link">Office of Research<span class="sr-only">(opens in a new window)</span></a>
+  <a href="https://innovation.rice.edu" target="_blank" class="res3-button-link">Office of Innovation<span class="sr-only">(opens in a new window)</span></a>
+  <a href="https://research.rice.edu/research-institutes-and-centers" target="_blank" class="res3-button-link">Research Institutes and Centers<span class="sr-only">(opens in a new window)</span></a>
+  <a href="https://research.rice.edu/r3" target="_blank" class="res3-button-link">R3 Magazine<span class="sr-only">(opens in a new window)</span></a>
+
+
+</div>
+
+</div>
+<style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+/* Containers */
+
+.res3-inst-container-blue {
+    margin: 0 auto;
+    max-width: 100%;
+    padding: 0;
+    background-color:  #0A509E;
+}
+
+.res3-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Two-column layout */
+.res3-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Left Column */
+.res3-left-column {
+  flex: 1;
+  min-width: 70%;
+}
+
+.res3-left-column h2 {
+    font-family: 'MalloryBlack';
+    font-size: 2.35rem;
+    color: #fff;
+    margin-bottom: 1.5rem;
+}
+
+.res3-left-column p {
+  font-size: 1.125rem;
+  line-height: 1.6;
+color: #f0f1f3;
+}
+
+/* Right Column */
+.res3-right-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 280px;
+}
+
+    .res3-button-link {
+display: inline-block;
+    background: none;
+    border: 2px solid white;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    color: white;
+    border-radius: 4px;
+
+
+      text-decoration: none;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+
+    /* ADDITIONS for accessibility */
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black */
+    backdrop-filter: blur(2px); /* Optional: softens the background for legibility */
+}
+
+    .res3-button-link:hover {
+    background-color: rgba(255, 255, 255, 0.15); /* Subtle light hover for contrast */
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+    }
+
+    @media (max-width: 600px) {
+      .res3-button-link {
+        width: 100%;
+        display: block;
+        margin: 0.5rem auto;
+      }
+    }
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .res3-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .res3-right-column {
+    align-items: center;
+  }
+}
+
+/*--><!]]>*/
+</style></section></div></div>
+              <div><div class="res2-news-container-gray">
+  <div class="res2-container">
+    <div class="res2-title">
+      <h2>
+        TOP RESEARCH FINDINGS<!--<span class="res2-bg">FEATURED RICE NEWS</span>-->
+      </h2>
+    </div>
+
+    <div class="res2-cards">
+      <div id="card-1" class="res2-card">
+        <img alt="" class="lazyload" data-src="https://news.rice.edu/sites/g/files/bxs2656/files/2023-12/230630_untitled_fitlow_185_775.jpg" /><div class="res2-card-body">
+          <div class="res2-text-date">
+            <h3 class="tag blue">Cancer Research</h3>
+          </div>
+
+          <div class="res2-line"> </div>
+
+          <p class="res2-text">
+            <a href="https://news.rice.edu/news/2023/molecular-jackhammers-good-vibrations-eradicate-cancer-cells" rel="noopener" target="_blank">Molecular jackhammers’ ‘good vibrations’ eradicate cancer
+              cells</a>
+          </p>
+        </div>
+      </div>
+
+      <div id="card-2" class="res2-card">
+        <img alt="" class="lazyload" data-src="https://news.rice.edu/sites/g/files/bxs2656/files/2025-04/featured250326_coastal_blue_carbon_project_gustavo-41_copy.jpg" /><div class="res2-card-body">
+          <div class="res2-text-date">
+           <h3 class="tag blue">SUSTAINABLE FUTURES</h3>
+          </div>
+
+          <div class="res2-line"> </div>
+
+          <p class="res2-text">
+            <a href="https://news.rice.edu/news/2025/blue-carbon-project-will-create-living-shoreline-protect-coastal-ecosystems-galveston-bay" rel="noopener" target="_blank">Blue carbon project will create a living shoreline to protect
+              coastal ecosystems in Galveston Bay</a>
+          </p>
+        </div>
+      </div>
+
+      <div id="card-3" class="res2-card">
+        <img alt="" class="lazyload" data-src="https://news.rice.edu/sites/g/files/bxs2656/files/2024-11/66529545_l_normal_none.jpg" /><div class="res2-card-body">
+          <div class="res2-text-date">
+           <h3 class="tag blue">ENERGY</h3>
+          </div>
+
+          <div class="res2-line"> </div>
+
+          <p class="res2-text">
+            <a href="https://news.rice.edu/news/2024/game-changer-lithium-extraction-researchers-develop-novel-electrochemical-reactor" rel="noopener" target="_blank">‘Game changer’ in lithium extraction: Researchers develop novel
+              electrochemical reactor</a>
+          </p>
+        </div>
+      </div>
+
+      <div id="card-4" class="res2-card">
+        <img alt="" class="lazyload" data-src="https://news.rice.edu/sites/g/files/bxs2656/files/2024-04/robinson_bart_1.jpg" /><div class="res2-card-body">
+          <div class="res2-text-date">
+            <h3 class="tag blue">HEALTH INNOVATIONS</h3>
+          </div>
+
+          <div class="res2-line"> </div>
+
+          <p class="res2-text">
+            <a href="https://news.rice.edu/news/2024/rice-team-demonstrates-miniature-brain-stimulator-humans" rel="noopener" target="_blank">Rice team demonstrates miniature brain stimulator in humans</a>
+          </p>
+        </div>
+      </div>
+
+      <div id="card-5" class="res2-card">
+        <img alt="" class="lazyload" data-src="https://news.rice.edu/sites/g/files/bxs2656/files/2024-08/flooding_1.jpg" /><div class="res2-card-body">
+          <div class="res2-text-date">
+           <h3 class="tag blue">ARTIFICIAL INTELLIGENCE</h3>
+          </div>
+
+          <div class="res2-line"> </div>
+
+          <p class="res2-text">
+            <a href="https://news.rice.edu/news/2024/rice-engineers-develop-ai-system-real-time-sensing-flooded-roads" rel="noopener" target="_blank">Rice engineers develop AI system for real-time sensing of flooded
+              roads</a>
+          </p>
+        </div>
+      </div>
+
+      <div id="card-6" class="res2-card">
+        <img alt="" class="lazyload" data-src="https://news.rice.edu/sites/g/files/bxs2656/files/2025-02/featured_ev.jpg" /><div class="res2-card-body">
+          <div class="res2-text-date">
+            <h3 class="tag blue">BUILD THRIVING URBAN COMMUNITIES</h3>
+          </div>
+          <div class="res2-line"> </div>
+          <p class="res2-text">
+            <a href="https://news.rice.edu/news/2025/rethinking-equity-electric-vehicle-infrastructure" rel="noopener" target="_blank">Rethinking equity in electric vehicle infrastructure</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+
+  .res2-news-container-gray {
+    margin: 0 auto;
+    max-width: 100%;
+    padding: 0;
+    background-color: #f0f1f3;
+  }
+
+  .res2-container {
+    margin: 0 auto;
+    max-width: 1300px;
+    padding: 100px 20px;
+    padding-top: 100px;
+  }
+
+  .res2-title {
+    margin-bottom: 50px;
+  }
+
+  .res2-title h2 {
+    position: relative;
+    font-size: 2.35rem;
+    color: #13133e;
+    font-family: "MalloryBlack", sans-serif;
+  }
+
+  .res2-title h2 .res2-bg {
+    font-family: "MalloryBold", sans-serif;
+    position: absolute;
+    left: -6px;
+    top: 5px;
+    color: transparent;
+    font-size: 5rem;
+    font-weight: 900;
+    opacity: 0.1;
+    line-height: 0;
+    -webkit-text-stroke: 1px #000;
+    -webkit-user-select: none;
+  }
+
+  .res2-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 30px;
+  }
+
+  .res2-card {
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+  }
+
+  .res2-card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .res2-card-body {
+    background-color: #fff;
+    padding: 20px;
+  }
+
+  .res2-card-body .res2-text-date {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 0;
+    line-height: 1.7;
+  }
+
+  .res2-card-body .res2-text-date h3{
+    font-size: 14px;
+    color: #fff;
+    margin-bottom: 0;
+    line-height: 1.7;
+  }
+
+  .res2-line {
+    height: 1px;
+    width: 100%;
+    background-color: #999;
+    margin-bottom: 20px;
+  }
+
+  .res2-card-body .res2-text {
+    color: #000;
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.35rem;
+  }
+
+  .res2-card-body .res2-text a {
+    color: #3455db;
+    line-height: normal !important;
+    text-decoration-style: dotted;
+    text-decoration-color: #00205b;
+    text-decoration-thickness: 0.1em;
+    text-decoration-skip-ink: auto;
+    text-underline-offset: 1.5px;
+    display: inline;
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+
+  .res2-card-body .res2-text a:hover {
+    color: #697e2f;
+    text-decoration-style: solid;
+    text-decoration-color: #697e2f;
+    text-decoration-thickness: 0.1em;
+    text-decoration-skip-ink: auto;
+    text-underline-offset: 1.5px;
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+
+  @media screen and (max-width: 900px) {
+    .res2-cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .res2-container {
+      padding: 50px 20px;
+      padding-top: 80px;
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .res2-cards {
+      grid-template-columns: 1fr;
+    }
+
+    .res2-container {
+      padding: 30px 20px;
+    }
+
+    .res2-title {
+      margin-bottom: 30px;
+    }
+
+    .res2-title h3 .res2-bg {
+      display: none;
+    }
+  }
+
+  .tag {
+    font-family: "MalloryBold";
+    display: inline-flex;
+    padding: 0.25rem 1rem;
+    border-radius: 5px 5px 0 0;
+    background-color: #ef2f2f;
+    color: white;
+    align-items: center;
+    margin: 0 3px 0 0;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    &.blue {
+      background-color: #0a509e;
+    }
+    &.purple {
+      background-color: #9b0fff;
+    }
+    &.pink {
+      background-color: #db2768;
+    }
+    &.green {
+      background-color: #005b50;
+    }
+    &:last-child:not(:first-child) {
+      margin: 0 0 0 3px;
+    }
+    &:first-child:not(:last-child) {
+      margin: 0 3px 0 0;
+    }
+    .tag-exit {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 6px;
+      border: 0;
+      border-radius: 50%;
+      width: 25px;
+      height: 25px;
+      background-color: rgba(0, 0, 0, 0);
+      transition: background-color 0.2s ease;
+      outline: 0;
+      padding: 0;
+      cursor: pointer;
+      i {
+        color: white;
+        font-size: 14px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+      }
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.35);
+      }
+      &:active {
+        transition: 0;
+        background-color: rgba(0, 0, 0, 0.55);
+      }
+    }
+  }
+
+/*--><!]]>*/
+</style><script>
+<!--//--><![CDATA[// ><!--
+
+  var $ = jQuery;
+  const data = [
+  {
+    "category": "Cancer Research",
+    "list": [
+      {
+        "title": "Molecular jackhammers’ ‘good vibrations’ eradicate cancer cells",
+        "link": "https://news.rice.edu/news/2023/molecular-jackhammers-good-vibrations-eradicate-cancer-cells",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2023-12/230630_untitled_fitlow_185_775.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Cancer-fighting implant shows promise in treating melanoma, pancreatic and colorectal tumors",
+        "link": "https://news.rice.edu/news/2025/cancer-fighting-implant-shows-promise-treating-melanoma-pancreatic-and-colorectal-tumors",
+        "image": "https://news.rice.edu//sites/g/files/bxs2656/files/2025-04/00bart_3.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "‘Pushing the boundaries of radiation treatment’: Breakthrough in pancreatic cancer therapy advances to clinical trials",
+        "link": "https://news.rice.edu/news/2025/pushing-boundaries-radiation-treatment-breakthrough-pancreatic-cancer-therapy-advances",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-01/12000_james_tour_photo_by_brandon_martinrice_university_copy_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "‘Rice-led study finds focused ultrasound therapy improves cancer treatment",
+        "link": "https://news.rice.edu/news/2025/rice-led-study-finds-focused-ultrasound-therapy-improves-cancer-treatment",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-02/00bart_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "‘Rice bioengineers develop lotus leaf-inspired system to advance study of cancer cell clusters",
+        "link": "https://news.rice.edu/news/2024/rice-bioengineers-develop-lotus-leaf-inspired-system-advance-study-cancer-cell-clusters",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-08/lotus_bart_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "‘Rice study unlocks breakthrough for breast cancer bone metastases",
+        "link": "https://news.rice.edu/news/2024/rice-study-unlocks-breakthrough-breast-cancer-bone-metastases",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-01/bart_bone_0.jpg",
+        "image_alt": ""
+      }
+    ]
+  },
+  {
+    "category": "Sustainable Futures",
+    "list": [
+      {
+        "title": "Rice researchers bioengineer mussel-inspired sticky microorganisms to help break down plastic waste",
+        "link": "https://news.rice.edu/news/2024/rice-researchers-bioengineer-mussel-inspired-sticky-microorganisms-help-break-down",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-10/540_mussel_illo_rn_han_xiao3_copy.png",
+        "image_alt": ""
+      },
+      {
+        "title": "Blue carbon project will create a living shoreline to protect coastal ecosystems in Galveston Bay",
+        "link": "https://news.rice.edu/news/2025/blue-carbon-project-will-create-living-shoreline-protect-coastal-ecosystems-galveston-bay",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-04/featured250326_coastal_blue_carbon_project_gustavo-41_copy.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice researchers unveil ‘surprising’ breakthrough in carbon nanotube recycling, paving way for sustainable materials",
+        "link": "https://news.rice.edu/news/2025/rice-researchers-unveil-surprising-breakthrough-carbon-nanotube-recycling-paving-way",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-01/featured_matteo_fitlow_0066_copy.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice researchers find dialysis ‘astonishingly effective’ for treating wastewater",
+        "link": "https://news.rice.edu/news/2025/rice-researchers-find-dialysis-astonishingly-effective-treating-wastewater",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-01/featured250108_menachem_elimelech_paper_in_nature_water_gustavo-3_copy_2.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "New synthesis strategy could speed up PFAS decontamination",
+        "link": "https://news.rice.edu/news/2024/new-synthesis-strategy-could-speed-pfas-decontamination",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-09/00cof_verduzco_bart.jpg",
+        "image_alt": ""
+      }
+    ]
+  },
+  {
+    "category": "Energy",
+    "list": [
+      {
+        "title": "Energy-efficient power amplifier could speed up wireless networks for 5G and beyond, cut energy use",
+        "link": "https://news.rice.edu/news/2025/energy-efficient-power-amplifier-could-speed-wireless-networks-5g-and-beyond-cut-energy",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-03/00bart_10.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice researchers develop efficient lithium extraction method, setting stage for sustainable EV battery supply chains",
+        "link": "https://news.rice.edu/news/2025/rice-researchers-develop-efficient-lithium-extraction-method-setting-stage-sustainable-ev",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-02/horizontal_250108_menachem_elimelech_paper_in_nature_water_gustavo-9_copy_2.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "‘Game changer’ in lithium extraction: Researchers develop novel electrochemical reactor",
+        "link": "https://news.rice.edu/news/2024/game-changer-lithium-extraction-researchers-develop-novel-electrochemical-reactor",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-11/66529545_l_normal_none.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Reactor developed at Rice could make direct air capture more energy efficient",
+        "link": "https://news.rice.edu/news/2024/reactor-developed-rice-could-make-direct-air-capture-more-energy-efficient",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-10/00_bart_wang_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice lab achieves major gains in perovskite solar cell stability",
+        "link": "https://news.rice.edu/news/2024/rice-lab-achieves-major-gains-perovskite-solar-cell-stability",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-06/bart_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice and ExxonMobil collaborate to advance global sustainable energy research",
+        "link": "https://news.rice.edu/news/2025/rice-and-exxonmobil-collaborate-advance-global-sustainable-energy-research",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-04/featured_21378475_m_0.jpeg",
+        "image_alt": ""
+      }
+    ]
+  },
+  {
+    "category": "Health Innovations",
+    "list": [
+      {
+        "title": "Rice team demonstrates miniature brain stimulator in humans",
+        "link": "https://news.rice.edu/news/2024/rice-team-demonstrates-miniature-brain-stimulator-humans",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-04/robinson_bart_1.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Study unlocks potential breakthrough in Type 1 diabetes treatment",
+        "link": "https://news.rice.edu/news/2023/study-unlocks-potential-breakthrough-type-1-diabetes-treatment",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2023-04/230310_veiseh_kim_775_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice’s Biotech Launch Pad to lead commercialization of bioelectrical implant treatment for obesity, Type 2 diabetes",
+        "link": "https://news.rice.edu/news/2024/rices-biotech-launch-pad-lead-commercialization-bioelectrical-implant-treatment-obesity",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-10/00_arpa-h_bart_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Researchers make breakthrough in fight against COVID-19",
+        "link": "https://news.rice.edu/news/2024/researchers-make-breakthrough-fight-against-covid-19",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-08/covid.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice students develop low-cost vibrotactile glove to help treat Parkinson’s disease",
+        "link": "https://news.rice.edu/news/2025/rice-students-develop-low-cost-vibrotactile-glove-help-treat-parkinsons-disease",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-04/featured_kinnections_gustavo-19.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice engineer develops new security protocol to protect miniaturized wireless medical implants from cyberthreats",
+        "link": "https://news.rice.edu/news/2025/rice-engineer-develops-new-security-protocol-protect-miniaturized-wireless-medical",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-03/00bart_7.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "New molecule-creation method a ‘powerful tool’ to accelerate drug synthesis and discovery",
+        "link": "https://news.rice.edu/news/2024/new-molecule-creation-method-powerful-tool-accelerate-drug-synthesis-and-discovery",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-12/featured_renata.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Researchers develop minimally invasive neural interface in revolutionary study",
+        "link": "https://news.rice.edu/news/2024/researchers-develop-minimally-invasive-neural-interface-revolutionary-study",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-11/775_208a41e7-27d1-48a9-9247-40eab2741be7_1_105_c_1_copy.jpeg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice engineers’ probe could help advance treatment for spinal cord disease, injury",
+        "link": "https://news.rice.edu/news/2024/rice-engineers-probe-could-help-advance-treatment-spinal-cord-disease-injury",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-07/240520_cell_fitlow_0536_bart_0.jpg",
+        "image_alt": ""
+      }
+    ]
+  },
+  {
+    "category": "Artificial Intelligence",
+    "list": [
+      {
+        "title": "Rice research could make weird AI images a thing of the past",
+        "link": "https://news.rice.edu/news/2024/rice-research-could-make-weird-ai-images-thing-past",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-09/001_cvpr_bart.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Breaking MAD: Generative AI could break the internet",
+        "link": "https://news.rice.edu/news/2024/breaking-mad-generative-ai-could-break-internet",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-07/mad_bart_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice engineers develop AI system for real-time sensing of flooded roads",
+        "link": "https://news.rice.edu/news/2024/rice-engineers-develop-ai-system-real-time-sensing-flooded-roads",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-08/flooding_1.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice computer scientists develop solutions for making AI models more efficient and customizable",
+        "link": "https://news.rice.edu/news/2025/rice-computer-scientists-develop-solutions-making-ai-models-more-efficient-and",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-02/00bart-anshu_1.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "How Rice is using generative AI to enhance research security, saving hundreds of expert hours each week",
+        "link": "https://news.rice.edu/news/2025/how-rice-using-generative-ai-enhance-research-security-saving-hundreds-expert-hours-each",
+        "image": "https://news.rice.edu//sites/g/files/bxs2656/files/2024-05/gettyimages-1295900106-sciencetechaicomputer.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice launches AI venture accelerator to fuel industry innovation in collaboration with Google Public Sector",
+        "link": "https://news.rice.edu/news/2025/rice-launches-ai-venture-accelerator-fuel-industry-innovation-collaboration-google-public",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-03/148672343_m.jpeg",
+        "image_alt": ""
+      }
+    ]
+  },
+  {
+    "category": "Build thriving urban communities",
+    "list": [
+      {
+        "title": "Rethinking equity in electric vehicle infrastructure",
+        "link": "https://news.rice.edu/news/2025/rethinking-equity-electric-vehicle-infrastructure",
+        "image": "/sites/g/files/bxs2656/files/2025-02/featured_ev.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Two-thirds of Houstonians struggle to achieve financial stability according to Kinder Institute study",
+        "link": "https://news.rice.edu/news/2025/two-thirds-houstonians-struggle-achieve-financial-stability-according-kinder-institute",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2025-01/164024543_l.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Kinder Institute report: Houston area pre-K programs boost early elementary success",
+        "link": "https://news.rice.edu/news/2024/kinder-institute-report-houston-area-pre-k-programs-boost-early-elementary-success",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-11/129072507_l_normal_none_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Rice-led research will leverage responsible AI to enhance coastal communities’ severe storm response",
+        "link": "https://news.rice.edu/news/2024/rice-led-research-will-leverage-responsible-ai-enhance-coastal-communities-severe-storm",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-10/00_jp_bart_0.jpg",
+        "image_alt": ""
+      },
+      {
+        "title": "Study: Individuals in storm-ravaged communities may be less likely to accept support over time — even when they need it",
+        "link": "https://news.rice.edu/news/2024/study-individuals-storm-ravaged-communities-may-be-less-likely-accept-support-over-time",
+        "image": "https://news.rice.edu/sites/g/files/bxs2656/files/2024-10/20170906_bear_creek_flood_drone_harvey_martin_4_1.jpg",
+        "image_alt": ""
+      }
+    ]
+  }
+];
+
+  $.each(data, function (i) {
+    var $card = $(`#card-${i + 1}`);
+    const randomIndex = Math.floor(Math.random() * data[i].list.length);
+    $card.children("img").attr("src", data[i].list[randomIndex].image);
+    $card.children("img").attr("alt", data[i].list[randomIndex].image_alt);
+    $card.find("a").attr("href", data[i].list[randomIndex].link);
+    $card.find("a").text(data[i].list[randomIndex].title);
+  });
+
+//--><!]]>
+</script></div>
+              <div><div class="grid-mw--1080 ph@m-5">
+<div class="page-body__content">
+<h2 class="video-header">WHERE OUR RESEARCH DOLLARS GO</h2>
+
+<p style="font-size: 1.35rem;">Rice’s research funding fosters an ecosystem of discovery by supporting direct research costs, graduate student research, and indirect research expenses.</p>
+
+<div class="masonry-grid">
+<div class="masonry-item">
+<h3 class="masonry-header">Research Project Staffing Costs</h3>
+<img alt="Two researchers work in a lab while a student with a red bag walks past." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-1.webp" /><p>Salaries, wages and benefits for researchers, staff and postdocs working on a research project</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">Student Summer Stipends</h3>
+<img alt="Researcher in a red jacket observes and takes notes next to a tree outdoors." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-2.webp" /><p>Stipends for graduate students and undergraduate students with summer research positions working on a research project</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">Research Equipment &amp; Supplies</h3>
+<img alt="Laboratory equipment including a microscope, petri dishes, a notepad, and a computer screen displaying an owl graphic." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-3.webp" /><p>Lab equipment and research supplies specific to a research project</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">Research &amp; Conference Travel</h3>
+<img alt="Presenter speaking to an audience with a bar graph on screen and an airplane graphic above." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-4.webp" /><p>Any travel costs for doing research and also travel to present project findings at conferences</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">SUPPORTING GRADUATE STUDENT RESEARCH</h3>
+<img alt="Two scientists in lab coats and gloves discuss research in a hallway." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-5.webp" /><p>Did you know that Rice’s graduate and undergraduate student populations are almost equal?</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">Facility Operating Costs</h3>
+<img alt="Building infrastructure graphic showing electricity, heating, and cooling systems." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-6.webp" /><p>Utilities, heating and cooling, operations and maintenance expenses for the building...</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">Research Data &amp; Computing Infrastructure</h3>
+<img alt="Stack of books next to a server rack symbolizing research libraries and data storage." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-7.webp" /><p>Libraries, databases, and computing and data infrastructure integral to doing research</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">Administrative Salaries &amp; Expenses</h3>
+<img alt="Administrator working on a computer with spreadsheets and database files shown above." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-8.webp" /><p>General expenses and salaries for department, central office and research administrators</p>
+</div>
+
+<div class="masonry-item">
+<h3 class="masonry-header">Compliance &amp; Safety Costs</h3>
+<img alt="Two safety officers in protective suits with gloves, goggles, masks, and boots illustrated." class="image-responsive lazyload" data-src="/sites/g/files/bxs2566/files/2025-04/elena-lacey-rice-spot-9.webp" /><p>General expenses, equipment and salaries for compliance and safety</p>
+</div>
+</div>
+
+<p style="margin-top: 2rem;">Read the full story on <a href="https://magazine.rice.edu/spring-2025/where-our-research-dollars-go" rel="noopener" target="_blank">magazine.rice.edu<span class="sr-only">(opens in a new window)</span></a>.</p>
+</div>
+</div>
+<style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+h2.video-header {
+    font-family: 'MalloryBlack';
+    font-size: 2.35rem;
+    color: #13133E;
+}
+
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 16px;
+  padding: 0px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.masonry-item {
+  background: white;
+
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  break-inside: avoid;
+}
+
+.masonry-header {
+  background-color: #0A509E;
+  color: white;
+  padding: 12px;
+    font-size: .9rem;
+    text-align: center;
+    font-family: 'MalloryBold', sans-serif;
+}
+
+h3.masonry-header{
+  background-color: #0A509E;
+  color: white;
+  padding: 12px;
+    font-size: .9rem;
+    text-align: center;
+    font-family: 'MalloryBold', sans-serif;
+    text-transform: uppercase;
+}
+
+.masonry-item img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.masonry-item p {
+    padding: 10px 20px;
+    margin: 0;
+    font-size: .875rem;
+    color: #333;
+}
+
+.page-body__content img {
+    margin-bottom: 0;
+}
+
+/* Tablet (≤ 768px) */
+@media screen and (max-width: 768px) {
+  .masonry-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile (≤ 480px) */
+@media screen and (max-width: 480px) {
+  .masonry-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*--><!]]>*/
+</style></div>
+              <div><div class="res2-background" style="background-color: #f0f1f3;">
+<div class="grid-mw--1080 ph@m-5">
+<div class="page-body__content">
+<div class="rr3-mag-container">
+<div class="rr3-mag-left-column">
+<h2>RICE RESEARCH REVIEW (R3)</h2>
+
+<p class="research-body">At Rice University, research isn’t just what we do — it’s how we shape a better world. For over a century, our commitment to solving global challenges has fueled bold discoveries and real-world impact. Now, this spirit of innovation and service is celebrated in our new biannual publication.</p>
+<a class="responsive-button" href="https://research.rice.edu/r3" target="_blank">Read the Inaugural Edition</a></div>
+
+<div class="rr3-mag-right-column"><img alt="" class="image-responsive lazyload" role="presentation" data-src="/sites/g/files/bxs2566/files/2025-05/r3-book-cover.webp" /></div>
+</div>
+</div>
+</div>
+<style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+.rr3-mag-container {
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+
+    }
+
+.rr3-mag-left-column h2 {
+    font-family: 'MalloryBlack';
+    font-size: 2.35rem;
+    color: #13133E;
+}
+    .rr3-mag-left-column {
+      flex: 0 0 80%;
+
+      padding: 20px;
+    }
+
+    .rr3-mag-right-column {
+      flex: 0 0 20%;
+
+      padding: 20px;
+    }
+
+.rr3-mag-right-column img {border: 1px solid #7C7E7F;}
+
+    @media (max-width: 768px) {
+      .rr3-mag-left-column, .rr3-mag-right-column {
+        flex: 0 0 100%;
+      }
+    }
+
+/*--><!]]>*/
+</style></div>
+</div>
+              <div><div class="color-bg-gray-ultraLight">
+<div class="grid-mw--1200 hero__footer">
+<div class="innovation-rich-blue-block-header research-footer">Research is more than an academic pursuit — it’s a responsibility to serve humanity and tackle the world’s toughest challenges.</div>
+</div>
+</div>
+<style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+.innovation-rich-blue-block-header {
+    font-family: CopernicusBold, serif !important;
+    font-size: 1.5rem !important;
+    color: #fff !important;
+    text-align: center !important;
+    padding: 2rem 2rem 1rem 2rem !important;
+}
+
+/*--><!]]>*/
+</style></div>
+          </div>
+  
+  </div>
+          </div>
+  
+  </div><div id="block-feedfromricenews">
+  
+    
+        <div class="container">
+      <div class="grid-pv">
+        <div class="js-rice-news grid-4 grid@m-2 grid@s grid-vg" data-feed-url="https://news.rice.edu/jsonapi/node/article"
+             data-category="Current News" data-tag="RN-Home"
+             data-per-page="8">
+          <!-- Render via JSON API -->
+        </div>
+      </div>
+
+
+              <div class="pagination pagination--reverse hide@m">
+          <a class="pagination__link" href="https://news.rice.edu" target="_blank">
+            View <strong>More</strong>
+          </a>
+        </div>
+          </div>
+  </div>
+  </div>
+  </div>
+
+
+</main>
+
+  <footer class="footer">
+    <div class="footer__content grid">
+                    <div class="tal tac@l col col-5 col@xl-3 col@ml">
+                                  <a class="footer__logo" href="https://www.rice.edu"><img class="image-responsive" src="/sites/g/files/bxs2566/files/2019-08/Rice_University_Horizontal_Blue.svg" alt="Rice University Logo"></a>
+                </div>
+          <div class="footer--content-box col@ml footer__footer-menu">
+    <nav class="footer__menu menu menu--footer tal tac@m">
+                                    <a href="https://giving.rice.edu" class="menu__item footer__menu">Give to Rice</a>
+                  <a href="https://brand.rice.edu" class="menu__item footer__menu">Brand</a>
+                  <a href="https://emergency.rice.edu" class="menu__item footer__menu">Emergency</a>
+                  <a href="https://policy.rice.edu/" class="menu__item footer__menu">Policies</a>
+                  <a href="https://news.rice.edu" class="menu__item footer__menu">News</a>
+                  <a href="https://global.rice.edu/" class="menu__item footer__menu">Global</a>
+                  <a href="https://online.rice.edu" class="menu__item footer__menu">RIce Online</a>
+                  <a href="https://library.rice.edu/" class="menu__item footer__menu">Library</a>
+                  <a href="https://titleix.rice.edu" class="menu__item footer__menu">Title IX</a>
+                  <a href="https://oit.rice.edu/" class="menu__item footer__menu">OIT</a>
+                  <a href="/faculty-staff-resources" class="menu__item footer__menu" data-drupal-link-system-path="node/175">Faculty/Staff</a>
+                  <a href="/care" class="menu__item footer__menu" data-drupal-link-system-path="node/1001">Mental Health Resources</a>
+                  
+      <a href="#" class="menu__item fr">BACK TO TOP</a>
+    </nav>
+
+    
+        <hr class="hide block@ml">
+      <div class="footer__address">
+        <p><a href="https://maps.app.goo.gl/Yys7VjgxSD1pgQRMA" rel="noopener" target="_blank">6100 Main St., Houston, TX 77005-1827</a> <span class="hide@s">|</span></p>
+
+<p>Mailing Address: P.O. Box 1892, Houston, TX 77251-1892 <span class="hide@s">|</span></p>
+
+<p><a href="tel:713-348-0000">713-348-0000</a> | <a href="/privacy"><strong>Privacy Policy</strong></a> | <a href="https://www.rice.edu/campus-carry-policy">Campus Carry</a> | <a href="https://access.rice.edu/">Web Accessibility</a></p>
+
+      </div>
+    </div>
+  <div id="block-msclaritytrackingcode">
+  
+    
+      
+            <div><script type="text/javascript">
+<!--//--><![CDATA[// ><!--
+
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "l5b1vqq92h");
+
+//--><!]]>
+</script></div>
+      
+  </div>
+    </div>
+  </footer>
+
+
+  </div>
+
+    
+
+    <script src="https://static.addtoany.com/menu/page.js" defer></script>
+<script src="/sites/g/files/bxs2566/files/js/js_8z8uN4pwAt2turgJ4sbaMRO2u2cXNdYIUK_3G5RU59A.js"></script>
+<script src="/modules/contrib/ckeditor_accordion/js/accordion.frontend.min.js?sy2hro"></script>
+
+  <script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"be757ebc50","applicationID":"1737010280","transactionName":"NFAGMEtRCBYFWxJaCw0aJQdNWQkLS0gHVAE8VgUHUVU=","queueTime":4,"applicationTime":38,"atts":"GBcFRgNLGxg=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>
