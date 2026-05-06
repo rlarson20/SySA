@@ -1,16 +1,16 @@
 """
 Handles parsing of PDF syllabus files.
 """
+
 import logging
 from pathlib import Path
-from typing import Optional
 
-from pypdf import PdfReader # Use the maintained pypdf library
+from pypdf import PdfReader  # Use the maintained pypdf library
 
 logger = logging.getLogger(__name__)
 
 
-def extract_text_from_pdf(file_path: Path) -> Optional[str]:
+def extract_text_from_pdf(file_path: Path) -> str | None:
     """
     Extracts text content from a given PDF file.
 
@@ -34,5 +34,6 @@ def extract_text_from_pdf(file_path: Path) -> Optional[str]:
     except Exception as e:
         logger.error(f"Failed to parse PDF {file_path}: {e}", exc_info=True)
         return None
+
 
 # Future functions for metadata extraction etc. can go here.
