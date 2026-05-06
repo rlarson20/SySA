@@ -1,0 +1,6 @@
+{
+  "_comment": "Manual sitemap-URL overrides keyed by university name. Used when /sitemap.xml is wrong, missing, or behind redirects we can't follow. Examples: /sitemap_index.xml (WordPress), /wp-sitemap.xml, or a robots.txt-listed sitemap.",
+  "_examples": {
+    "Example University": "https://www.example.edu/sitemap_index.xml"
+  }
+}

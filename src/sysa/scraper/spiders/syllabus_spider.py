@@ -1,102 +1,84 @@
-import scrapy
+"""Fallback Scrapy spider for unis whose sitemap path failed.
+
+The sitemap-based path (``scripts/02_filter_urls.py``) is the primary producer
+of ``candidate_urls``. This spider runs only for universities whose
+``sitemap_status`` is ``not_found`` / ``blocked`` / ``other``.
+
+The match logic delegates to :func:`sysa.discovery.filters.is_candidate_url`
+so both producers agree on what counts as a hit.
+"""
+from __future__ import annotations
+
 import logging
-import re
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urlparse
+
+import scrapy
 
 from sysa.config.logging_config import setup_logging
+from sysa.db import connect
+from sysa.discovery.filters import is_candidate_url
 
-# Configure logging for the scraper component
-# TODO: Integrate this better with Scrapy's logging if needed
 setup_logging()
 logger = logging.getLogger(__name__)
 
 
 class SyllabusSpider(scrapy.Spider):
-    """
-    A Scrapy spider to discover and potentially download syllabus files
-    from target university domains.
-    """
+    """Crawl a single university's homepage looking for course/syllabus URLs."""
+
     name = "syllabus_spider"
 
-    # TODO: Replace with actual target domains/start URLs from config
-    allowed_domains = ["example.com"]
-    start_urls = ["https://example.com/"]
+    custom_settings = {
+        "ROBOTSTXT_OBEY": True,
+        "DEPTH_LIMIT": 3,
+        "AUTOTHROTTLE_ENABLED": True,
+        "AUTOTHROTTLE_TARGET_CONCURRENCY": 1.0,
+        "CONCURRENT_REQUESTS_PER_DOMAIN": 2,
+        "USER_AGENT": "sysa-fallback-bot/0.1 (+research)",
+    }
 
-    # TODO: Define patterns to identify syllabus links/files
-    # Example: Look for links ending in .pdf, .docx containing 'syllabus'
-    syllabus_link_patterns = [
-        r".*syllabus.*\.pdf$",
-        r".*course.*outline.*\.docx$",
-        # Add more patterns as needed
-    ]
-    # TODO: Define patterns for file extensions to download
-    file_extensions_to_download = {".pdf", ".docx", ".html"} # Add .doc?
-
-    def __init__(self, *args, **kwargs):
+    def __init__(self, university: str, start_url: str, *args, **kwargs):
         super().__init__(*args, **kwargs)
-        # TODO: Load configuration (target sites, patterns) here
-        logger.info(f"Initialized SyllabusSpider for domains: {self.allowed_domains}")
+        self.university = university
+        self.start_urls = [start_url]
+        self.allowed_domains = [urlparse(start_url).netloc]
+        self._conn = connect()
+        logger.info(
+            "SyllabusSpider for %s starting at %s (allowed=%s)",
+            university,
+            start_url,
+            self.allowed_domains,
+        )
 
     def parse(self, response):
-        """
-        Parses the response (HTML page) to find links to follow or
-        potential syllabus files to download.
-        """
-        logger.debug(f"Parsing page: {response.url}")
+        from scrapy.http import Response
 
-        # Find all links on the page
-        links = response.css('a::attr(href)').getall()
+        if not isinstance(response, Response):
+            return
+        ctype = response.headers.get("Content-Type", b"").decode("latin1", "replace").lower()
+        # Only follow links from HTML pages.
+        if "html" not in ctype and not response.url.lower().endswith((".htm", ".html", "/")):
+            return
 
-        for link in links:
-            absolute_link = response.urljoin(link)
-            parsed_link = urlparse(absolute_link)
-
-            # Ensure we stay within allowed domains
-            if parsed_link.netloc not in self.allowed_domains:
-                # logger.debug(f"Skipping external link: {absolute_link}")
+        for raw in response.css("a::attr(href)").getall():
+            absolute = response.urljoin(raw)
+            domain = urlparse(absolute).netloc
+            if domain and domain not in self.allowed_domains:
                 continue
 
-            # Check if the link matches syllabus patterns or is a potential file
-            is_potential_syllabus = any(
-                re.match(pattern, absolute_link, re.IGNORECASE)
-                for pattern in self.syllabus_link_patterns
-            )
-            is_downloadable_file = any(
-                absolute_link.lower().endswith(ext)
-                for ext in self.file_extensions_to_download
-            )
+            matched, reason = is_candidate_url(absolute)
+            if matched:
+                self._conn.execute(
+                    "INSERT OR IGNORE INTO candidate_urls (university, url, reason, source) "
+                    "VALUES (?, ?, ?, ?)",
+                    (self.university, absolute, reason, "crawl"),
+                )
+                # Don't recurse into binary documents.
+                if absolute.lower().endswith((".pdf", ".doc", ".docx")):
+                    continue
 
-            if is_potential_syllabus or is_downloadable_file:
-                # TODO: Implement download logic (FR2)
-                # This might involve yielding a Request for the file
-                # or directly downloading it here (less ideal for Scrapy)
-                # For now, just log it
-                logger.info(f"Found potential syllabus link/file: {absolute_link}")
-                # yield scrapy.Request(absolute_link, callback=self.save_file) # Example download trigger
-            elif parsed_link.scheme in ['http', 'https']:
-                # If it's a regular link within the domain, follow it
-                # logger.debug(f"Following link: {absolute_link}")
-                yield scrapy.Request(absolute_link, callback=self.parse)
-            else:
-                # logger.debug(f"Skipping non-HTTP(S) link: {absolute_link}")
-                pass
+            if absolute.startswith(("http://", "https://")):
+                yield scrapy.Request(absolute, callback=self.parse)
 
-    # TODO: Implement file saving logic (FR2)
-    # def save_file(self, response):
-    #     """
-    #     Handles the response from downloading a potential syllabus file.
-    #     Saves the file and potentially publishes a 'parse_file' task.
-    #     """
-    #     # TODO: Determine filename, save path (Raw File Storage - G4)
-    #     # TODO: Check response status and content type
-    #     # TODO: Save the file content (response.body)
-    #     # TODO: Publish 'parse_file' task to queue (Component B/C interface)
-    #     file_path = "..." # Determine path
-    #     logger.info(f"Downloaded and saved file: {response.url} to {file_path}")
-    #     # yield {'file_path': file_path, 'source_url': response.url} # Example item or task message
-
-    # TODO: Implement robots.txt handling (LEC1) - Scrapy does this by default (ROBOTSTXT_OBEY=True)
-    # TODO: Implement rate limiting (LEC2) - Scrapy settings: DOWNLOAD_DELAY, AUTOTHROTTLE_ENABLED
-
-    # TODO: Integrate with Task Queue (Component B/C interface) for triggering parse tasks
-    # This might happen in save_file or via a Scrapy Pipeline
+    def closed(self, reason):
+        self._conn.close()
+        logger.info("SyllabusSpider for %s closed: %s", self.university, reason)
