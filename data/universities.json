@@ -1,0 +1,1622 @@
+{
+  "0": [
+    "Adelphi University",
+    "https://www.adelphi.edu",
+    200,
+    {
+      "sitemap": "https://www.adelphi.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "1": [
+    "Arizona State University",
+    "https://www.asu.edu/",
+    200,
+    {
+      "sitemap": "https://www.asu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "2": [
+    "Auburn University",
+    "https://auburn.edu",
+    200,
+    {
+      "sitemap": "https://auburn.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "3": [
+    "Baylor University",
+    "https://www.baylor.edu/",
+    200,
+    {
+      "sitemap": "https://www.baylor.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "4": [
+    "Binghamton University",
+    "https://www.binghamton.edu:443/",
+    200,
+    {
+      "sitemap": "https://www.binghamton.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "5": [
+    "Boston College",
+    "https://www.bc.edu",
+    200,
+    {
+      "sitemap": "https://www.bc.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "6": [
+    "Boston University",
+    "https://www.bu.edu/",
+    200,
+    {
+      "sitemap": "https://www.bu.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "7": [
+    "Brandeis University",
+    "https://www.brandeis.edu/",
+    200,
+    {
+      "sitemap": "https://www.brandeis.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "8": [
+    "Brigham Young University",
+    "https://www.byu.edu/",
+    200,
+    {
+      "sitemap": "https://www.byu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "9": [
+    "Brown University",
+    "https://www.brown.edu/",
+    200,
+    {
+      "sitemap": "https://www.brown.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "10": [
+    "California Institute of Technology",
+    "https://www.caltech.edu",
+    200,
+    {
+      "sitemap": "https://www.caltech.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "11": [
+    "California State University, Fullerton",
+    "https://www.fullerton.edu/",
+    200,
+    {
+      "sitemap": "https://www.fullerton.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "12": [
+    "California State University, Long Beach",
+    "https://www.csulb.edu/",
+    200,
+    {
+      "sitemap": "https://www.csulb.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "13": [
+    "Carnegie Mellon University",
+    "https://www.cmu.edu",
+    200,
+    {
+      "sitemap": "https://www.cmu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "14": [
+    "Case Western Reserve University",
+    "https://case.edu",
+    200,
+    {
+      "sitemap": "https://case.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "15": [
+    "Chapman University",
+    "https://www.chapman.edu/",
+    200,
+    {
+      "sitemap": "https://www.chapman.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "16": [
+    "Clark University",
+    "https://www.clarku.edu/",
+    200,
+    {
+      "sitemap": "https://www.clarku.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "17": [
+    "Clarkson University",
+    "https://clarkson.edu/",
+    200,
+    {
+      "sitemap": "https://clarkson.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "18": [
+    "Clemson University",
+    "https://www.clemson.edu/",
+    200,
+    {
+      "sitemap": "https://www.clemson.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "19": [
+    "College of William & Mary",
+    "https://www.wm.edu/",
+    200,
+    {
+      "sitemap": "https://www.wm.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "20": [
+    "Colorado School of Mines",
+    "https://www.mines.edu/",
+    200,
+    {
+      "sitemap": "https://www.mines.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "21": [
+    "Colorado State University",
+    "https://www.colostate.edu/",
+    200,
+    {
+      "sitemap": "https://www.colostate.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "22": [
+    "Cornell University",
+    "https://www.cornell.edu/",
+    200,
+    {
+      "sitemap": "https://www.cornell.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "23": [
+    "Creighton University",
+    "https://www.creighton.edu/",
+    200,
+    {
+      "sitemap": "https://www.creighton.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "24": [
+    "City College of New York",
+    "https://www.ccny.cuny.edu/",
+    200,
+    {
+      "sitemap": "https://www.ccny.cuny.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "25": [
+    "Dartmouth College",
+    "https://home.dartmouth.edu",
+    200,
+    {
+      "sitemap": "https://home.dartmouth.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "26": [
+    "DePaul University",
+    "https://www.depaul.edu/Pages/default.aspx",
+    200,
+    {
+      "sitemap": "https://www.depaul.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "27": [
+    "Drake University",
+    "https://www.drake.edu/",
+    200,
+    {
+      "sitemap": "https://www.drake.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "28": [
+    "Drexel University",
+    "https://drexel.edu/",
+    200,
+    {
+      "sitemap": "https://drexel.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "29": [
+    "Duke University",
+    "https://duke.edu",
+    200,
+    {
+      "sitemap": "https://duke.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "30": [
+    "Duquesne University",
+    "https://www.duq.edu/",
+    200,
+    {
+      "sitemap": "https://www.duq.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "31": [
+    "Elon University",
+    "https://www.elon.edu",
+    200,
+    {
+      "sitemap": "https://www.elon.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "32": [
+    "Emory University",
+    "https://www.emory.edu/home/index.html",
+    200,
+    {
+      "sitemap": "https://www.emory.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "33": [
+    "Fairfield University",
+    "https://fairfield.edu/",
+    200,
+    {
+      "sitemap": "https://fairfield.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "34": [
+    "Florida International University",
+    "https://www.fiu.edu/",
+    200,
+    {
+      "sitemap": "https://www.fiu.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "35": [
+    "Florida State University",
+    "https://www.fsu.edu/",
+    200,
+    {
+      "sitemap": "https://www.fsu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "36": [
+    "Fordham University",
+    "https://www.fordham.edu/",
+    200,
+    {
+      "sitemap": "https://www.fordham.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "37": [
+    "Gallaudet University",
+    "https://gallaudet.edu",
+    200,
+    {
+      "sitemap": "https://gallaudet.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "38": [
+    "George Mason University",
+    "https://www.gmu.edu/",
+    200,
+    {
+      "sitemap": "https://www.gmu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "39": [
+    "George Washington University",
+    "https://www.gwu.edu",
+    200,
+    {
+      "sitemap": "https://www.gwu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "40": [
+    "Georgetown University",
+    "https://www.georgetown.edu",
+    200,
+    {
+      "sitemap": "https://www.georgetown.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "41": [
+    "Georgia Tech",
+    "https://www.gatech.edu/",
+    200,
+    {
+      "sitemap": "https://www.gatech.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "42": [
+    "Gonzaga University",
+    "https://www.gonzaga.edu/",
+    200,
+    {
+      "sitemap": "https://www.gonzaga.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "43": [
+    "Harvard University",
+    "https://www.harvard.edu/",
+    200,
+    {
+      "sitemap": "https://www.harvard.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "44": [
+    "Hofstra University",
+    "https://www.hofstra.edu",
+    200,
+    {
+      "sitemap": "https://www.hofstra.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "45": [
+    "Howard University",
+    "https://howard.edu",
+    200,
+    {
+      "sitemap": "https://howard.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "46": [
+    "Illinois Institute of Technology",
+    "https://www.iit.edu/",
+    200,
+    {
+      "sitemap": "https://www.iit.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "47": [
+    "Illinois State University",
+    "https://illinoisstate.edu/",
+    200,
+    {
+      "sitemap": "https://illinoisstate.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "48": [
+    "Indiana University",
+    "https://bloomington.iu.edu/",
+    200,
+    {
+      "sitemap": "https://bloomington.iu.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "49": [
+    "Iowa State University",
+    "https://www.iastate.edu",
+    200,
+    {
+      "sitemap": "https://www.iastate.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "50": [
+    "James Madison University",
+    "https://www.jmu.edu/index.shtml",
+    200,
+    {
+      "sitemap": "https://www.jmu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "51": [
+    "Johns Hopkins University",
+    "https://www.jhu.edu/",
+    200,
+    {
+      "sitemap": "https://www.jhu.edu/sitemap.xml",
+      "response": 302
+    }
+  ],
+  "52": [
+    "Kansas State University",
+    "https://www.k-state.edu/",
+    200,
+    {
+      "sitemap": "https://www.k-state.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "53": [
+    "Lehigh University",
+    "https://www2.lehigh.edu/",
+    200,
+    {
+      "sitemap": "https://www2.lehigh.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "54": [
+    "Louisiana State University",
+    "https://www.lsu.edu/",
+    200,
+    {
+      "sitemap": "https://www.lsu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "55": [
+    "Loyola Marymount University",
+    "https://www.lmu.edu:443/",
+    200,
+    {
+      "sitemap": "https://www.lmu.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "56": [
+    "Loyola University Chicago",
+    "https://www.luc.edu/",
+    200,
+    {
+      "sitemap": "https://www.luc.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "57": [
+    "Marquette University",
+    "https://www.marquette.edu/",
+    200,
+    {
+      "sitemap": "https://www.marquette.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "58": [
+    "Massachusetts Institute of Technology",
+    "https://web.mit.edu",
+    200,
+    {
+      "sitemap": "https://web.mit.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "59": [
+    "Mercer University",
+    "https://www.mercer.edu/",
+    200,
+    {
+      "sitemap": "https://www.mercer.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "60": [
+    "Miami University",
+    "https://miamioh.edu/",
+    200,
+    {
+      "sitemap": "https://miamioh.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "61": [
+    "Michigan Technological University",
+    "https://www.mtu.edu/",
+    200,
+    {
+      "sitemap": "https://www.mtu.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "62": [
+    "Mississippi State University",
+    "https://www.msstate.edu/",
+    200,
+    {
+      "sitemap": "https://www.msstate.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "63": [
+    "Missouri University of Science and Technology",
+    "https://www.mst.edu/",
+    200,
+    {
+      "sitemap": "https://www.mst.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "64": [
+    "New Jersey Institute of Technology",
+    "https://www.njit.edu/",
+    200,
+    {
+      "sitemap": "https://www.njit.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "65": [
+    "New York University",
+    "https://www.nyu.edu/",
+    200,
+    {
+      "sitemap": "https://www.nyu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "66": [
+    "North Carolina State University",
+    "https://www.ncsu.edu/",
+    200,
+    {
+      "sitemap": "https://www.ncsu.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "67": [
+    "Northeastern University",
+    "https://www.northeastern.edu/",
+    200,
+    {
+      "sitemap": "https://www.northeastern.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "68": [
+    "Northwestern University",
+    "https://www.northwestern.edu/",
+    200,
+    {
+      "sitemap": "https://www.northwestern.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "69": [
+    "Ohio University",
+    "https://www.ohio.edu/",
+    200,
+    {
+      "sitemap": "https://www.ohio.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "70": [
+    "Oklahoma State University",
+    "https://go.okstate.edu/",
+    200,
+    {
+      "sitemap": "https://go.okstate.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "71": [
+    "Oregon State University",
+    "https://oregonstate.edu/",
+    200,
+    {
+      "sitemap": "https://oregonstate.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "72": [
+    "Penn State University Park",
+    "https://www.psu.edu:443/",
+    200,
+    {
+      "sitemap": "https://www.psu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "73": [
+    "Pepperdine University",
+    "https://www.pepperdine.edu/",
+    200,
+    {
+      "sitemap": "https://www.pepperdine.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "74": [
+    "New York University Tandon School of Engineering",
+    "https://engineering.nyu.edu/",
+    200,
+    {
+      "sitemap": "https://engineering.nyu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "75": [
+    "Princeton University",
+    "https://www.princeton.edu/",
+    200,
+    {
+      "sitemap": "https://www.princeton.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "76": [
+    "Purdue University",
+    "https://purdue.edu",
+    200,
+    {
+      "sitemap": "https://purdue.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "77": [
+    "Rensselaer Polytechnic Institute",
+    "https://www.rpi.edu/",
+    200,
+    {
+      "sitemap": "https://www.rpi.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "78": [
+    "Rice University",
+    "https://www.rice.edu",
+    200,
+    {
+      "sitemap": "https://www.rice.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "79": [
+    "Rutgers University",
+    "https://www.rutgers.edu/",
+    200,
+    {
+      "sitemap": "https://www.rutgers.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "80": [
+    "Saint Louis University",
+    "https://www.slu.edu/",
+    200,
+    {
+      "sitemap": "https://www.slu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "81": [
+    "Samford University",
+    "https://www.samford.edu/",
+    200,
+    {
+      "sitemap": "https://www.samford.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "82": [
+    "San Diego State University",
+    "https://www.sdsu.edu/",
+    200,
+    {
+      "sitemap": "https://www.sdsu.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "83": [
+    "Santa Clara University",
+    "https://www.scu.edu/",
+    200,
+    {
+      "sitemap": "https://www.scu.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "84": [
+    "Seattle University",
+    "https://www.seattleu.edu/",
+    200,
+    {
+      "sitemap": "https://www.seattleu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "85": [
+    "Seton Hall University",
+    "https://www.shu.edu/",
+    200,
+    {
+      "sitemap": "https://www.shu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "86": [
+    "Simmons University",
+    "https://www.simmons.edu/",
+    200,
+    {
+      "sitemap": "https://www.simmons.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "87": [
+    "South Carolina State University",
+    "http://www.scsu.edu",
+    200,
+    {
+      "sitemap": "http://www.scsu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "88": [
+    "Southern Methodist University",
+    "https://www.smu.edu/",
+    200,
+    {
+      "sitemap": "https://www.smu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "89": [
+    "St. John Fisher University",
+    "https://www.sjf.edu/",
+    200,
+    {
+      "sitemap": "https://www.sjf.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "90": [
+    "St. John's University (New York City)",
+    "https://www.stjohns.edu/",
+    200,
+    {
+      "sitemap": "https://www.stjohns.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "91": [
+    "Stanford University",
+    "https://www.stanford.edu/",
+    200,
+    {
+      "sitemap": "https://www.stanford.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "92": [
+    "Stevens Institute of Technology",
+    "https://www.stevens.edu/",
+    200,
+    {
+      "sitemap": "https://www.stevens.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "93": [
+    "Stony Brook University",
+    "https://www.stonybrook.edu/",
+    200,
+    {
+      "sitemap": "https://www.stonybrook.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "94": [
+    "State University of New York College of Environmental Science and Forestry",
+    "https://www.esf.edu/",
+    200,
+    {
+      "sitemap": "https://www.esf.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "95": [
+    "Syracuse University",
+    "https://www.syracuse.edu",
+    200,
+    {
+      "sitemap": "https://www.syracuse.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "96": [
+    "Temple University",
+    "https://www.temple.edu/",
+    200,
+    {
+      "sitemap": "https://www.temple.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "97": [
+    "Texas A&M University",
+    "https://www.tamu.edu/",
+    200,
+    {
+      "sitemap": "https://www.tamu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "98": [
+    "Texas Christian University",
+    "https://www.tcu.edu/",
+    200,
+    {
+      "sitemap": "https://www.tcu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "99": [
+    "The New School",
+    "https://www.newschool.edu/",
+    200,
+    {
+      "sitemap": "https://www.newschool.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "100": [
+    "Thomas Jefferson University",
+    "https://www.jefferson.edu/",
+    200,
+    {
+      "sitemap": "https://www.jefferson.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "101": [
+    "Tufts University",
+    "https://www.tufts.edu/",
+    200,
+    {
+      "sitemap": "https://www.tufts.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "102": [
+    "Tulane University",
+    "https://tulane.edu",
+    200,
+    {
+      "sitemap": "https://tulane.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "103": [
+    "University at Albany, SUNY",
+    "https://www.albany.edu",
+    200,
+    {
+      "sitemap": "https://www.albany.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "104": [
+    "University of Alabama",
+    "https://www.ua.edu/",
+    200,
+    {
+      "sitemap": "https://www.ua.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "105": [
+    "University of Alabama at Birmingham",
+    "https://www.uab.edu/home/",
+    200,
+    {
+      "sitemap": "https://www.uab.edu/sitemap.xml",
+      "response": 302
+    }
+  ],
+  "106": [
+    "University of Arizona",
+    "https://www.arizona.edu",
+    200,
+    {
+      "sitemap": "https://www.arizona.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "107": [
+    "University of Arkansas",
+    "https://www.uark.edu/",
+    200,
+    {
+      "sitemap": "https://www.uark.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "108": [
+    "University at Buffalo",
+    "https://www.buffalo.edu/",
+    200,
+    {
+      "sitemap": "https://www.buffalo.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "109": [
+    "University of California, Berkeley",
+    "https://www.berkeley.edu/",
+    403,
+    {
+      "sitemap": "https://www.berkeley.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "110": [
+    "University of California, Davis",
+    "https://www.ucdavis.edu/",
+    200,
+    {
+      "sitemap": "https://www.ucdavis.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "111": [
+    "University of California, Los Angeles",
+    "https://www.ucla.edu:443/",
+    200,
+    {
+      "sitemap": "https://www.ucla.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "112": [
+    "University of California, Merced",
+    "https://www.ucmerced.edu/",
+    200,
+    {
+      "sitemap": "https://www.ucmerced.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "113": [
+    "University of California, Riverside",
+    "https://www.ucr.edu/",
+    200,
+    {
+      "sitemap": "https://www.ucr.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "114": [
+    "University of California, San Diego",
+    "https://ucsd.edu/",
+    200,
+    {
+      "sitemap": "https://ucsd.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "115": [
+    "University of California, Santa Barbara",
+    "https://www.ucsb.edu/",
+    200,
+    {
+      "sitemap": "https://www.ucsb.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "116": [
+    "University of California, Santa Cruz",
+    "https://www.ucsc.edu/",
+    200,
+    {
+      "sitemap": "https://www.ucsc.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "117": [
+    "University of Central Florida",
+    "https://www.ucf.edu/",
+    200,
+    {
+      "sitemap": "https://www.ucf.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "118": [
+    "University of Chicago",
+    "https://www.uchicago.edu/",
+    200,
+    {
+      "sitemap": "https://www.uchicago.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "119": [
+    "University of Cincinnati",
+    "https://www.uc.edu/",
+    200,
+    {
+      "sitemap": "https://www.uc.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "120": [
+    "University of Colorado Boulder",
+    "https://www.colorado.edu/",
+    200,
+    {
+      "sitemap": "https://www.colorado.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "121": [
+    "University of Connecticut",
+    "https://uconn.edu/",
+    200,
+    {
+      "sitemap": "https://uconn.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "122": [
+    "University of Dayton",
+    "https://udayton.edu/",
+    200,
+    {
+      "sitemap": "https://udayton.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "123": [
+    "University of Delaware",
+    "https://www.udel.edu/",
+    200,
+    {
+      "sitemap": "https://www.udel.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "124": [
+    "University of Denver",
+    "https://www.du.edu/",
+    200,
+    {
+      "sitemap": "https://www.du.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "125": [
+    "University of Florida",
+    "https://www.ufl.edu/",
+    200,
+    {
+      "sitemap": "https://www.ufl.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "126": [
+    "University of Georgia",
+    "https://www.uga.edu:443/",
+    200,
+    {
+      "sitemap": "https://www.uga.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "127": [
+    "University of Houston",
+    "https://www.uh.edu/",
+    200,
+    {
+      "sitemap": "https://www.uh.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "128": [
+    "University of Illinois Chicago",
+    "https://www.uic.edu/",
+    200,
+    {
+      "sitemap": "https://www.uic.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "129": [
+    "University of Illinois Urbana-Champaign",
+    "https://illinois.edu",
+    200,
+    {
+      "sitemap": "https://illinois.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "130": [
+    "University of Iowa",
+    "https://uiowa.edu",
+    200,
+    {
+      "sitemap": "https://uiowa.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "131": [
+    "University of Kansas",
+    "https://www.ku.edu",
+    200,
+    {
+      "sitemap": "https://www.ku.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "132": [
+    "University of Kentucky",
+    "https://www.uky.edu/",
+    200,
+    {
+      "sitemap": "https://www.uky.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "133": [
+    "University of La Verne",
+    "https://laverne.edu",
+    200,
+    {
+      "sitemap": "https://laverne.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "134": [
+    "University of Maryland, Baltimore County",
+    "https://umbc.edu/",
+    200,
+    {
+      "sitemap": "https://umbc.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "135": [
+    "University of Maryland, College Park",
+    "https://umd.edu",
+    200,
+    {
+      "sitemap": "https://umd.edu/sitemap.xml",
+      "response": 302
+    }
+  ],
+  "136": [
+    "University of Miami",
+    "https://welcome.miami.edu/",
+    200,
+    {
+      "sitemap": "https://welcome.miami.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "137": [
+    "University of Minnesota",
+    "https://twin-cities.umn.edu/",
+    200,
+    {
+      "sitemap": "https://twin-cities.umn.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "138": [
+    "University of Mississippi",
+    "https://olemiss.edu/",
+    200,
+    {
+      "sitemap": "https://olemiss.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "139": [
+    "University of Missouri",
+    "https://missouri.edu/",
+    200,
+    {
+      "sitemap": "https://missouri.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "140": [
+    "University of Nebraska–Lincoln",
+    "https://www.unl.edu/",
+    200,
+    {
+      "sitemap": "https://www.unl.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "141": [
+    "University of New Hampshire",
+    "https://www.unh.edu/",
+    200,
+    {
+      "sitemap": "https://www.unh.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "142": [
+    "University of North Carolina at Chapel Hill",
+    "https://www.unc.edu/",
+    200,
+    {
+      "sitemap": "https://www.unc.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "143": [
+    "University of Notre Dame",
+    "https://www.nd.edu/",
+    200,
+    {
+      "sitemap": "https://www.nd.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "144": [
+    "University of Oklahoma",
+    "https://www.ou.edu/",
+    200,
+    {
+      "sitemap": "https://www.ou.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "145": [
+    "University of Oregon",
+    "https://www.uoregon.edu/",
+    200,
+    {
+      "sitemap": "https://www.uoregon.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "146": [
+    "University of Pennsylvania",
+    "https://www.upenn.edu/",
+    200,
+    {
+      "sitemap": "https://www.upenn.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "147": [
+    "University of Pittsburgh",
+    "https://www.pitt.edu",
+    200,
+    {
+      "sitemap": "https://www.pitt.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "148": [
+    "University of Rhode Island",
+    "https://www.uri.edu/",
+    200,
+    {
+      "sitemap": "https://www.uri.edu/sitemap.xml",
+      "response": 307
+    }
+  ],
+  "149": [
+    "University of Rochester",
+    "https://www.rochester.edu/",
+    200,
+    {
+      "sitemap": "https://www.rochester.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "150": [
+    "University of San Diego",
+    "https://www.sandiego.edu/",
+    200,
+    {
+      "sitemap": "https://www.sandiego.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "151": [
+    "University of San Francisco",
+    "https://www.usfca.edu/",
+    200,
+    {
+      "sitemap": "https://www.usfca.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "152": [
+    "University of South Carolina",
+    "https://sc.edu/",
+    200,
+    {
+      "sitemap": "https://sc.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "153": [
+    "University of South Florida",
+    "https://www.usf.edu/",
+    200,
+    {
+      "sitemap": "https://www.usf.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "154": [
+    "University of Southern California",
+    "https://usc.edu",
+    200,
+    {
+      "sitemap": "https://usc.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "155": [
+    "Saint Joseph's University (disambiguation)",
+    "https://www.usj.edu/",
+    200,
+    {
+      "sitemap": "https://www.usj.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "156": [
+    "St. Thomas University",
+    "https://www.stthomas.edu/",
+    200,
+    {
+      "sitemap": "https://www.stthomas.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "157": [
+    "University of Tennessee",
+    "https://www.utk.edu/",
+    200,
+    {
+      "sitemap": "https://www.utk.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "158": [
+    "University of Texas at Austin",
+    "https://www.utexas.edu/",
+    200,
+    {
+      "sitemap": "https://www.utexas.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "159": [
+    "University of Texas at Dallas",
+    "https://www.utdallas.edu/",
+    200,
+    {
+      "sitemap": "https://www.utdallas.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "160": [
+    "University of the Pacific",
+    "https://www.pacific.edu/",
+    200,
+    {
+      "sitemap": "https://www.pacific.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "161": [
+    "University of Tulsa",
+    "https://utulsa.edu",
+    200,
+    {
+      "sitemap": "https://utulsa.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "162": [
+    "University of Utah",
+    "https://www.utah.edu",
+    200,
+    {
+      "sitemap": "https://www.utah.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "163": [
+    "University of Vermont",
+    "https://www.uvm.edu/",
+    200,
+    {
+      "sitemap": "https://www.uvm.edu/sitemap.xml",
+      "response": 302
+    }
+  ],
+  "164": [
+    "University of Virginia",
+    "https://www.virginia.edu/",
+    200,
+    {
+      "sitemap": "https://www.virginia.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "165": [
+    "University of Washington",
+    "https://www.washington.edu/",
+    200,
+    {
+      "sitemap": "https://www.washington.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "166": [
+    "University of Wisconsin–Madison",
+    "https://www.wisc.edu/",
+    200,
+    {
+      "sitemap": "https://www.wisc.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "167": [
+    "Vanderbilt University",
+    "https://www.vanderbilt.edu/",
+    200,
+    {
+      "sitemap": "https://www.vanderbilt.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "168": [
+    "Virginia Commonwealth University",
+    "https://www.vcu.edu/",
+    200,
+    {
+      "sitemap": "https://www.vcu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "169": [
+    "Virginia Tech",
+    "https://www.vt.edu/",
+    200,
+    {
+      "sitemap": "https://www.vt.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "170": [
+    "Wake Forest University",
+    "https://www.wfu.edu/",
+    200,
+    {
+      "sitemap": "https://www.wfu.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "171": [
+    "Washington State University",
+    "https://wsu.edu",
+    200,
+    {
+      "sitemap": "https://wsu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "172": [
+    "Washington University in St. Louis",
+    "https://washu.edu/",
+    200,
+    {
+      "sitemap": "https://washu.edu/sitemap.xml",
+      "response": 301
+    }
+  ],
+  "173": [
+    "Worcester Polytechnic Institute",
+    "https://www.wpi.edu/",
+    200,
+    {
+      "sitemap": "https://www.wpi.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "174": [
+    "Yale University",
+    "https://www.yale.edu/",
+    200,
+    {
+      "sitemap": "https://www.yale.edu/sitemap.xml",
+      "response": 404
+    }
+  ],
+  "175": [
+    "Yeshiva University",
+    "https://www.yu.edu/",
+    200,
+    {
+      "sitemap": "https://www.yu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "176": [
+    "Michigan State University",
+    "https://msu.edu/",
+    200,
+    {
+      "sitemap": "https://msu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "177": [
+    "Ohio State University",
+    "https://www.osu.edu/",
+    200,
+    {
+      "sitemap": "https://www.osu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "178": [
+    "Quinnipiac University",
+    "https://www.qu.edu/",
+    200,
+    {
+      "sitemap": "https://www.qu.edu/sitemap.xml",
+      "response": 200
+    }
+  ],
+  "179": [
+    "Rochester Institute of Technology",
+    "https://www.rit.edu/",
+    200,
+    {
+      "sitemap": "https://www.rit.edu/sitemap.xml",
+      "response": 200
+    }
+  ]
+}

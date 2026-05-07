@@ -155,3 +155,9 @@ mit-ocw_courses/
 
 #nohup
 nohup.out
+
+# SySA runtime artifacts (database, raw downloads, vector matrices)
+data/sysa.db
+data/sysa.db-*
+data/raw/
+data/vectors/
